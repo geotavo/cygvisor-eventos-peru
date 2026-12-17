@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-17T21:36:05Z",
-  "actualizado_peru": "2026-12-17 16:36:05",
+  "actualizado_utc": "2026-12-17T21:48:05Z",
+  "actualizado_peru": "2026-12-17 16:48:05",
   "ventana_horas": 24,
   "total": 6,
   "por_capa": {
@@ -22,8 +22,8 @@
       "eventos": 0
     },
     "GDACS": {
-      "estado": "error",
-      "detalle": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Read timed out. (read timeout=15)"
+      "estado": "ok",
+      "eventos": 0
     },
     "NASA_EONET": {
       "estado": "ok",
