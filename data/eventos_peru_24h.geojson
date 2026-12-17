@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "actualizado_utc": "2026-12-17T21:48:05Z",
-    "actualizado_peru": "2026-12-17 16:48:05",
+    "actualizado_utc": "2026-12-17T22:19:09Z",
+    "actualizado_peru": "2026-12-17 17:19:09",
     "ventana_horas": 24,
     "total": 6
   },
@@ -21,8 +21,8 @@
         "capa": "noticias",
         "categoria": "huaico_deslizamiento",
         "titulo": "Tragedia en Huancavelica: 13 muertos, 12 heridos y 4 desaparecidos deja deslizamiento en cerro Aparinacu, según INDECI",
-        "descripcion": "40 notas agrupadas de 24 medio(s) en Huancavelica.",
-        "fuente": "La República (+39)",
+        "descripcion": "33 notas agrupadas de 19 medio(s) en Huancavelica.",
+        "fuente": "La República (+32)",
         "confiabilidad": "por_verificar",
         "severidad": "alta",
         "fecha_utc": "2026-12-17T21:35:45Z",
@@ -31,17 +31,13 @@
         "ubicacion_aproximada": true,
         "metadata": {
           "lugar_detectado": "Huancavelica",
-          "total_notas": 40,
-          "total_medios": 24,
+          "total_notas": 33,
+          "total_medios": 19,
           "medios": [
             "La República",
             "RPP Noticias",
-            "Diario Expreso",
             "elespaciodigital",
             "El Comercio Perú",
-            "Gaceta Perú TV",
-            "ADN 40",
-            "Vivavoz",
             "Facebook",
             "DW.com",
             "El Argentino Diario",
@@ -56,8 +52,7 @@
             "Diario Río Negro",
             "El Observatodo",
             "24horas",
-            "Agencia Andina",
-            "Latina Noticias"
+            "Agencia Andina"
           ],
           "articulos": [
             {
@@ -71,12 +66,6 @@
               "fuente": "RPP Noticias",
               "fecha_peru": "2026-12-17 16:20",
               "url": "https://rpp.pe/rotafono/emergencias/huancavelica-joven-reporta-a-padres-y-hermana-desaparecidos-tras-deslizamiento-de-tierra-en-ascension-huaico-video-noticia-1723176"
-            },
-            {
-              "titulo": "Pensión 65 despliega brigadas para atender a adultos mayores afectados por deslizamiento en Huancavelica",
-              "fuente": "Diario Expreso",
-              "fecha_peru": "2026-12-17 15:04",
-              "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNSGlYZjRqLU1abllCR3Nsb1NVU2Y4bzBxYnZORVVyeEk1M3N2YnREUkJWNWN2RUh5WDJhOTJTbHR5Y0gyMi1URmxjVV9Kdnhpa05SMFpvbzZ5V2VVQllhYlZod2FrNDcteS1fdThNdXBHTHlVOHZ2M21TdjVFM2p2b0RiUW4tU24yUENVX1A2LXVacW5NdGxnY2F6d3FWbkVXSndFRjhBQzJXZU5pbzlqUTQyZ3lHZTB5RjVOTHkwOUdNQzVpR2x4Ni1ZSkhQQV90UUdhV1pTd2cyR3ZIMnVFWndNOEVtMXN5SkRaQjZrdGlreEhwY3ZIVTkwYzVsU1EtaWRoX0taRk5aMkVFNHNr?oc=5"
             },
             {
               "titulo": "Hombre clama por encontrar a su sobrino de 2 años tras perder a su familia por el deslizamiento en Huancavelica: \"He perdido a mis padres\"",
@@ -101,36 +90,6 @@
               "fuente": "El Comercio Perú",
               "fecha_peru": "2026-12-17 13:52",
               "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNVnlkSk1Ba1B1aGE0UGF6SVhGMElHYjR1SVpPZjZGNnRaclRNVUdkNEVJemZUaHJSX0Jsamg2blhiNTNfRFFkVEpIWURlekVsbnVDTk5oWFZXM3ItYjE0QW9uMDZsS2NEWmF4MVJLVXRpU3BPa0JBMVVuSkZERFUtLWMtZXNsLVpuTmRwZUJzV1AtQm1HQVZ3dVNJSmJSa2FDUDNDeENFUzdRUUY2VjJjMUl5dTR0aU9aVk9sVGNvcnhHMzRwT3lNSHJ3QTYxMTRPbTZiN0dXQURFdEFRR2dDWWwtd3JqeFhfWm1vbFZlUzJiR3UxSnBYeWxtNllEeGhhM1N0VF8wRl9BbnBjXzlTYWFENELSAagCQVVfeXFMTllOdEwtZFI4LU1OMnZERXZpQlM1X0V6aVhxUV9WYkMxTDdON0hucEV6d2xzQ1BMSV9LS3NIeGJ3eGV6b0V6OU5nWWNmVF9WS1NBUVpCcGZxRDV4ejJDaU0wcnJKY0FfajJndGZHdUpBU2V4MjBoOWJ1T1RSUk42dmI0ZDFpcThPaWFkaGRkNVhGRlVBZnc4MFF6SzdrZ2NrZGZScjlBZ1p1SUx6WTYtcVBWbVZPUmZXVS16MG42VjhQeS1MbnYzaVNYb3hBQnAzUDdndVFuU1d2Wjd1OHdZVFRJV0FhcGxYd1F6Q2lpOWp1X2hVSlF5NlZIRVNLa2U0dnY0THdlMGxwOVk2bnFXcVV4djJRa1lSQk1GTFRSeS1ta3FIcXAtT1Y?oc=5"
-            },
-            {
-              "titulo": "Deslizamiento en Huancavelica habría dejado trece fallecidos, según reportes preliminares.",
-              "fuente": "Gaceta Perú TV",
-              "fecha_peru": "2026-12-17 12:44",
-              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNV9IMmhFWEI3b3hfWC1vYnliVlctcFFiekhnN1N6ekg4NWt2V2Uwb1AwNG1OMEhpY0RJbXNmUmZwVnpEQVVrQUp4Sng0VklHS2ZaZERqbTd2bHBiNlY4TXJINlpzU0MyZU5OTnhKWGQtMm1xaUx2cmV2QTVUT05qZGVndTEyUmpGemZMbFhQS2hEd0JfX0FwOUxWZkg1ZWFVMU02UDhBbGY3RkU1N3FjOEl4QWMwdEhTMF9OU0JOZEJNMlE?oc=5"
-            },
-            {
-              "titulo": "¡Tragedia en Perú! Deslizamiento sepulta viviendas, deja muertos y desaparecidos en Huancavelica",
-              "fuente": "ADN 40",
-              "fecha_peru": "2026-12-17 12:31",
-              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUkE4MHY1SS1yTGpDbDBjYUVCZnQweGg4WGpYYVFFcFJ2cjVJU0MtT0owNlVoalA3cTBmd0tiV3dTS3NMeFRsRWdwZnBBcGc0aUcyWjlFVmZTbHJNX0VCcWZvM094T2tfbE9oVlplT1VYUnZsWkpyZEhzTkVST0RDX1hTU1VWbDEweE9uT0NzYzM4SGZZRE5RZy1aR3JfcVlkeDM3djRiRHFCNEd4MTdwTi1Jdnl2NTRNcktSR0YtT2cwZC15aVlwY1NEaHRYVThYbWRfc0NNTQ?oc=5"
-            },
-            {
-              "titulo": "Lima: Keiko Fujimori informa respuesta tras deslizamiento mortal en Huancavelica",
-              "fuente": "Gaceta Perú TV",
-              "fecha_peru": "2026-12-17 12:27",
-              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzlEV2hIT0FaRC03ZkpMT2tzcjlIZjM3VkRUZEMyU2M5QWhxVmN2ZHZHTDJlUzJTTmZUeUtEM29PMXNuTGdkYWx2UGZSaGVBWWY4alpEOWFZenllRFNINkRuM29EV3ZiYVJkT0YzcW45cks1MkY2MkQ5Wm5qT2NMeDBGS0FBdk5nYkd6RzhjTTl3SUlxOG9tSm1OMFFvQy1pSUR0MlZpcnltcEpGS1FsTzNOVFoxSjQ?oc=5"
-            },
-            {
-              "titulo": "Keiko Fujimori se pronuncia tras el deslizamiento de un cerro que deja 10 fallecidos en Huancavelica",
-              "fuente": "RPP Noticias",
-              "fecha_peru": "2026-12-17 11:46",
-              "url": "https://rpp.pe/peru/actualidad/keiko-fujimori-se-pronuncia-tras-el-deslizamiento-de-un-cerro-ocurrido-en-huancavelica-noticia-1723201"
-            },
-            {
-              "titulo": "Deja deslizamiento de tierra al menos 13 muertos y 12 heridos en la región andina de Huancavelica, en Perú",
-              "fuente": "Vivavoz",
-              "fecha_peru": "2026-12-17 11:46",
-              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd3BkSjdBb2Rpc3drNUNwemRKOG1qU0FyQWRzY2NRZ21HZlJTRjd4OGpCT0NBRWJDVWdwUkFaOFRrMVNPYkxDUzktaEg2NnhReWJXTU9DeVJ4ZHV5NDU0Nnl3WkcwQnNjVWRGODVybUdsV3cxSTBsc3NJMTNxLUVUZnBwMlROa0xtS1BPVzNldkVDQUJQQjlpV2poZWxLZ0JVTlVUM0loSzNfQ3FwbGYzajlaNzBWbXpEd2tNdjlLY2lxV0dWMl8tSw?oc=5"
             },
             {
               "titulo": "🔴🔵 El INDECI actualizó el balance del deslizamiento ocurrido en el cerro Aparinacu, en Huancavelica, y confirmó 13 fallecidos, 10 heridos y cuatro desaparecidos. La emergencia también dejó 68 personas damnificadas, 127 afectadas, 23 viviendas destruidas y otras 54 dañadas. Mientras tanto, equipos de rescate continúan trabajando en la zona y las autoridades coordinan la entrega de ayuda humanitaria para las familias perjudicadas.\n\nMás información en: https://www.exitosanoticias.pe",
@@ -263,12 +222,6 @@
               "fuente": "Agencia Andina",
               "fecha_peru": "2026-12-16 23:42",
               "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLXVPcFVBSXR0Wi15MDFuOHpwSFZFbF9memFWQTU4MElPb3dzRElCc3d3YnNGMjk2YWFJbUdVeFpuM19Fci1VY1lzYTlKZEhqQ0ZFN3BpTFY0R0dTTjQ4clVGcmhteEo4ZW12OVlBOVZhaGp5akw0OWF6NUtEX1BzVHVyRUhUZGplSWhJUnlJemxscVJralIyQzM1dlBibWVsOEhuVTVFT3M1MzJKN21kRVRheUlUVU4z?oc=5"
-            },
-            {
-              "titulo": "Deslizamiento sepulta decenas de casas en cerro de Huancavelica: Hay muertos, heridos y atrapados",
-              "fuente": "Latina Noticias",
-              "fecha_peru": "2026-12-16 22:22",
-              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ21HRWtSczl0VlBQeHF4Zl9GUDJMYWFlODEtb2FrMWNESU02ejJnY01fOWFHajZjYzVkQmpDajJ6T2dtOU1uQ1Jvd3VYZENpRTR0aTM2TFNjeXdmWTc1dmRnZjVfQUo3MHRmWWdKSHQyRWNOTk0xOExSakpvYzJ5emFpbDJTWGJBMGJ2dC1hc1BnTDhLVllMMmNQenFiYVBZV3NXSnY3ckJYMTM0LXNEOGZ2d0JfeXB3UElQWVBiWWZ4VjFUTTZMTlRYcW9CY3BlLWc?oc=5"
             },
             {
               "titulo": "Devastador huaico en Huancavelica: ya son 13 los fallecidos y continúa la búsqueda de desaparecidos | VIDEO",
@@ -429,6 +382,46 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -76.256,
+          -10.683
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_4589898a3761",
+        "capa": "noticias",
+        "categoria": "incendio",
+        "titulo": "Pasco: informes técnicos del Serfor contribuyen a sentencia de ocho años de prisión por incendio forestal",
+        "descripcion": "Reporte de DIARIO VIRAL. Ubicacion aproximada: Pasco.",
+        "fuente": "DIARIO VIRAL",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-17T02:05:14Z",
+        "fecha_peru": "2026-12-16 21:05:14",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM2ZBbkRFOXNRTDN0cFdZZzRKUWg3SmhVWDhVMlktc2F0QVJRaWhUVklxV0kzTmg0LU8zRVZfaTFYR09hdFNWUVdtTU9UcTNpbDlQdEFQOG9qd3JSWGNsWmpsR3U2R21XSjQxWXJTLXhIWXJtMm5QaVdxZ2ZyVnlha2FDc0lrM05CUlJUek80bjhmY2F1WEFsOHRDNWtBRTZMY0JwSUtoRUVVRU84YWxsVS15Z2dHWHAtYkJPRWNCOV9rZ2VidVBHYTlsNTZFb3BfZWRRazFZVzk5SjR1ZllN?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Pasco",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "DIARIO VIRAL"
+          ],
+          "articulos": [
+            {
+              "titulo": "Pasco: informes técnicos del Serfor contribuyen a sentencia de ocho años de prisión por incendio forestal",
+              "fuente": "DIARIO VIRAL",
+              "fecha_peru": "2026-12-16 21:05",
+              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM2ZBbkRFOXNRTDN0cFdZZzRKUWg3SmhVWDhVMlktc2F0QVJRaWhUVklxV0kzTmg0LU8zRVZfaTFYR09hdFNWUVdtTU9UcTNpbDlQdEFQOG9qd3JSWGNsWmpsR3U2R21XSjQxWXJTLXhIWXJtMm5QaVdxZ2ZyVnlha2FDc0lrM05CUlJUek80bjhmY2F1WEFsOHRDNWtBRTZMY0JwSUtoRUVVRU84YWxsVS15Z2dHWHAtYkJPRWNCOV9rZ2VidVBHYTlsNTZFb3BfZWRRazFZVzk5SjR1ZllN?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -75.27,
           -10.18
         ]
@@ -451,36 +444,6 @@
           "magnitud": 4.0,
           "profundidad_km": 145,
           "intensidad": ""
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -76.23,
-          -5.8
-        ]
-      },
-      "properties": {
-        "id": "igp_2026-0867",
-        "capa": "oficial",
-        "categoria": "sismo",
-        "titulo": "Sismo M3.6 - 17 km al NO de Yurimaguas, Alto Amazonas - Loreto",
-        "descripcion": "Magnitud 3.6 | Profundidad 11 km | 17 km al NO de Yurimaguas, Alto Amazonas - Loreto | Intensidad: II Yurimaguas",
-        "fuente": "IGP (CENSIS)",
-        "confiabilidad": "alta",
-        "severidad": "baja",
-        "fecha_utc": "2026-12-16T22:18:27Z",
-        "fecha_peru": "2026-12-16 17:18:27",
-        "url": "https://www.igp.gob.pe/servicios/api-acelerometrica/ran/file/20260867_20261216_221827.pdf",
-        "ubicacion_aproximada": false,
-        "metadata": {
-          "codigo": "2026-0867",
-          "magnitud": 3.6,
-          "profundidad_km": 11,
-          "intensidad": "II Yurimaguas"
         }
       }
     }
