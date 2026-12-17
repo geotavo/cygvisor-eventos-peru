@@ -129,13 +129,20 @@
     }
 
     .subtitle {
-      font-size: 12px;
+      font-size: 11px;
       color: var(--muted);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      line-height: 1.35;
+    }
+    .subtitle .sub-row {
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 8px;
     }
+    .subtitle strong { color: #cbd5e1; font-weight: 600; }
 
     .btn-refresh {
       margin-top: 10px;
@@ -437,8 +444,8 @@
     <div class="header">
       <h1>Eventos Naturales — Perú</h1>
       <div class="subtitle">
-        <span id="last-update">Cargando datos...</span>
-        <span>Últimas 24 h</span>
+        <div class="sub-row"><span><strong>Última actualización:</strong> <span id="last-update">Cargando...</span></span><span>24 h</span></div>
+        <div class="sub-row"><span><strong>Último evento ocurrido:</strong> <span id="last-event">-</span></span></div>
       </div>
       <button id="btn-refresh" class="btn-refresh">Actualizar ahora</button>
     </div>
@@ -796,9 +803,16 @@
         allFeatures = geo.features || [];
         if (sumRes.ok) {
           const sum = await sumRes.json();
-          document.getElementById("last-update").textContent = `Act.: ${sum.actualizado_peru || "-"}`;
+          document.getElementById("last-update").textContent = sum.actualizado_peru || "-";
           renderSources(sum.fuentes);
         }
+        const latestEvent = allFeatures
+          .map((f) => f.properties || {})
+          .filter((p) => p.fecha_utc)
+          .sort((a, b) => b.fecha_utc.localeCompare(a.fecha_utc))[0];
+        document.getElementById("last-event").textContent = latestEvent
+          ? (latestEvent.fecha_peru || latestEvent.fecha_utc)
+          : "Sin eventos";
         render();
       } catch (err) {
         document.getElementById("last-update").textContent = "Error al cargar datos";
