@@ -1,10 +1,10 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "actualizado_utc": "2026-12-19T12:56:59Z",
-    "actualizado_peru": "2026-12-19 07:56:59",
+    "actualizado_utc": "2026-12-19T17:28:46Z",
+    "actualizado_peru": "2026-12-19 12:28:46",
     "ventana_horas": 24,
-    "total": 6
+    "total": 4
   },
   "features": [
     {
@@ -20,40 +20,53 @@
         "id": "newsgrp_e97ff3c707aa",
         "capa": "noticias",
         "categoria": "huaico_deslizamiento",
-        "titulo": "Quinta Boliviana en Huancavelica enfrenta búsqueda tras huaico y pérdidas",
-        "descripcion": "23 notas agrupadas de 18 medio(s) en Huancavelica.",
-        "fuente": "Gaceta Perú TV (+22)",
+        "titulo": "Perú declara emergencia por deslizamiento en Huancavelica",
+        "descripcion": "18 notas agrupadas de 13 medio(s) en Huancavelica.",
+        "fuente": "La Verdad de Tamaulipas (+17)",
         "confiabilidad": "por_verificar",
         "severidad": "alta",
-        "fecha_utc": "2026-12-19T09:06:24Z",
-        "fecha_peru": "2026-12-19 04:06:24",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUDhKN2F1c1NEeUNOVjI2SUV1OU4ta2VVQ3lwQWh6MzlEclUwVk5zVkJ2ckdZWjl6Y2Ixekc5ZWJoSi15eVdkUVR5dTlzVFhsUWJsRWVYMVNDNEhzX3RGTE5TckJxdmg4YjQ0cmhvSHdRY1g3Y1V6b1BIaF9Gbm1zTk8zN2NSczBlR1pwc0JlVU9waE5vN3RsS2E0cG9pWW1weWlzd2V2LUdMRHN5Tjc0?oc=5",
+        "fecha_utc": "2026-12-19T15:34:06Z",
+        "fecha_peru": "2026-12-19 10:34:06",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObGx1MEpzU0liX0VHWVc5SC1Ea0Q5SDFnQ3llVlhaQkJtYjRPM0VXWmwwWFl5Zlh0UnBDSzhsdlhSelhPZlR4VS1oSWdHNjVOQUtkUW9faW1uaWhrSUVmTWx1YWZGU3I5bVFtcjJCZmtYX2lJYVB6c1paOXBuOVZMUlg2N0xhOFUtMGRN?oc=5",
         "ubicacion_aproximada": true,
         "metadata": {
           "lugar_detectado": "Huancavelica",
-          "total_notas": 23,
-          "total_medios": 18,
+          "total_notas": 18,
+          "total_medios": 13,
           "medios": [
-            "Gaceta Perú TV",
+            "La Verdad de Tamaulipas",
             "Agencia Andina",
             "RPP Noticias",
+            "Gaceta Perú TV",
+            "Facebook",
             "Exitosa Noticias",
             "tvperu.gob.pe",
-            "Cactus24",
             "Yahoo en Español Vida y Estilo",
             "Portuguesa Reporta",
             "Canal ViaX",
             "Il Globo",
             "TV Azteca Baja California",
-            "Cinco Radio",
-            "Facebook",
-            "Perú 21",
-            "Yvke Mundial",
-            "El Comercio Perú",
-            "La República",
-            "Infobae"
+            "Cinco Radio"
           ],
           "articulos": [
+            {
+              "titulo": "Perú declara emergencia por deslizamiento en Huancavelica",
+              "fuente": "La Verdad de Tamaulipas",
+              "fecha_peru": "2026-12-19 10:34",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObGx1MEpzU0liX0VHWVc5SC1Ea0Q5SDFnQ3llVlhaQkJtYjRPM0VXWmwwWFl5Zlh0UnBDSzhsdlhSelhPZlR4VS1oSWdHNjVOQUtkUW9faW1uaWhrSUVmTWx1YWZGU3I5bVFtcjJCZmtYX2lJYVB6c1paOXBuOVZMUlg2N0xhOFUtMGRN?oc=5"
+            },
+            {
+              "titulo": "Asciende a 21 la cifra de fallecidos tras deslizamiento de lodo que sepultó viviendas en Huancavelica",
+              "fuente": "Agencia Andina",
+              "fecha_peru": "2026-12-19 10:14",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbTh6dHc4UEtINmM3YnFYdmtLRkJlYjJsUUEtQklkUWdoT1FDVDJjMHo4czRxLUhWeVVtQ3pQX2xWLXlVRHc3M3FNS29rWGY0TlYwRFJWd2tXbFp4Q01RYlFXN01xYmQ0VDRtRTB5ZlpiR0c1TUFiQ19qTFpJZDRuSjhERjRzbEQwemlHM0dkNlNDdFpuOEhmS1YtRld5M2hfNDdvVE5uMnUzRGdGLUM1QUFZakptYUdETmdMY201ZHpURXdPd0NaUnJB?oc=5"
+            },
+            {
+              "titulo": "Jefe de Indeci dice que \"es muy probable que declaren inhabitable” la zona del deslizamiento del cerro en Ascensión",
+              "fuente": "RPP Noticias",
+              "fecha_peru": "2026-12-19 10:13",
+              "url": "https://rpp.pe/peru/huancavelica/jefe-de-indeci-dice-que-es-muy-probable-que-declaren-inhabitable-la-zona-del-deslizamiento-del-cerro-en-ascension-noticia-1723542"
+            },
             {
               "titulo": "Quinta Boliviana en Huancavelica enfrenta búsqueda tras huaico y pérdidas",
               "fuente": "Gaceta Perú TV",
@@ -79,6 +92,12 @@
               "url": "https://rpp.pe/peru/actualidad/huancavelica-sobreviviente-del-deslizamiento-que-perdio-a-sus-padres-pide-ayuda-para-sepultarlos-noticia-1723502"
             },
             {
+              "titulo": "🔴🔵Tras el deslizamiento en Ascensión, Huancavelica, 311 familias damnificadas fueron trasladadas a dos colegios. El gobernador Leoncio Huayllani confirmó 21 fallecidos y siete desaparecidos. El Gobierno Regional e INDECI empadronan afectados para entregar ayuda humanitaria.\n\n🌐Más información en: https://www.exitosanoticias.pe",
+              "fuente": "Facebook",
+              "fecha_peru": "2026-12-18 21:57",
+              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTFJ1NWZtNmpNVVZ6a0tKazlyZXZtNC1BOTBGZnlFYnU1QXYtOWlmNWVsS0hHU0hjMHhZcjZ5VlV4dUlmVFJBNUMyNXpFZy1TTUNmdTVNYmdTQ0xzYkM2YVB1WHNnSUoxamxFMzN5cjVqZkNIRG5JYmdFVHpDMXBxMjAtNThfSU1ZRjE0NTkwU0gtdUlQNG8xampRLUx6Z0pjTGZiTzc3R0hLT2RKWjRmZm1iMkRSNGF4dEhhUzFINHZfQThXazJVMWpDaHExcGtPWEZ2MTNGSTY1dXFxTXZTY0psUkw?oc=5"
+            },
+            {
               "titulo": "Deslizamiento en Ascensión: 311 familias damnificadas reciben albergue temporal en dos colegios regionales de Huancavelica",
               "fuente": "Exitosa Noticias",
               "fecha_peru": "2026-12-18 21:01",
@@ -95,12 +114,6 @@
               "fuente": "Gaceta Perú TV",
               "fecha_peru": "2026-12-18 19:00",
               "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGRUdzN2N0Zxd25ZTlJwVFBROHZrdFF0NFJjaTNoTFM0eWhucG5NZks0eHVoX3NqODYwUWJUWXJtRFBMeEx5RnMzZG1kSG9wQUl5aWNEMk9iZldrbTdFWTNwY2ozNVRRVUdFVy1NN3BwQVRaQTQ1LWRjaDlvRmRWMVNiWG9idzQ4NUJGOGJuRHhDclppNjNUeklCcGFpNFN0TGlB?oc=5"
-            },
-            {
-              "titulo": "Ascienden a 21 los fallecidos tras deslizamiento en Huancavelica y declaran estado de emergencia",
-              "fuente": "Cactus24",
-              "fecha_peru": "2026-12-18 18:09",
-              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS3lTc2UzQ3h2MkhOSEVrd0ctbUhkaTBENXY0Yy1CWVMwSDFDTzFfUUlWUnEtS3hiaU5KUzVsRmg5TEVRdk82SGtPcUN1dG9CbzVEd1gzd0ZGUU5qektNRUZQZWtvRE5BVHJZaVB6em80Z21IWk96OGVWbWFiNFBLMXljMEJabXBSd2g5Z2xxOE11RElzX1daYURfeDFBYlJiem4yOGZrQTk3RDI2ejlNcVNMRE9LOUk0eHpWWjRR?oc=5"
             },
             {
               "titulo": "Rescatan a niña sepultada viva tras un derrumbe en Huancavelica, Perú",
@@ -143,54 +156,53 @@
               "fuente": "Facebook",
               "fecha_peru": "2026-12-18 12:56",
               "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPY2hPUE50c0xOVTk4OUg2d2FFV0hpOUdLN1pNS1hGRlp1a1g4LThMT2RsaHdZZjU0MkUzYk1oWVF0anhSQ3E1czFtVGRpVE5RN3ZoT1FxbDlYUlNYZUM5OWxMNFVTV2lwMXVmVWg1WF9Md2V2bzhTVS1yQnRFS0FLcmVkcDI3dTlGQmFpSHFZSHBUbUhuLWtBb29qUG5ubTMzZzdrY3VCQnNWNUNfTFFhSXB1R1lfZUV3Y05HWEdrcHNlLTIzTHZjWkhDOHVjN004eko3RUdKdXE2WW5aUUQ2SVVsYw?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.029,
+          -8.112
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_dc70ce61265d",
+        "capa": "noticias",
+        "categoria": "huaico_deslizamiento",
+        "titulo": "Derrumbe en mina deja cinco fallecidos en la sierra de La Libertad",
+        "descripcion": "2 notas agrupadas de 2 medio(s) en La Libertad.",
+        "fuente": "Diario Correo (+1)",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-19T11:38:00Z",
+        "fecha_peru": "2026-12-19 06:38:00",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLXRpR08wdXVBc2c0RjBCTWhhSV9aS3dWTWwzLWtUVXczNksxRUp5d25PUTBiUllqTTZiUXJ4WHNlelVzanBVUUNURER6MHFVMUpMVDZGbFVYekJPTkIzOHpEanJ1d1ZJdWlmdktxM2lVNjBrMk81N182VFNiVXRDYzBhWml0Y1ZwNGVzQ2ExMUpob0RJY1JoNTA1N3Y0WHFxdXZ2YWc1Y2xQei02YzA1cVJ2b0czQnZuTUwzbEVoai1WZ9IB1gFBVV95cUxPUVNZM0x0OUNEQVV0NmN6T1c2OGsyWGowbTYyU2RiNDFubFR0dDRZSm5NVVByV0d0WHB1TW9naUdrVk1rT2lDWHZGSDhTcG1NcllCNE5rMzRlQ3BuYUtXZWMwNG9qRjdPTlZjdDNIVXFuTzhuelFEY3lweVF2aWE4QmxxdEtvU3F2RGxCamEtN0wzb2NjR3RhV1VjOVdEOW1EeGhwLUZNdmowM2ZYMmh2Y0Q1a2RjOXZadV9tMGlOV1hRUElNZWdaZ1JqbUM2bVFmb2tMX19R?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "La Libertad",
+          "total_notas": 2,
+          "total_medios": 2,
+          "medios": [
+            "Diario Correo",
+            "La República"
+          ],
+          "articulos": [
+            {
+              "titulo": "Derrumbe en mina deja cinco fallecidos en la sierra de La Libertad",
+              "fuente": "Diario Correo",
+              "fecha_peru": "2026-12-19 06:38",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLXRpR08wdXVBc2c0RjBCTWhhSV9aS3dWTWwzLWtUVXczNksxRUp5d25PUTBiUllqTTZiUXJ4WHNlelVzanBVUUNURER6MHFVMUpMVDZGbFVYekJPTkIzOHpEanJ1d1ZJdWlmdktxM2lVNjBrMk81N182VFNiVXRDYzBhWml0Y1ZwNGVzQ2ExMUpob0RJY1JoNTA1N3Y0WHFxdXZ2YWc1Y2xQei02YzA1cVJ2b0czQnZuTUwzbEVoai1WZ9IB1gFBVV95cUxPUVNZM0x0OUNEQVV0NmN6T1c2OGsyWGowbTYyU2RiNDFubFR0dDRZSm5NVVByV0d0WHB1TW9naUdrVk1rT2lDWHZGSDhTcG1NcllCNE5rMzRlQ3BuYUtXZWMwNG9qRjdPTlZjdDNIVXFuTzhuelFEY3lweVF2aWE4QmxxdEtvU3F2RGxCamEtN0wzb2NjR3RhV1VjOVdEOW1EeGhwLUZNdmowM2ZYMmh2Y0Q1a2RjOXZadV9tMGlOV1hRUElNZWdaZ1JqbUM2bVFmb2tMX19R?oc=5"
             },
             {
-              "titulo": "Devastador huaico en Huancavelica: Sube cifra de fallecidos a 21 personas y 13 desaparecidos | VIDEO",
-              "fuente": "Perú 21",
-              "fecha_peru": "2026-12-18 12:23",
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRl9kN1lFc0FhM1pJT1BkeXV0czVvb3lXTEx1YWc4VFZCOW1qOXpwUXo4dThsZE5ZSXBsUFRmWER1UWdoOWRiUWhhbEUxdV9ZTkIteE1ZOVdrYzNReFQ0aDEwa2VBbmJPeC12TkMwaC1BQmpmU2s2QzUyUHlHamppZWpxOE4tRkd5akFxSGIwbTZnekJvRzdXNzhNa3p3M2hPYjhFWTVmVEI1UjNzN0tr?oc=5"
-            },
-            {
-              "titulo": "Deslizamiento en Huancavelica deja 19 fallecidos",
-              "fuente": "Gaceta Perú TV",
-              "fecha_peru": "2026-12-18 11:55",
-              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUy10MktWSVotdlJuZ29hQ3pRVkJhblZkeWRrM3h1RG5QRjEzdzQ5aFNqWE1kSmt2bThRNTZCeFhtdVczdms5NnNnQkFtY1kyMmYyZGFndDdNcTZTLVZUYkdaQTRhUlNCYmNCdEcxUWdDMG43SWM3bVdCM05zMXcyakp2bDRIZS1ubm1vZDd3?oc=5"
-            },
-            {
-              "titulo": "Ascienden a 19 los fallecidos por deslizamiento de tierra en Huancavelica, Perú",
-              "fuente": "Yvke Mundial",
-              "fecha_peru": "2026-12-18 11:25",
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd1d1Wm5oS1YzUmZfNkF4V1JRbG4tOWlXcWhJcHVjREhlUGR4TXZyajItVjBjVnBwcVY2dVNpaW5YdjAzNnIyYmJWSHFlZTB5SG9uYlJwWTFDdlE4YUc3ZFFmU09za1pxWGpFSzl2VmJaZnd1UmowVEYwODczTG1aWThlb3NqUVJTdWo3VG53VVBTYjNaQThSeHQ4SkcyQVI0SVJxQjNkYXdsV0U?oc=5"
-            },
-            {
-              "titulo": "Deslizamiento en Huancavelica: Gobierno Regional confirma 21 muertos, 8 de ellos menores de edad y 4 desaparecidos",
-              "fuente": "El Comercio Perú",
-              "fecha_peru": "2026-12-18 11:07",
-              "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNVnlkSk1Ba1B1aGE0UGF6SVhGMElHYjR1SVpPZjZGNnRaclRNVUdkNEVJemZUaHJSX0Jsamg2blhiNTNfRFFkVEpIWURlekVsbnVDTk5oWFZXM3ItYjE0QW9uMDZsS2NEWmF4MVJLVXRpU3BPa0JBMVVuSkZERFUtLWMtZXNsLVpuTmRwZUJzV1AtQm1HQVZ3dVNJSmJSa2FDUDNDeENFUzdRUUY2VjJjMUl5dTR0aU9aVk9sVGNvcnhHMzRwT3lNSHJ3QTYxMTRPbTZiN0dXQURFdEFRR2dDWWwtd3JqeFhfWm1vbFZlUzJiR3UxSnBYeWxtNllEeGhhM1N0VF8wRl9BbnBjXzlTYWFENELSAagCQVVfeXFMTllOdEwtZFI4LU1OMnZERXZpQlM1X0V6aVhxUV9WYkMxTDdON0hucEV6d2xzQ1BMSV9LS3NIeGJ3eGV6b0V6OU5nWWNmVF9WS1NBUVpCcGZxRDV4ejJDaU0wcnJKY0FfajJndGZHdUpBU2V4MjBoOWJ1T1RSUk42dmI0ZDFpcThPaWFkaGRkNVhGRlVBZnc4MFF6SzdrZ2NrZGZScjlBZ1p1SUx6WTYtcVBWbVZPUmZXVS16MG42VjhQeS1MbnYzaVNYb3hBQnAzUDdndVFuU1d2Wjd1OHdZVFRJV0FhcGxYd1F6Q2lpOWp1X2hVSlF5NlZIRVNLa2U0dnY0THdlMGxwOVk2bnFXcVV4djJRa1lSQk1GTFRSeS1ta3FIcXAtT1Y?oc=5"
-            },
-            {
-              "titulo": "Tragedia en Huancavelica: acumulación de agua de lluvia en puquiales originó deslizamiento",
-              "fuente": "Agencia Andina",
-              "fecha_peru": "2026-12-18 11:07",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQmswNzAzczVnMDBwWld4YURGcFRlODlqQWtxT0MzTV9OTk1uQ3l3YVNSVkFRSGZLWUROWGV4YnhCdkI4eEltZmtLRUdsUzJVc2lFRUJ3TWhwdEd4UVBVZDM5U252cm92MVhRX3JOdy1yQ2piSEdvV3gtN25VOF9iVU5CWktQYXo0VXUwWmd2NGl0cjVQWkJHc3YzS0VLYlYzcVNKQTBnRVBseTlDQl9NM1hkbGxzbzQzXzh5V0ZTY1c4QQ?oc=5"
-            },
-            {
-              "titulo": "Huancavelica: acumulación de agua de lluvia en puquiales habría provocado deslizamiento que dejó 21 fallecidos",
+              "titulo": "Derrumbe en Quiruvilca: cinco mineros mueren sepultados en el socavón Río Negro, en La Libertad",
               "fuente": "La República",
-              "fecha_peru": "2026-12-18 09:40",
-              "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNamxqcm9jREpkOXBURlRHZ2V6QVJ3TVBOcl9GUmtTMU5WaUg1YjhQUm95OGtPRk96QzNObWhLSFNuOTBzWG44QnNsVHhySjNTTFppVzFuWUhiZEpNS3NoTUxJaEhzYlB2emxQNDYxS2lDTHBlckVkak9rb09HWGdjcXV5ZHBiekJLeGZyRS1PYVVNeEJGUmpiVUdncHo3M3V5bUtUNG1JZFREdXU3LWd2YjV2ZVJabWJlMUY4Y2VPYzhXWFEzSG5Ga0U0Z2dhQlhHcTd1Zk92WWFRNldUVWJsajBIN09GNXhoMFdlbEFRa2vSAfYBQVVfeXFMT19YUll4QUJkWTFWWlNKa0JVNWJDYXoxdkdKQXJtVHR0MHV2YWtYTERwWGgtQ3B2ak1VeGtqSmhJbjlHYWVESVk5aHA2VEwxeld1amY1Vjl2RUI2R1g3UkF2YVVlYk05OE1mcm91WXB3OWYtZlpiMldKclk5ck5Oa0ZoM1hwMWEybEVqVjVRenl5cEctMXJBcWNZQjVFdms5RW1ZX1N1Q2pPcllldXlOSjVsZnRsZXR3RHM3czR4UTRuMTkxWVVhTXBoQWRpV0ZqU2dzWk1jSkpGZERJcVJ2Wm5HNXBtQUg0bUtUclNXdFNrVVpFcWJn?oc=5"
-            },
-            {
-              "titulo": "Aumentan a 19 los fallecidos por deslizamiento de tierra en la región de Huancavelica, en Perú | #ElUniversal | #EUVzla",
-              "fuente": "Facebook",
-              "fecha_peru": "2026-12-18 08:43",
-              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOTFTdFA3U3cyVWRndHZLQXY1cTl5a0xMN0RNS0JrS2lzZzFoUG5IZHpScEtTMHU5cHVheGFyS3ZvT1M2dzJmNGFZTUZldFJlamJzR1g0VnFXUEJNWjJZMUhJazZDazlnem5HMlo0Q2ltclVTWnA2YW82QVVsWHIwRGI5aW9UOGpIX0UyLW9NTzJRNTQ4NDJFal9VLWNmTS13YTdlbll2WDZtVG1ySjZFdmloM2VyeW9kZUpMT1VCcUFjdFUxMVlNMjlSdnBDM3hpTFhBNE9HdmVidVQzeEk0?oc=5"
-            },
-            {
-              "titulo": "Aluvión en Huancavelica: continúa la búsqueda de 10 desaparecidos tras deslizamiento que sepultó viviendas",
-              "fuente": "Infobae",
-              "fecha_peru": "2026-12-18 08:00",
-              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRm1FRENpS0pXOFgtZVN6YjRGZjR2M3RCY3JudW5rbE5wbkRkbUlCaDdJSkR3Xzd3VVZ5enJ1RlhYMEJDQ3A4ZUxzWGRja2N2T2EzSzBMN2U4V1ctNmRYTFN2bHQyaGdZdnZ3ZGVqZzJLUEhfWFlVQTdZOXJycVFvTHMzbTJ3OEp5R1dDSG1sYzlQb09USTZuaVRJVFQxR2JhYnhjdnZaNG1XNHJnQ1JxdmlFcWtsZllERDEtblBnWFJtQng3TmFUR0dsc3lWVklicEsxWVlVR1FURnl5cTBR0gH6AUFVX3lxTE8ya0hMb3JybWVQbFQ0WDVIemxnQ1Q2bmJ4WFVSWmtDd09yZ0IzUWJDcXJRWGhEY3ZtX0xWODJtR05LV0dPRlBxNE9nRXJtU18zZllwb1E1Q2tlYXJSM2ttTmR3Y0ZTYkdXNFhhNHpqZ1V4cW1IVUZKOThtbE5va094WEluN0xhNHcxY3JyMm4wQ2lCZFd2bnN3N09sTmtJQnAyenFycjNZTFJBRnJXOURpQVUtc1VQTFUzVkg3aHFWWjVxbmJ5NFduQmpxSjVTWVVSWlZ0cjdlYnloOV9VZ08tUG1sVkpsOHJ5RzVzVDg2Yy1oZ3lqZF8wemc?oc=5"
+              "fecha_peru": "2026-12-18 14:06",
+              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMHR4YVpsT2d0UWdHNnBGX0p5R0RVNlBDai1fdjJjQTNmZ25QMWdBM0RiVEVYbjcyRHVqTzR0dzk2Ul9ZT1ZtOWM3elJ3YVZaWUQyME1NVklFSk9XaF9hVmNKdmVHTTZUWk80WkpQQ21CTUE4d3dnWDdjUWw0a05QYWR1VlNwb0NHVFFra0IzVU8wclNvYnlTWXctQ2w3dUN3ZG1oYUhQVW5YdW81eVluMW5xZ2NHSEhoNTJjTG51WWlod1UwUmtYak1Od3JpNFJfcE1rMmFkYUFMQlnSAeABQVVfeXFMUEgxUk1KOEduMGs1dzVJSmdMbEc0YlpDc0R4U0RGTEc3UmlnQTBubDFxSDNZZUZKWEV5QlpMQUVXTlNHbUNqSGdsRzVMX3VDbnV0cmMyaUdzUWlEeHZuVDZ4cGJtU0k0RmlzSm1MM21QYndTbmR4QnFRbkhWU2YtNlBLeUVRNmM3NkhmVFF5eGFtbjBKZUlBenA2dFVKTDZROG5LRlpYWGRHRzVfaHFQbkVOQkxDdk1kZG5fcldBNUFtS192YWRHZGhBWkpiZ3V5RzA2aFVLSlVrRjhOTDlpYkU?oc=5"
             }
           ]
         }
@@ -263,116 +275,6 @@
               "url": "https://rpp.pe/peru/actualidad/ancash-coer-advierte-sobre-lluvias-intensas-en-18-provincias-de-la-region-noticia-1723506"
             }
           ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -71.537,
-          -16.409
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_f3e1c388efe9",
-        "capa": "noticias",
-        "categoria": "huaico_deslizamiento",
-        "titulo": "Huancavelica: joven continúa la busqueda de su padre tras deslizamiento de tierra en Ascensión",
-        "descripcion": "Reporte de RPP Noticias. Ubicacion aproximada: Arequipa.",
-        "fuente": "RPP Noticias",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-18T23:01:11Z",
-        "fecha_peru": "2026-12-18 18:01:11",
-        "url": "https://rpp.pe/rotafono/emergencias/huancavelica-joven-reporta-a-padres-y-hermana-desaparecidos-tras-deslizamiento-de-tierra-en-ascension-huaico-video-noticia-1723176",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Arequipa",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "RPP Noticias"
-          ],
-          "articulos": [
-            {
-              "titulo": "Huancavelica: joven continúa la busqueda de su padre tras deslizamiento de tierra en Ascensión",
-              "fuente": "RPP Noticias",
-              "fecha_peru": "2026-12-18 18:01",
-              "url": "https://rpp.pe/rotafono/emergencias/huancavelica-joven-reporta-a-padres-y-hermana-desaparecidos-tras-deslizamiento-de-tierra-en-ascension-huaico-video-noticia-1723176"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -79.029,
-          -8.112
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_dc70ce61265d",
-        "capa": "noticias",
-        "categoria": "huaico_deslizamiento",
-        "titulo": "Derrumbe en Quiruvilca: cinco mineros mueren sepultados en el socavón Río Negro, en La Libertad",
-        "descripcion": "Reporte de La República. Ubicacion aproximada: La Libertad.",
-        "fuente": "La República",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-18T19:06:34Z",
-        "fecha_peru": "2026-12-18 14:06:34",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMHR4YVpsT2d0UWdHNnBGX0p5R0RVNlBDai1fdjJjQTNmZ25QMWdBM0RiVEVYbjcyRHVqTzR0dzk2Ul9ZT1ZtOWM3elJ3YVZaWUQyME1NVklFSk9XaF9hVmNKdmVHTTZUWk80WkpQQ21CTUE4d3dnWDdjUWw0a05QYWR1VlNwb0NHVFFra0IzVU8wclNvYnlTWXctQ2w3dUN3ZG1oYUhQVW5YdW81eVluMW5xZ2NHSEhoNTJjTG51WWlod1UwUmtYak1Od3JpNFJfcE1rMmFkYUFMQlnSAeABQVVfeXFMUEgxUk1KOEduMGs1dzVJSmdMbEc0YlpDc0R4U0RGTEc3UmlnQTBubDFxSDNZZUZKWEV5QlpMQUVXTlNHbUNqSGdsRzVMX3VDbnV0cmMyaUdzUWlEeHZuVDZ4cGJtU0k0RmlzSm1MM21QYndTbmR4QnFRbkhWU2YtNlBLeUVRNmM3NkhmVFF5eGFtbjBKZUlBenA2dFVKTDZROG5LRlpYWGRHRzVfaHFQbkVOQkxDdk1kZG5fcldBNUFtS192YWRHZGhBWkpiZ3V5RzA2aFVLSlVrRjhOTDlpYkU?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "La Libertad",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "La República"
-          ],
-          "articulos": [
-            {
-              "titulo": "Derrumbe en Quiruvilca: cinco mineros mueren sepultados en el socavón Río Negro, en La Libertad",
-              "fuente": "La República",
-              "fecha_peru": "2026-12-18 14:06",
-              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMHR4YVpsT2d0UWdHNnBGX0p5R0RVNlBDai1fdjJjQTNmZ25QMWdBM0RiVEVYbjcyRHVqTzR0dzk2Ul9ZT1ZtOWM3elJ3YVZaWUQyME1NVklFSk9XaF9hVmNKdmVHTTZUWk80WkpQQ21CTUE4d3dnWDdjUWw0a05QYWR1VlNwb0NHVFFra0IzVU8wclNvYnlTWXctQ2w3dUN3ZG1oYUhQVW5YdW81eVluMW5xZ2NHSEhoNTJjTG51WWlod1UwUmtYak1Od3JpNFJfcE1rMmFkYUFMQlnSAeABQVVfeXFMUEgxUk1KOEduMGs1dzVJSmdMbEc0YlpDc0R4U0RGTEc3UmlnQTBubDFxSDNZZUZKWEV5QlpMQUVXTlNHbUNqSGdsRzVMX3VDbnV0cmMyaUdzUWlEeHZuVDZ4cGJtU0k0RmlzSm1MM21QYndTbmR4QnFRbkhWU2YtNlBLeUVRNmM3NkhmVFF5eGFtbjBKZUlBenA2dFVKTDZROG5LRlpYWGRHRzVfaHFQbkVOQkxDdk1kZG5fcldBNUFtS192YWRHZGhBWkpiZ3V5RzA2aFVLSlVrRjhOTDlpYkU?oc=5"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -72.96,
-          -15.29
-        ]
-      },
-      "properties": {
-        "id": "igp_2026-0870",
-        "capa": "oficial",
-        "categoria": "sismo",
-        "titulo": "Sismo M3.5 - 11 km al SO de Cotahuasi, La Unión - Arequipa",
-        "descripcion": "Magnitud 3.5 | Profundidad 16 km | 11 km al SO de Cotahuasi, La Unión - Arequipa | Intensidad: II Cotahuasi",
-        "fuente": "IGP (CENSIS)",
-        "confiabilidad": "alta",
-        "severidad": "baja",
-        "fecha_utc": "2026-12-18T17:06:14Z",
-        "fecha_peru": "2026-12-18 12:06:14",
-        "url": "https://www.igp.gob.pe/servicios/api-acelerometrica/ran/file/20260870_20261218_170614.pdf",
-        "ubicacion_aproximada": false,
-        "metadata": {
-          "codigo": "2026-0870",
-          "magnitud": 3.5,
-          "profundidad_km": 16,
-          "intensidad": "II Cotahuasi"
         }
       }
     }
