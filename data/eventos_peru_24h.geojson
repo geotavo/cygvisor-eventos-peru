@@ -1,10 +1,10 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "actualizado_utc": "2026-12-19T06:43:42Z",
-    "actualizado_peru": "2026-12-19 01:43:42",
+    "actualizado_utc": "2026-12-19T12:56:59Z",
+    "actualizado_peru": "2026-12-19 07:56:59",
     "ventana_horas": 24,
-    "total": 8
+    "total": 6
   },
   "features": [
     {
@@ -20,25 +20,27 @@
         "id": "newsgrp_e97ff3c707aa",
         "capa": "noticias",
         "categoria": "huaico_deslizamiento",
-        "titulo": "Brigadas del Minsa atienden emergencia por deslizamiento en Huancavelica",
-        "descripcion": "33 notas agrupadas de 25 medio(s) en Huancavelica.",
-        "fuente": "Gaceta Perú TV (+32)",
+        "titulo": "Quinta Boliviana en Huancavelica enfrenta búsqueda tras huaico y pérdidas",
+        "descripcion": "23 notas agrupadas de 18 medio(s) en Huancavelica.",
+        "fuente": "Gaceta Perú TV (+22)",
         "confiabilidad": "por_verificar",
         "severidad": "alta",
-        "fecha_utc": "2026-12-19T06:28:30Z",
-        "fecha_peru": "2026-12-19 01:28:30",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbUg3WnpfclZuWnJaZlpPRXFrdnVCX2d6OS1jUGN2YkNjQ0VQVndDNTR2a2pPOUkzUFpsVnJhUFVyUWFiYVlhYjVxNTN0NkhsVlUtSUxtTGk0X0xLTW1MTTd6b2tZa1BSbWx0NW5aUzJoendDVUU5N0dqUU0xaXhWZ2lEYjRkV19qbWlHYnZiRFIwaHJrTG9KWERmaUx4cE9WYm1lVTZNalJ1TF9ZeEE?oc=5",
+        "fecha_utc": "2026-12-19T09:06:24Z",
+        "fecha_peru": "2026-12-19 04:06:24",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUDhKN2F1c1NEeUNOVjI2SUV1OU4ta2VVQ3lwQWh6MzlEclUwVk5zVkJ2ckdZWjl6Y2Ixekc5ZWJoSi15eVdkUVR5dTlzVFhsUWJsRWVYMVNDNEhzX3RGTE5TckJxdmg4YjQ0cmhvSHdRY1g3Y1V6b1BIaF9Gbm1zTk8zN2NSczBlR1pwc0JlVU9waE5vN3RsS2E0cG9pWW1weWlzd2V2LUdMRHN5Tjc0?oc=5",
         "ubicacion_aproximada": true,
         "metadata": {
           "lugar_detectado": "Huancavelica",
-          "total_notas": 33,
-          "total_medios": 25,
+          "total_notas": 23,
+          "total_medios": 18,
           "medios": [
             "Gaceta Perú TV",
             "Agencia Andina",
             "RPP Noticias",
             "Exitosa Noticias",
             "tvperu.gob.pe",
+            "Cactus24",
+            "Yahoo en Español Vida y Estilo",
             "Portuguesa Reporta",
             "Canal ViaX",
             "Il Globo",
@@ -46,32 +48,23 @@
             "Cinco Radio",
             "Facebook",
             "Perú 21",
-            "Forbes Perú",
             "Yvke Mundial",
             "El Comercio Perú",
             "La República",
-            "Infobae",
-            "Diario Correo",
-            "teleSUR",
-            "Curadas.com",
-            "Euronews",
-            "Diario CAMBIO22",
-            "América Económica",
-            "Telemundo",
-            "El Confidencial"
+            "Infobae"
           ],
           "articulos": [
             {
-              "titulo": "Brigadas del Minsa atienden emergencia por deslizamiento en Huancavelica",
-              "fuente": "Gaceta Perú TV",
-              "fecha_peru": "2026-12-19 01:28",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbUg3WnpfclZuWnJaZlpPRXFrdnVCX2d6OS1jUGN2YkNjQ0VQVndDNTR2a2pPOUkzUFpsVnJhUFVyUWFiYVlhYjVxNTN0NkhsVlUtSUxtTGk0X0xLTW1MTTd6b2tZa1BSbWx0NW5aUzJoendDVUU5N0dqUU0xaXhWZ2lEYjRkV19qbWlHYnZiRFIwaHJrTG9KWERmaUx4cE9WYm1lVTZNalJ1TF9ZeEE?oc=5"
-            },
-            {
               "titulo": "Quinta Boliviana en Huancavelica enfrenta búsqueda tras huaico y pérdidas",
               "fuente": "Gaceta Perú TV",
-              "fecha_peru": "2026-12-19 00:26",
+              "fecha_peru": "2026-12-19 04:06",
               "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUDhKN2F1c1NEeUNOVjI2SUV1OU4ta2VVQ3lwQWh6MzlEclUwVk5zVkJ2ckdZWjl6Y2Ixekc5ZWJoSi15eVdkUVR5dTlzVFhsUWJsRWVYMVNDNEhzX3RGTE5TckJxdmg4YjQ0cmhvSHdRY1g3Y1V6b1BIaF9Gbm1zTk8zN2NSczBlR1pwc0JlVU9waE5vN3RsS2E0cG9pWW1weWlzd2V2LUdMRHN5Tjc0?oc=5"
+            },
+            {
+              "titulo": "Brigadas del Minsa atienden emergencia por deslizamiento en Huancavelica",
+              "fuente": "Gaceta Perú TV",
+              "fecha_peru": "2026-12-19 04:06",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbUg3WnpfclZuWnJaZlpPRXFrdnVCX2d6OS1jUGN2YkNjQ0VQVndDNTR2a2pPOUkzUFpsVnJhUFVyUWFiYVlhYjVxNTN0NkhsVlUtSUxtTGk0X0xLTW1MTTd6b2tZa1BSbWx0NW5aUzJoendDVUU5N0dqUU0xaXhWZ2lEYjRkV19qbWlHYnZiRFIwaHJrTG9KWERmaUx4cE9WYm1lVTZNalJ1TF9ZeEE?oc=5"
             },
             {
               "titulo": "Tragedia en Huancavelica: deslizamiento deja 21 muertos en distrito de Ascensión",
@@ -102,6 +95,18 @@
               "fuente": "Gaceta Perú TV",
               "fecha_peru": "2026-12-18 19:00",
               "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGRUdzN2N0Zxd25ZTlJwVFBROHZrdFF0NFJjaTNoTFM0eWhucG5NZks0eHVoX3NqODYwUWJUWXJtRFBMeEx5RnMzZG1kSG9wQUl5aWNEMk9iZldrbTdFWTNwY2ozNVRRVUdFVy1NN3BwQVRaQTQ1LWRjaDlvRmRWMVNiWG9idzQ4NUJGOGJuRHhDclppNjNUeklCcGFpNFN0TGlB?oc=5"
+            },
+            {
+              "titulo": "Ascienden a 21 los fallecidos tras deslizamiento en Huancavelica y declaran estado de emergencia",
+              "fuente": "Cactus24",
+              "fecha_peru": "2026-12-18 18:09",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS3lTc2UzQ3h2MkhOSEVrd0ctbUhkaTBENXY0Yy1CWVMwSDFDTzFfUUlWUnEtS3hiaU5KUzVsRmg5TEVRdk82SGtPcUN1dG9CbzVEd1gzd0ZGUU5qektNRUZQZWtvRE5BVHJZaVB6em80Z21IWk96OGVWbWFiNFBLMXljMEJabXBSd2g5Z2xxOE11RElzX1daYURfeDFBYlJiem4yOGZrQTk3RDI2ejlNcVNMRE9LOUk0eHpWWjRR?oc=5"
+            },
+            {
+              "titulo": "Rescatan a niña sepultada viva tras un derrumbe en Huancavelica, Perú",
+              "fuente": "Yahoo en Español Vida y Estilo",
+              "fecha_peru": "2026-12-18 16:15",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORlZBSFlPYXd5Ym1YR3VyNkFrUS1kRDcxcW5OSi16VGJEZUUxYzlvZDZ3SW1uZkx4UHF5UWJ3QjBSeWZ2UnNXQTZld2JENzVXVy0yOGkwSVhsRWdRWEQ4NlNZVlNnR3pOQmR2ZUdpcEx2NXdJV0d4MVc5RTVFVVpOd0p0Y3hLN24yNkljMUg2OVFSLU13Y1VrQQ?oc=5"
             },
             {
               "titulo": "Aumentan a 21 los fallecidos por deslizamiento en Huancavelica, Perú",
@@ -146,12 +151,6 @@
               "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRl9kN1lFc0FhM1pJT1BkeXV0czVvb3lXTEx1YWc4VFZCOW1qOXpwUXo4dThsZE5ZSXBsUFRmWER1UWdoOWRiUWhhbEUxdV9ZTkIteE1ZOVdrYzNReFQ0aDEwa2VBbmJPeC12TkMwaC1BQmpmU2s2QzUyUHlHamppZWpxOE4tRkd5akFxSGIwbTZnekJvRzdXNzhNa3p3M2hPYjhFWTVmVEI1UjNzN0tr?oc=5"
             },
             {
-              "titulo": "Gobierno declara estado de emergencia en Huancavelica tras huaico que dejó 21 fallecidos",
-              "fuente": "Forbes Perú",
-              "fecha_peru": "2026-12-18 11:58",
-              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdmZJeDM5c2JhR1pNclNoa3hGR2NBM3VFcmRsZFVJaUl6T0pSZTlMakVSNTZsUEZ3dldINjJRaGN4X1lBbG9ReTlfV0RUWjFTNmFwWnlpQXQwdFJPWk9YemQ1dExPRW9mdEVQTHhYSGU1aDdTSVZ5YkEtM1ZlVDZWeWZxeU1XVUpJWHBJUHhLdWhJZkNHTFJaYzM3eGE4bXBocXc4Y3g0bW52Q0tHc0oyUG0zcnV2Mnc0TzR2dktGbnZVc2xlV2lURA?oc=5"
-            },
-            {
               "titulo": "Deslizamiento en Huancavelica deja 19 fallecidos",
               "fuente": "Gaceta Perú TV",
               "fecha_peru": "2026-12-18 11:55",
@@ -192,72 +191,6 @@
               "fuente": "Infobae",
               "fecha_peru": "2026-12-18 08:00",
               "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRm1FRENpS0pXOFgtZVN6YjRGZjR2M3RCY3JudW5rbE5wbkRkbUlCaDdJSkR3Xzd3VVZ5enJ1RlhYMEJDQ3A4ZUxzWGRja2N2T2EzSzBMN2U4V1ctNmRYTFN2bHQyaGdZdnZ3ZGVqZzJLUEhfWFlVQTdZOXJycVFvTHMzbTJ3OEp5R1dDSG1sYzlQb09USTZuaVRJVFQxR2JhYnhjdnZaNG1XNHJnQ1JxdmlFcWtsZllERDEtblBnWFJtQng3TmFUR0dsc3lWVklicEsxWVlVR1FURnl5cTBR0gH6AUFVX3lxTE8ya0hMb3JybWVQbFQ0WDVIemxnQ1Q2bmJ4WFVSWmtDd09yZ0IzUWJDcXJRWGhEY3ZtX0xWODJtR05LV0dPRlBxNE9nRXJtU18zZllwb1E1Q2tlYXJSM2ttTmR3Y0ZTYkdXNFhhNHpqZ1V4cW1IVUZKOThtbE5va094WEluN0xhNHcxY3JyMm4wQ2lCZFd2bnN3N09sTmtJQnAyenFycjNZTFJBRnJXOURpQVUtc1VQTFUzVkg3aHFWWjVxbmJ5NFduQmpxSjVTWVVSWlZ0cjdlYnloOV9VZ08tUG1sVkpsOHJ5RzVzVDg2Yy1oZ3lqZF8wemc?oc=5"
-            },
-            {
-              "titulo": "Deslizamiento en Huancavelica: seis personas siguen desaparecidas y evalúan 70 viviendas afectadas",
-              "fuente": "Diario Correo",
-              "fecha_peru": "2026-12-18 07:56",
-              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQLU13T05UeTZPNWFweVY4dzJ4RlBEcjZuV0pOdHc1QjZPd3lUdmRMZlhqM1lKM1RDUUJxZjBCdFFFUFJGM18wQ21OUC1LeXI1RmdYeXRFOHFlWHZkMWVweUJTcWMyYkFTME0yTklta2lmMWQ3MWxkbXlvaWZLOURmLU9MYTFRdUZzZVAyMVcydF9sbHRyR1JsYnhxcVpYdmpraGtpMmh4RG5SRVMwcThoY1FISGZHVXlQZHJMTjBMX2sxZWViMlVwdnFvb0tHREpReWtKbEcxUG5WTWszemZ4eVBvalFrUdIB-gFBVV95cUxPV3Q0UlZJZmhlc1hOWnpFa29fWXNRLVJGQ2RmUWNuNWZnZnk5TVNMXzRkRnQ0UmxidUY2STV0aGdvTXctOHlaYWlyd2ZHclRyTG93d1cwcVl5Wk8ybkhQTUNlaUdJRzFBMDFoT0hmUENlT2lfelhkY1pJWS1FVFEteXBzZnFiYjl0ZXRwbDlWNjBvQ2szMmJVN1VBblYyM3IxLVUtaVVvV1RvSkR1dFBpdW1DY1hEaWhad2MyVDcxSlhxZUhTQkEyZE5MYlpIa213ZEtZZGNwYzYxWWVGQmN2TjJBZFhibnk0alZPZEFIWUZRMkhZVEdZZG9n?oc=5"
-            },
-            {
-              "titulo": "Deslizamiento en Huancavelica: \"Hay 19 fallecidos y 10 desaparecidos\"",
-              "fuente": "Infobae",
-              "fecha_peru": "2026-12-18 07:54",
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd1pwY3hWS3h5MzFvRUNxUF9uQ0pfOXA2N2VZUDR4RkowQ2RzZGxNMzRDUzFsR2RDLVFJTHcxY1hURFgyaUZlRTFDeXA4QTlaSFFmZE9Udi1OX1lnTzh1VWJhRENtVGZ0Y3Qyd3ctTnp3S09pZGRhWk9aaUQyZXdhVFh2SDFibG1UM3ZNcEJKOUpNcVh3N291b3BXVDdOUEhBTm9kbkYxOFgyd0UxN1BzaA?oc=5"
-            },
-            {
-              "titulo": "Huancavelica: Gobierno declara en emergencia Ascensión tras deslizamiento que deja 21 muertos",
-              "fuente": "La República",
-              "fecha_peru": "2026-12-18 07:33",
-              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTDNYbzAweGpSY1p2ekVrWjVZeWM5YzJRNGg2UndwZGsyYW82TzU2T1AwWmJDOU93b1M0eEdhdXB1UUY3YndFeUlnMmlBaVhfQ1kyU2ZiYXFxdG5oeXZXUXAxZ1h0Ykd1dTVzNXNTRXh6OWdfSHBMdzBUY19OT0VMd1dodVRLRnNWLVlBTjJDTFBRcy1IMUhGOFZ4Mm04Sm1HQkprYzZ0VWtTVlpEcUpNSVNGa0NtcE5JX3VTMDUzUzNOTHJlNzU5ZHhnV3NpUzBwdlMzejE0eVFVaWfSAeABQVVfeXFMTUVPb0I2em9GYmRLdE1xWE1MM3M2V0FiMEpNNldxNzM1VEJaREJlbjJlVWUtQWdwYV9iZHFZalF0dXpoZkJGX05LRl9GcGFsbDZ6M3QweW1ORk5OMXR5QTZhUEdXMXpjRTRMQnJva1FNZEhsZ2RCTFI1WjBzZldmY0pBLWpRUGVObm1SRmwxeE9seVAxMWoxUEVxUjZoNnQ0Nk9scko4NVZraGhPV1lVeThMZDdrbl9FdjlIbG9Nd28wZHlOcldGYloxOWhURkFaV00zNzhCVER5TVd0WHFPalU?oc=5"
-            },
-            {
-              "titulo": "Huancavelica: Gobierno declaró el estado de emergencia en el distrito de Ascensión tras fatal deslizamiento",
-              "fuente": "RPP Noticias",
-              "fecha_peru": "2026-12-18 06:25",
-              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPc054a2RETVZLU182cUhYNGZ2UXJCZ3hRVDdUUC1JOVp5NzdvU09Ra1dIVFdQM0Zxb0ZwSkZYeGdBT0VaQkczVFBoQnJlcE0xR1hRMXpZeGdKVFVta0ZOb3RUelF0Zkc3QldxckVMa05jZEM3SS1MSm1XQlRweXdyNHpwMnRGR0t5TjYwUHNQYmNZeTYzdmJYc25QZXN1TENad3p6U1ZTSUhUUzN2ZW5aTHN4eFlBQkJEVk52ZTBQNV9YT25QTVFqMURyQjdTUm5YZGlFemRtaXdGRjh0VWJLTUxWeUZFcVJGcExF?oc=5"
-            },
-            {
-              "titulo": "Asciende a 19 cifra de fallecidos por deslizamiento de tierra en Huancavelica, Perú",
-              "fuente": "teleSUR",
-              "fecha_peru": "2026-12-18 05:27",
-              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWk1rR2gwdmtmRnRjYzRoY252cG1vVVcxN0lZNW9sVTJFRzdJYlluQ2p4MFI0aW5jZDJDQlo1eTNpN3o3TEhqWHhoN2d1WFVSbHhQZk5vcGYwdTNHRkxDajMzZXB4enZiQk9CTHowWjdHUjlWWVRaZDJzVnFZaGY3cXpPUE9zcE13OFZCRWliVmV3Zw?oc=5"
-            },
-            {
-              "titulo": "Aluvión mortal en Huancavelica deja 19 fallecidos en Perú",
-              "fuente": "Curadas.com",
-              "fecha_peru": "2026-12-18 04:46",
-              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNnFCUkljSFBKWDFfa3ZPNFJraXIySzFtTlBEZThRX3NQTmhLQk9rUnJFMFg2M2lsakVOMTVCM2pvWWltMkFUVFl0Z09peFQ2SUxHdHctLW9ZUUhqS08wUWpUaWRSQUtLTEZ2TEsyRXBVb3UxNl9QSHRoc1NKOHFHV3pwanV2dlY2TkhqUnVzOVVsYXFzN2RTNVlB?oc=5"
-            },
-            {
-              "titulo": "Vídeo. Al menos 13 muertos por un deslizamiento que arrasa viviendas en Huancavelica, Perú",
-              "fuente": "Euronews",
-              "fecha_peru": "2026-12-18 03:30",
-              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLW00V2lDNmt5NVhaVDJLbG1kbHM4U0lHNy1Za1BKTmE1T0dMdjBHVjRDb3RNUnR1aTc4ajNKS01Nc05SdDJVUXZsNjJHR0g4aFN6bkdFajJ4Y1djUVBaOHRZdHd2clZwRzl5cFRibVQxdVFlems0dG1IejBtSmJjdGFyTzNSR1llQ2U0aTNkNnZHSnZaOFZXekpsVk9fSUU2cGNZZ3NSZm9hX2FhUzgxZWU4em51VnM0dDVQd1hUNFY?oc=5"
-            },
-            {
-              "titulo": "Deslizamiento de Lodo y Piedras Deja 19 Muertos y 15 Desaparecidos en Huancavelica, Perú",
-              "fuente": "Diario CAMBIO22",
-              "fecha_peru": "2026-12-18 02:50",
-              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWE9xVzY4ajlWRzRlVS1EZ3JDVjR1T21JZjhqY3E3U0N1dF84WXpRS252dDlFUUpHZEYtdlgwSm9SYlh2dEdsQ1puQTVSNTdjLWJLaFNKNkhCdWlyNWlEQmtuU2R3eU5Hd0JrUzdUNTd6MGhTdlpnUFhPMkNEa0VFYmNOZDlzMjgyYV9YNUpHblpaTVJNM0xWcTRWYU1rSkpzdzQzejhRNFlzT2hTUmUwN0JROV8?oc=5"
-            },
-            {
-              "titulo": "Huancavelica: al menos 19 muertos y unos 15 desaparecidos por el deslizamiento",
-              "fuente": "América Económica",
-              "fecha_peru": "2026-12-18 02:44",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSU5TMlJhczJpVnhfTDc3N2tsVERRWUhmcWxPWEpKSXdfT01JdmlEODBPRWFkYTdlYjJhV1ViaVp3aUpQdWpDNENPWHFDN1duVG5jSjN0N2k5TjVMTjVNc3BHMkYxOFBSbGJLbHhfNEtBcmxGM3liaWhEM2V1dTNIbWRRN2gzQ2hLTmZvazBsakNWVEJiM3IxbmpnU3U4RE9tc3N4Y3M4MmhxRGUtam9sZDVuQmdZVnBJQVRjcFVfc3lJQdIBxwFBVV95cUxOR0JFNWpkMzV4ZjZrcE5OVDFrSlE4aWRqcGJFUDFOUWc5bXU1TVlvNUE3Zkw2eG42bTcxa3J5b0ZSV2Z3WHhQVFY0a1d3SzNaWmRZc3l1R1FEaVoyaWJzMV9pQ2xhbl91WW4xcUhrUG44b0FlYXJZdklBcXZ3dVUybElpQzBtdlBnMWtkOGxrS3dXTmlnVDFveWZhaldYMDRHM2VJaHJSVEhKNGFSN0Z2OTJIS1RReHNPbDRBTWk5dm1NZGJnV2Ew?oc=5"
-            },
-            {
-              "titulo": "Rescatan a niña sepultada viva tras un derrumbe en Huancavelica, Perú",
-              "fuente": "Telemundo",
-              "fecha_peru": "2026-12-18 02:36",
-              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQTFqSGE0N3h0dTcxNDhqSnZxdS1OOGhWa2ZfR3ppMG1qTmc5TDViVXg5c1V4VEpvZ2dSMWxqOV8tOWZNejVHazZ1V0pjeTJySldjaUJYQjg1Qm85R2NBeDBQQ3hwOWNYa1MwT2pCaE9OT1ZpTzdybUpjX0ZpRDB6LU5UTjMyWW85SUxDRUJHaUlLcmJLc0NaLWp1XzBRTGdXd1NXYk45OG10cXZFMDZtNGtHNXNEejc3Y3ZmMk1LYlgwN2xIZzByS25rZ0pwN1l5cVZKSmJvQ2trNDktdjVZ?oc=5"
-            },
-            {
-              "titulo": "Un deslizamiento de tierra en Huancavelica (Perú) deja al menos 19 muertos y 15 desaparecidos",
-              "fuente": "El Confidencial",
-              "fecha_peru": "2026-12-18 01:57",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNS1WTG5kOEY3UzhSUTJKcjMxSW9GNnpncDdoQlppLXRMSV9hemV5NXFlSGJGd3VnaXZlV1QtaTZoQVJIeWpoY3BRQ1JpdHhpeTl6NlpIT3AxblFxaWhTV3FMNkd0dTNUS2JhWmJKM1NMTXNUWVRkRjY4N3I4VngwN3ZSVS04UVBlNWEzVmNrdU1PQXFtYTA2czdRUlZ5eGMxRW1SWg?oc=5"
             }
           ]
         }
@@ -347,8 +280,8 @@
         "capa": "noticias",
         "categoria": "huaico_deslizamiento",
         "titulo": "Huancavelica: joven continúa la busqueda de su padre tras deslizamiento de tierra en Ascensión",
-        "descripcion": "2 notas agrupadas de 2 medio(s) en Arequipa.",
-        "fuente": "RPP Noticias (+1)",
+        "descripcion": "Reporte de RPP Noticias. Ubicacion aproximada: Arequipa.",
+        "fuente": "RPP Noticias",
         "confiabilidad": "por_verificar",
         "severidad": "media",
         "fecha_utc": "2026-12-18T23:01:11Z",
@@ -357,11 +290,10 @@
         "ubicacion_aproximada": true,
         "metadata": {
           "lugar_detectado": "Arequipa",
-          "total_notas": 2,
-          "total_medios": 2,
+          "total_notas": 1,
+          "total_medios": 1,
           "medios": [
-            "RPP Noticias",
-            "tvperu.gob.pe"
+            "RPP Noticias"
           ],
           "articulos": [
             {
@@ -369,12 +301,6 @@
               "fuente": "RPP Noticias",
               "fecha_peru": "2026-12-18 18:01",
               "url": "https://rpp.pe/rotafono/emergencias/huancavelica-joven-reporta-a-padres-y-hermana-desaparecidos-tras-deslizamiento-de-tierra-en-ascension-huaico-video-noticia-1723176"
-            },
-            {
-              "titulo": "Arequipa: cifra de fallecidos tras huaico en Secocha asciende a 17",
-              "fuente": "tvperu.gob.pe",
-              "fecha_peru": "2026-12-18 09:31",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHZkQi00bUNNQVpSY2hNaWd5VnJKQnNIMVR6bExuM3BhS0l2dEFybE1xVXNNUXQxb1JqWUl0VEVkT2lGWGNFWVF0bDFiMTlIMDFzU1NPSVZZbndDSzI2b2RSaXZ4MklFSGx1dW93dWVmVEVob0dIMmZkekUzcUZhTDI5Ump2dThVU3NoNjU3cm1kNHR1am9GUlVfNXdscmhiTWVZOExhMUd2MlVuLUE?oc=5"
             }
           ]
         }
@@ -447,62 +373,6 @@
           "magnitud": 3.5,
           "profundidad_km": 16,
           "intensidad": "II Cotahuasi"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -75.0,
-          -13.0
-        ]
-      },
-      "properties": {
-        "id": "gdacs_FL_1104326",
-        "capa": "oficial",
-        "categoria": "inundacion",
-        "titulo": "Flood in Peru",
-        "descripcion": "Flood in Peru",
-        "fuente": "GDACS",
-        "confiabilidad": "alta",
-        "severidad": "baja",
-        "fecha_utc": "2026-12-18T11:36:17Z",
-        "fecha_peru": "2026-12-18 06:36:17",
-        "url": "https://www.gdacs.org/report.aspx?eventid=1104326&episodeid=1&eventtype=FL",
-        "ubicacion_aproximada": false,
-        "metadata": {
-          "alertlevel": "Green",
-          "eventtype": "FL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -80.3333,
-          -5.0
-        ]
-      },
-      "properties": {
-        "id": "gdacs_FL_1104259",
-        "capa": "oficial",
-        "categoria": "inundacion",
-        "titulo": "Flood in Peru",
-        "descripcion": "Flood in Peru",
-        "fuente": "GDACS",
-        "confiabilidad": "alta",
-        "severidad": "baja",
-        "fecha_utc": "2026-12-18T11:36:02Z",
-        "fecha_peru": "2026-12-18 06:36:02",
-        "url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
-        "ubicacion_aproximada": false,
-        "metadata": {
-          "alertlevel": "Green",
-          "eventtype": "FL"
         }
       }
     }
