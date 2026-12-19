@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "actualizado_utc": "2026-12-19T20:28:04Z",
-    "actualizado_peru": "2026-12-19 15:28:04",
+    "actualizado_utc": "2026-12-19T23:21:00Z",
+    "actualizado_peru": "2026-12-19 18:21:00",
     "ventana_horas": 24,
     "total": 5
   },
@@ -20,35 +20,52 @@
         "id": "newsgrp_e97ff3c707aa",
         "capa": "noticias",
         "categoria": "huaico_deslizamiento",
-        "titulo": "Huancavelica: gobernador regional reconoce que no tenían identificado un sector del cerro Aparinacu como zona de riesgo tras el deslizamiento",
-        "descripcion": "21 notas agrupadas de 13 medio(s) en Huancavelica.",
-        "fuente": "RPP Noticias (+20)",
+        "titulo": "Huancavelica: Gobierno entregará bono mensual de S/500 a familias afectadas por fatal deslizamiento de rocas y lodo",
+        "descripcion": "22 notas agrupadas de 12 medio(s) en Huancavelica.",
+        "fuente": "RPP Noticias (+21)",
         "confiabilidad": "por_verificar",
         "severidad": "alta",
-        "fecha_utc": "2026-12-19T18:52:41Z",
-        "fecha_peru": "2026-12-19 13:52:41",
-        "url": "https://rpp.pe/peru/actualidad/huancavelica-gobernador-regional-reconoce-que-no-tenian-identificado-un-sector-del-cerro-aparinacu-como-zona-de-riesgo-tras-el-deslizamiento-noticia-1723557",
+        "fecha_utc": "2026-12-19T23:00:31Z",
+        "fecha_peru": "2026-12-19 18:00:31",
+        "url": "https://rpp.pe/peru/actualidad/huancavelica-gobierno-entregara-bono-mensual-de-s-500-a-familias-afectadas-por-fatal-deslizamiento-de-rocas-y-lodo-noticia-1723588",
         "ubicacion_aproximada": true,
         "metadata": {
           "lugar_detectado": "Huancavelica",
-          "total_notas": 21,
-          "total_medios": 13,
+          "total_notas": 22,
+          "total_medios": 12,
           "medios": [
             "RPP Noticias",
+            "notiperú",
+            "tvperu.gob.pe",
             "Gaceta Perú TV",
             "La República",
+            "Diario Correo",
             "La Verdad de Tamaulipas",
             "Agencia Andina",
-            "Perú 21",
             "Facebook",
-            "Infobae",
+            "Perú 21",
             "Exitosa Noticias",
-            "tvperu.gob.pe",
-            "Yahoo en Español Vida y Estilo",
-            "Portuguesa Reporta",
-            "Canal ViaX"
+            "Infobae"
           ],
           "articulos": [
+            {
+              "titulo": "Huancavelica: Gobierno entregará bono mensual de S/500 a familias afectadas por fatal deslizamiento de rocas y lodo",
+              "fuente": "RPP Noticias",
+              "fecha_peru": "2026-12-19 18:00",
+              "url": "https://rpp.pe/peru/actualidad/huancavelica-gobierno-entregara-bono-mensual-de-s-500-a-familias-afectadas-por-fatal-deslizamiento-de-rocas-y-lodo-noticia-1723588"
+            },
+            {
+              "titulo": "Cenepred promueve reasentamiento de familias afectadas por deslizamiento en Huancavelica",
+              "fuente": "notiperú",
+              "fecha_peru": "2026-12-19 17:47",
+              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQVJTa29ISkh0YmF6TmRWZnFvYjllYlN4RXdqMWdFcGNKWXVZNFRsaTJWM2tFUU1tTC1iZ0g3TElhdDVZWFphbUFPT1hBdThPY1RYQlpRdXVReU8yM2hQTmNsVnZIU3FXUy12Y1dhSkNFOHNjUEtlZFF1M1E4UmN6cV9IMTBzQXdfNnRRNXlrdHZ2bC1wRW5Ud24yVjVDZHlqa01aN1Y1d0g4UW5mTFV2SUxRWVRZR3JNZnoxd3BlMHZCVnljWVdGQkxJWkxWZFVMemZoa2hHcXhmWl9k?oc=5"
+            },
+            {
+              "titulo": "Midis lleva ayuda a población damnificada por deslizamiento en Huancavelica",
+              "fuente": "tvperu.gob.pe",
+              "fecha_peru": "2026-12-19 17:31",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa0dHS0V0MzdERy10Wm9tQ0p3SkJ5VlQtU3FuRm5sUFJjVnZmejVqTmkzRHJ3LWNpT01KcVRxQXdxdDRyWTFWTDVGeXdOOFpXMDJ2SGxFTDQzaHVIelF6ajc3QUltRHltcTRHcUozQkJEVUc1M3dEbVlQOHNfeEtTLWZaT2x0OVc2UVBCWkRWNlE1QXNoSUxMc0RSY2FtVVZ0akZpWklUUm14bE9oZVlaSWFkZVNxUEt1TFhn?oc=5"
+            },
             {
               "titulo": "Huancavelica: gobernador regional reconoce que no tenían identificado un sector del cerro Aparinacu como zona de riesgo tras el deslizamiento",
               "fuente": "RPP Noticias",
@@ -80,6 +97,12 @@
               "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUDhKN2F1c1NEeUNOVjI2SUV1OU4ta2VVQ3lwQWh6MzlEclUwVk5zVkJ2ckdZWjl6Y2Ixekc5ZWJoSi15eVdkUVR5dTlzVFhsUWJsRWVYMVNDNEhzX3RGTE5TckJxdmg4YjQ0cmhvSHdRY1g3Y1V6b1BIaF9Gbm1zTk8zN2NSczBlR1pwc0JlVU9waE5vN3RsS2E0cG9pWW1weWlzd2V2LUdMRHN5Tjc0?oc=5"
             },
             {
+              "titulo": "Huancavelica: Indeci advierte que zona afectada por deslizamiento en Ascensión podría ser declarada inhabitable",
+              "fuente": "Diario Correo",
+              "fecha_peru": "2026-12-19 11:58",
+              "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcmhlS25Dc05zb3NKcGZtWjd2cjJwWEZMbUpKX1FjM2pFU0cybW8zVUUtS0psRWp0QUVYaUZSdy12eU1JZHEzSDcybFZlMThiREJIQjZ3bWw0cS1XNjdwWjh5Mnl6N29pVXdZN3lfVTNsamZRTlZhRk14cVFpQmpvaVpGVVNsdy1CbkVqQjNQNVJYTlUtYzd5RDRmRTJSQUtCUW9FVW90dTlTa0lpekFzU2p4NUx0TVZiOGprOGthWVBNZjIweENDZlEtTjNMcm9BTXN5NjZPaWh0Vkc0dHJqbWlqdnlKcmV3NGtXV215SGZoYk45LXAw0gGLAkFVX3lxTE5GNlhnOWZqTmVpWUVPYjMwb1dLcC12N1hINUxObllqSGdLMDNIcHg5cXJLYUJmRHYzeXBlTWNjNDdvUW5WVFI0MXM0WGxmbl91RVYzN1UyTldrMm5SdF8zcTk4UU10XzFoRXZFQ1hWZUtNeGRJYk1QOWNMaGhvc3ljbzZpam9QaVNkMVd3Z0RpSHZTaVBRdGowdmpaUXBCSklHV0tHdHE3LU5GdEYzMllKLTBhOGRpYXpRZ3FURVpjNVlrRzlzOF9kUDZuWWt1RXE2Z2E3QkxsOVJpZFBWRDBsZEx6ZmU1bUtZaGZsWmZVNTE5b0RvSzZ4Mm9HcUdsd2dSR1lHQ0JULWRUcw?oc=5"
+            },
+            {
               "titulo": "Perú declara emergencia por deslizamiento en Huancavelica",
               "fuente": "La Verdad de Tamaulipas",
               "fecha_peru": "2026-12-19 10:34",
@@ -96,6 +119,12 @@
               "fuente": "RPP Noticias",
               "fecha_peru": "2026-12-19 10:13",
               "url": "https://rpp.pe/peru/huancavelica/jefe-de-indeci-dice-que-es-muy-probable-que-declaren-inhabitable-la-zona-del-deslizamiento-del-cerro-en-ascension-noticia-1723542"
+            },
+            {
+              "titulo": "Exitosa Noticias. . 🔴🔵 #HablemosClaro💬💬 | En diálogo con Exitosa, el jefe del Instituto Nacional de Defensa Civil (Indeci), general de brigada Luis Enrique Vásquez, informó que la cifra de fallecidos por el deslizamiento ocurrido en Huancavelica asciende a 21. Además, señaló que continúan las labores de rescate.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe",
+              "fuente": "Facebook",
+              "fecha_peru": "2026-12-19 09:07",
+              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdFBfZUc1bGJYQWNGVWlxdjVWb3dDNHM2eXQ2WGRSemNVTVNDMGIwT0tDTlZvZGc4eHFaNnY4WTVWTUhta1Etamk2UlRyTkhMenk1RTJpT0pLX0pzS29LbVVKb1Y0eko5aG9xc2tvTUg1OEt0S1JRSUFUNy1MTTZKaGFNMDR4b0RMSlFta2JfZVRWY0NqRlBac09LcjRueTdoX25hQ0pZd2lNdm5FTGs0aU0zZTZZbWc3YzlRbFJaVU1idUxQN0J4UjAybjQ1andoOS03eVNtY3BsNmxLX0pBNXRIdFhEUQ?oc=5"
             },
             {
               "titulo": "Huancavelica: India y Jazz, los perros que ayudan a las familias tras el devastador huaico",
@@ -120,12 +149,6 @@
               "fuente": "Facebook",
               "fecha_peru": "2026-12-18 21:57",
               "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTFJ1NWZtNmpNVVZ6a0tKazlyZXZtNC1BOTBGZnlFYnU1QXYtOWlmNWVsS0hHU0hjMHhZcjZ5VlV4dUlmVFJBNUMyNXpFZy1TTUNmdTVNYmdTQ0xzYkM2YVB1WHNnSUoxamxFMzN5cjVqZkNIRG5JYmdFVHpDMXBxMjAtNThfSU1ZRjE0NTkwU0gtdUlQNG8xampRLUx6Z0pjTGZiTzc3R0hLT2RKWjRmZm1iMkRSNGF4dEhhUzFINHZfQThXazJVMWpDaHExcGtPWEZ2MTNGSTY1dXFxTXZTY0psUkw?oc=5"
-            },
-            {
-              "titulo": "Fuertes lluvias obligan a suspender el rescate de víctimas del aluvión en Huancavelica: siete personas siguen desaparecidas",
-              "fuente": "Infobae",
-              "fecha_peru": "2026-12-18 21:55",
-              "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUkk5b04xQndnRmduNVNzcVJJc3l0TmFiTmNNdGxKdVVBRWJBYW9xb2NlMDhheEozMVRKZWxvTTRlQUIwTkZDbTJSMDd3VF8yTS1QaU5UbTFheFdlS1JyX1BXTjlxSDBscEdNVDVZQWVEQjJMYXJ2ZTVrUEF0V0pmZnBPcFFhU0ozWHhsMlRQclhGTFhqWjhQYXVJX1BySjRoUGxaX3Q0cklVMnpKb3NJQkxVTFduVUszLXBsV3ItLUc0NGFWNkh4aDlWY0xsVG0zYjNFUklHREtsQWRHelhJWjN4TlJkLVhSNHdCU1ktZHpIZ2V3X3fSAZACQVVfeXFMUDRlNzltbWtuYnBfNVZuNERVLWp0MEhHemdiS195LVA4b3d3bi1ZOUxEWWIxRDREQTdpSG5wNGhla0p5SUhqWDZBU3pObkw4UHRmcmVMVE15V0FYZ2ZlTDBtR2NiREJTa1BtdTQ2N3RLMFVGOFdXdVlHa0h0TnBkQ0VpTy1Bek1wNVdXM1BuMFdDV3NfV0xNMl9nLXZvXzFKb1dKQUFKWVN1NmloZ1F1clY2cUo3LVNVU0xuXy1jV0tnTDByLWhoRnVTbWZmQzd4QnNmeWlGOXBZalFWR3dXaGRCQmdsLTRqQ1FINjVmSUFsa0U2TV9hblFLWUdBZEpfUC14cTl3ODBZZ0RNUDlEMUM?oc=5"
             },
             {
               "titulo": "Deslizamiento en Ascensión: 311 familias damnificadas reciben albergue temporal en dos colegios regionales de Huancavelica",
@@ -156,24 +179,6 @@
               "fuente": "Gaceta Perú TV",
               "fecha_peru": "2026-12-18 19:00",
               "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGRUdzN2N0Zxd25ZTlJwVFBROHZrdFF0NFJjaTNoTFM0eWhucG5NZks0eHVoX3NqODYwUWJUWXJtRFBMeEx5RnMzZG1kSG9wQUl5aWNEMk9iZldrbTdFWTNwY2ozNVRRVUdFVy1NN3BwQVRaQTQ1LWRjaDlvRmRWMVNiWG9idzQ4NUJGOGJuRHhDclppNjNUeklCcGFpNFN0TGlB?oc=5"
-            },
-            {
-              "titulo": "Rescatan a niña sepultada viva tras un derrumbe en Huancavelica, Perú",
-              "fuente": "Yahoo en Español Vida y Estilo",
-              "fecha_peru": "2026-12-18 16:15",
-              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORlZBSFlPYXd5Ym1YR3VyNkFrUS1kRDcxcW5OSi16VGJEZUUxYzlvZDZ3SW1uZkx4UHF5UWJ3QjBSeWZ2UnNXQTZld2JENzVXVy0yOGkwSVhsRWdRWEQ4NlNZVlNnR3pOQmR2ZUdpcEx2NXdJV0d4MVc5RTVFVVpOd0p0Y3hLN24yNkljMUg2OVFSLU13Y1VrQQ?oc=5"
-            },
-            {
-              "titulo": "Aumentan a 21 los fallecidos por deslizamiento en Huancavelica, Perú",
-              "fuente": "Portuguesa Reporta",
-              "fecha_peru": "2026-12-18 16:12",
-              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNU5WN1BhMHpwMHFYdjZYODRsQzRoa2kzOUszYWJFWFJyaGVjNWdaYnRtZ1RhTE9PckV6SUNKTWdSWl9OYV84T1Y1c2Rac0F6clRweG5uZGM3dWxnZlVNR2ZSSEV3LUZKLXh0aU9Lb2xERjB1VEc4Ri1SS2FsbDlDRzBpOGxuekxob2tfUVhxZXdZNG5qVmdoaFBrNEdKcFVuQjhUU3BiN1lMd1hsOFh3V1VJeEI?oc=5"
-            },
-            {
-              "titulo": "Huaico en Perú: suben a 21 los muertos por el deslizamiento en Huancavelica y 13 personas siguen desaparecidas",
-              "fuente": "Canal ViaX",
-              "fecha_peru": "2026-12-18 15:54",
-              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbG03NGx5ejNnaE1hYVo0SnIzMmVQdWtkbWQ5TG5NUFpQcnRwUVBIc0xrY2YtSmZqay1oaGt0dHBzNjVkSDVZZXhYbDN5WktDTU15WXgxbUwxa21LbEd6UEFjaE9Ja05kS0RGdWZwdFRybmtadzk3cW8tWHE1VXBad2FUdVpQUk16RDVvVHYyX0JTY3VpaHFIYnl0N0sxMHRITy1BZm4yVW95WkF3VXFjaFdVNDJWUmYwaTdkVVRsR04xczExU2J6ZzFxUHN4VlRLdTdGN0pSOFZ5dzkzSmR3?oc=5"
             }
           ]
         }
@@ -192,23 +197,30 @@
         "id": "newsgrp_6ed352994b38",
         "capa": "noticias",
         "categoria": "huaico_deslizamiento",
-        "titulo": "Héroes de cuatro patas: conoce a Jazz e India, los perros que participan en las labores de búsqueda en Huancavelica [FOTOS]",
-        "descripcion": "Reporte de RPP Noticias. Ubicacion aproximada: Huancayo.",
-        "fuente": "RPP Noticias",
+        "titulo": "🔴🔵'India' y 'Jazz', dos perros pastores belgas, llegaron desde Huancayo para sumarse a las labores de búsqueda de personas desaparecidas tras el deslizamiento ocurrido en el distrito de Ascensión, en Huancavelica.\n\n🌐Más información en: https://www.exitosanoticias.pe",
+        "descripcion": "2 notas agrupadas de 2 medio(s) en Huancayo.",
+        "fuente": "Facebook (+1)",
         "confiabilidad": "por_verificar",
         "severidad": "media",
-        "fecha_utc": "2026-12-19T18:18:25Z",
-        "fecha_peru": "2026-12-19 13:18:25",
-        "url": "https://rpp.pe/peru/huancavelica/huancavelica-conoce-a-jazz-e-india-los-perros-que-participan-en-las-labores-de-busqueda-en-ascension-fotos-noticia-1723561",
+        "fecha_utc": "2026-12-19T21:18:42Z",
+        "fecha_peru": "2026-12-19 16:18:42",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNT0pFbHJ2cDhFVjBWNHF2Y080QzRja01oeFlUOGV6TjEwNjd1MWxmVXh0SzBHSFk0VlJURzAtUV8xY3dkbWhNQXpLTFJMVW4zYmJuc041VmZoeXlNYjNfU25BajBoXzlmMjZRSGd4UUZQMWR1bS1UMUVzbk9XUFRKNWxFcHNfa1VfaHJkSWhqcVYzbFpuVzJwYXNzakJZbFBJX2RiWkttcDl0TEswaEdjRElFSWtlb1VmOG1yUGtaVkx3WVZ2eE1LRE1ZaDhuejBoZjhlaFkzYlJWanEtYlE?oc=5",
         "ubicacion_aproximada": true,
         "metadata": {
           "lugar_detectado": "Huancayo",
-          "total_notas": 1,
-          "total_medios": 1,
+          "total_notas": 2,
+          "total_medios": 2,
           "medios": [
+            "Facebook",
             "RPP Noticias"
           ],
           "articulos": [
+            {
+              "titulo": "🔴🔵'India' y 'Jazz', dos perros pastores belgas, llegaron desde Huancayo para sumarse a las labores de búsqueda de personas desaparecidas tras el deslizamiento ocurrido en el distrito de Ascensión, en Huancavelica.\n\n🌐Más información en: https://www.exitosanoticias.pe",
+              "fuente": "Facebook",
+              "fecha_peru": "2026-12-19 16:18",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNT0pFbHJ2cDhFVjBWNHF2Y080QzRja01oeFlUOGV6TjEwNjd1MWxmVXh0SzBHSFk0VlJURzAtUV8xY3dkbWhNQXpLTFJMVW4zYmJuc041VmZoeXlNYjNfU25BajBoXzlmMjZRSGd4UUZQMWR1bS1UMUVzbk9XUFRKNWxFcHNfa1VfaHJkSWhqcVYzbFpuVzJwYXNzakJZbFBJX2RiWkttcDl0TEswaEdjRElFSWtlb1VmOG1yUGtaVkx3WVZ2eE1LRE1ZaDhuejBoZjhlaFkzYlJWanEtYlE?oc=5"
+            },
             {
               "titulo": "Héroes de cuatro patas: conoce a Jazz e India, los perros que participan en las labores de búsqueda en Huancavelica [FOTOS]",
               "fuente": "RPP Noticias",
@@ -273,8 +285,8 @@
         "capa": "noticias",
         "categoria": "huaico_deslizamiento",
         "titulo": "Derrumbe en mina deja cinco fallecidos en la sierra de La Libertad",
-        "descripcion": "2 notas agrupadas de 2 medio(s) en La Libertad.",
-        "fuente": "Diario Correo (+1)",
+        "descripcion": "Reporte de Diario Correo. Ubicacion aproximada: La Libertad.",
+        "fuente": "Diario Correo",
         "confiabilidad": "por_verificar",
         "severidad": "media",
         "fecha_utc": "2026-12-19T11:38:00Z",
@@ -283,11 +295,10 @@
         "ubicacion_aproximada": true,
         "metadata": {
           "lugar_detectado": "La Libertad",
-          "total_notas": 2,
-          "total_medios": 2,
+          "total_notas": 1,
+          "total_medios": 1,
           "medios": [
-            "Diario Correo",
-            "La Lupa"
+            "Diario Correo"
           ],
           "articulos": [
             {
@@ -295,12 +306,6 @@
               "fuente": "Diario Correo",
               "fecha_peru": "2026-12-19 06:38",
               "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLXRpR08wdXVBc2c0RjBCTWhhSV9aS3dWTWwzLWtUVXczNksxRUp5d25PUTBiUllqTTZiUXJ4WHNlelVzanBVUUNURER6MHFVMUpMVDZGbFVYekJPTkIzOHpEanJ1d1ZJdWlmdktxM2lVNjBrMk81N182VFNiVXRDYzBhWml0Y1ZwNGVzQ2ExMUpob0RJY1JoNTA1N3Y0WHFxdXZ2YWc1Y2xQei02YzA1cVJ2b0czQnZuTUwzbEVoai1WZ9IB1gFBVV95cUxPUVNZM0x0OUNEQVV0NmN6T1c2OGsyWGowbTYyU2RiNDFubFR0dDRZSm5NVVByV0d0WHB1TW9naUdrVk1rT2lDWHZGSDhTcG1NcllCNE5rMzRlQ3BuYUtXZWMwNG9qRjdPTlZjdDNIVXFuTzhuelFEY3lweVF2aWE4QmxxdEtvU3F2RGxCamEtN0wzb2NjR3RhV1VjOVdEOW1EeGhwLUZNdmowM2ZYMmh2Y0Q1a2RjOXZadV9tMGlOV1hRUElNZWdaZ1JqbUM2bVFmb2tMX19R?oc=5"
-            },
-            {
-              "titulo": "La Libertad: Cinco mineros fallecen tras derrumbe en socavón de Quiruvilca",
-              "fuente": "La Lupa",
-              "fecha_peru": "2026-12-18 18:00",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONThXQ2tRWk9sbnRRRTlJZ0o5YVVTYXEyWEgwUWZ3ZjJyZ3hsU2VXMk1yQ255aHdrM2xyRU1UckctdFIyRU5HU3VJbzBCOXIycnVYemwxRWcwSE5Zd3BMMDFrZDZadHRJWk5uY25fZmgzREV6cjA2a1VrYlg3WXc5OVRCczlLRnRyc3VRVHF2WXJJcER5SlFOT1AyakhaOF9lTTZUZjBn?oc=5"
             }
           ]
         }
