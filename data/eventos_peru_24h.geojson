@@ -1,40 +1,12 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "actualizado_utc": "2026-12-20T19:27:47Z",
-    "actualizado_peru": "2026-12-20 14:27:47",
+    "actualizado_utc": "2026-12-20T22:41:05Z",
+    "actualizado_peru": "2026-12-20 17:41:05",
     "ventana_horas": 24,
-    "total": 5
+    "total": 6
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -78.5726,
-          -7.6357
-        ]
-      },
-      "properties": {
-        "id": "gdacs_FL_1104259",
-        "capa": "oficial",
-        "categoria": "inundacion",
-        "titulo": "Flood in Peru",
-        "descripcion": "Flood in Peru",
-        "fuente": "GDACS",
-        "confiabilidad": "alta",
-        "severidad": "baja",
-        "fecha_utc": "2026-12-20T19:01:37Z",
-        "fecha_peru": "2026-12-20 14:01:37",
-        "url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
-        "ubicacion_aproximada": false,
-        "metadata": {
-          "alertlevel": "Green",
-          "eventtype": "FL"
-        }
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -48,34 +20,41 @@
         "id": "newsgrp_e97ff3c707aa",
         "capa": "noticias",
         "categoria": "huaico_deslizamiento",
-        "titulo": "Deslizamiento en Ascensión, Huancavelica deja 22 fallecidos",
-        "descripcion": "18 notas agrupadas de 12 medio(s) en Huancavelica.",
-        "fuente": "Gaceta Perú TV (+17)",
+        "titulo": "🔴🔵 #ElInformativoDeExitosa 📺📺 | A 23 se ha incrementado el número de víctimas mortales tras el deslizamiento del cerro Aparinacu en Ascensión (Huancavelica) tras el hallazgo del cuerpo de un niño. En paralelo continúan las labores de búsqueda.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐http://exitosanoticias.pe",
+        "descripcion": "19 notas agrupadas de 13 medio(s) en Huancavelica.",
+        "fuente": "Facebook (+18)",
         "confiabilidad": "por_verificar",
         "severidad": "alta",
-        "fecha_utc": "2026-12-20T18:07:21Z",
-        "fecha_peru": "2026-12-20 13:07:21",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNzA0UExpdWEwcldCb2JXNVVnWk1na3BQdGZVcm4wT3Z1OVJQMDRyWDdXeXBwWmJJeHlHcWtZWWFodjAtTFJWMmtLOGFCNjJyUDJQTnlZSy10SU9saFdTbUFBVjdZaW14TGlCSHp1c1liNkpZWHZOSFluRXpEc3BCUEJ6STkxLVJnczc1bGVQM3RvdUdMZW5GVVJfOA?oc=5",
+        "fecha_utc": "2026-12-20T21:42:11Z",
+        "fecha_peru": "2026-12-20 16:42:11",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQOXoxQjlUd2xkWXFWVHpKYkFKdHd5VFZqZnd4VDdCVERGN3FDeXpJam1SQndnUGxCamxsNzk5QVRhWUtJa2RYMUxDbjBId0dhSmVEaDRGYWlXV1pxdjZoWWJTTmRKNmtKc3IwNGliaFV0eUM2WDdGaEV5TWEwUXBsTG9ma09vV3FLSGY4dTZ1V0t1eFVIUlBGYVZlOHdLSnRmV3dyMnZNSmExUkhZSXNMZTlmdFRkRFlrWVBINndOc1FKT0ZjV2ZIU0ltN0ZKZ3FBZTZCN3h2b0R1ZGhQM1l0N2RpbGwxNE1vYW9EWg?oc=5",
         "ubicacion_aproximada": true,
         "metadata": {
           "lugar_detectado": "Huancavelica",
-          "total_notas": 18,
-          "total_medios": 12,
+          "total_notas": 19,
+          "total_medios": 13,
           "medios": [
+            "Facebook",
             "Gaceta Perú TV",
             "El Búho.pe",
             "La República",
             "Canal N",
             "Agencia Andina",
             "www.apnoticias.pe",
+            "Diario El Pueblo",
             "Infobae",
             "RPP Noticias",
-            "Facebook",
             "El Peruano",
-            "Expreso",
+            "Diario Expreso",
             "tvperu.gob.pe"
           ],
           "articulos": [
+            {
+              "titulo": "🔴🔵 #ElInformativoDeExitosa 📺📺 | A 23 se ha incrementado el número de víctimas mortales tras el deslizamiento del cerro Aparinacu en Ascensión (Huancavelica) tras el hallazgo del cuerpo de un niño. En paralelo continúan las labores de búsqueda.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐http://exitosanoticias.pe",
+              "fuente": "Facebook",
+              "fecha_peru": "2026-12-20 16:42",
+              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQOXoxQjlUd2xkWXFWVHpKYkFKdHd5VFZqZnd4VDdCVERGN3FDeXpJam1SQndnUGxCamxsNzk5QVRhWUtJa2RYMUxDbjBId0dhSmVEaDRGYWlXV1pxdjZoWWJTTmRKNmtKc3IwNGliaFV0eUM2WDdGaEV5TWEwUXBsTG9ma09vV3FLSGY4dTZ1V0t1eFVIUlBGYVZlOHdLSnRmV3dyMnZNSmExUkhZSXNMZTlmdFRkRFlrWVBINndOc1FKT0ZjV2ZIU0ltN0ZKZ3FBZTZCN3h2b0R1ZGhQM1l0N2RpbGwxNE1vYW9EWg?oc=5"
+            },
             {
               "titulo": "Deslizamiento en Ascensión, Huancavelica deja 22 fallecidos",
               "fuente": "Gaceta Perú TV",
@@ -137,6 +116,12 @@
               "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbHVJdEpBckNTLXhfbnlBOHdQLVM5SUtFb0VaZDBuMmlhSmNuZzFsdDRmVl8wdDB4RnlZaWh2Y00yb3RQWVJzbnRTTVRlWkdSVTZISnhoaGZWQlRaaU1oOVplVHM0M25ISUx2UzI4QmR6eWtremhVbU5NeUN6SFB4MXVpRi1WVkVLRWRSRXVGNjZNbHE1ZTZxU2ZzSDhVZnVJR0JJ?oc=5"
             },
             {
+              "titulo": "Ejército despliega equipos especializados para rescate tras deslizamiento en Huancavelica",
+              "fuente": "Diario El Pueblo",
+              "fecha_peru": "2026-12-20 00:36",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUnZwN0tqOG9fU0hxc2J5Q3pRdDdwbGY2UVdTYlJnWXEwakV3M003cDNBaEY0QV94Unc3akRLbzhiZzBubHNNMldwSTFaMERPZWJVTmlCWUtDNFpxSzFaME9pSUdJQ2pyc3VvdUV6TFJFTVdUNzZNUXRYeFNBVU1vSTRUTkg3Q0ZUdGxPRjRrQjBkSFJMOEphMkpmdmJSWHp2NHJ6Ql9Ta3RjZ2ZLYjctcVdTNmJPQTBFM3ZwSTJBNWkzOFBMNXZFWlVmRQ?oc=5"
+            },
+            {
               "titulo": "Aluvión en Huancavelica eleva a 22 la cifra de fallecidos: Midis lleva ayuda alimentaria a las familias damnificadas",
               "fuente": "Infobae",
               "fecha_peru": "2026-12-19 21:59",
@@ -168,7 +153,7 @@
             },
             {
               "titulo": "Huancavelica: Gobierno otorgará bono de alquiler a familias afectadas por fatal deslizamiento en el cerro Aparinacu",
-              "fuente": "Expreso",
+              "fuente": "Diario Expreso",
               "fecha_peru": "2026-12-19 18:20",
               "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOU05Bc29aekMxYkRZVkliUkx0Sl90VndKVUdQcTVvV2hZZTNEY21SNEtWa29yRl9MakxiajdJdjRXOUc2ZXE0RC10XzFZZ2RJZ3MxWTl2ZzZPWm1RV1RmeGU4V0Q4eFV6eDZRSXc5ZU9CWUZZOC1JY2pnQXhPZUNmSFllWTRFSXJvenJWeXRzamFUZVl1QnZuWVNSUDgtTVYxSi1WWHd1emhRME9nQThpWGFDa3BkUXpfRjBWV0hYeV9wazI4ZHZKU3h6RnQxOW1TRXRzWjlWZEhuUzkwRlJMTzZfd0lYek9QcDdQLU9xeHJlV3pvazk1Nm9lbG0teV9iZjNB?oc=5"
             },
@@ -177,14 +162,76 @@
               "fuente": "tvperu.gob.pe",
               "fecha_peru": "2026-12-19 18:07",
               "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaGNSYVE2WTgwZGpVQnBneE1zNDhfQUNxSnotdnQ4X2JOSzVYWktyNGlPSTE0Y1FrZlI3REs4aTdDWnZrSWVzVHdQTV9BM1hYUEZBZnBKZUg5bzdrLS02RGt0bVdHQnY2MWp5RTNxMndBYUJ4eWRzc2VCOEgxN2s3U2NnbFUwUnZXT01PZXA4U2hLX3lSdGI4Z0FvYWNTVENqa2JhXzg5bUZaeV91QWlFMGNnbXVjeWFuYWpjag?oc=5"
-            },
-            {
-              "titulo": "🔴🔵 #ElInformativoDeExitosa📺📺 | El distrito de Ascensión, en Huancavelica, vive momentos de profundo dolor tras el deslizamiento que dejó víctimas mortales. Entre lágrimas, familiares y seres queridos velan los restos de las personas fallecidas.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe",
-              "fuente": "Facebook",
-              "fecha_peru": "2026-12-19 16:06",
-              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVmd1Q0xwOGllR1k1Ym9IckZWMUJmZVdtU01mU2RTUGFOeW1UWEFwbDhYMG9GWEVJUkxnOXVzajJvOUQ0ZVBaSDE5ZlZDbzRrU3JDRTF4ZWJqeGZXbEs5T2Rva0FycHhsaXBDUE1iR3pFbGVnRnJpcTlmWWlEejNmenJpei1DUEpJbXpWU3lHNUF0Q052cjM5LURiT3EwV3FVcTVmUC0wUEJsOVVNZnpPQXRnZnU2ejE1MW5CeWVPZUFJd202cWJDdlA4WWdsSXZhS19GM2REbzZUN2RwZjFocjRHVU8?oc=5"
             }
           ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.553,
+          -8.379
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_5cd47203792a",
+        "capa": "noticias",
+        "categoria": "huaico_deslizamiento",
+        "titulo": "Huaico afecta la carretera Federico Basadre y restringe el tránsito hacia Pucallpa",
+        "descripcion": "Reporte de Perú 21. Ubicacion aproximada: Pucallpa.",
+        "fuente": "Perú 21",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-20T19:32:53Z",
+        "fecha_peru": "2026-12-20 14:32:53",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdWZvOGRYQVk2UmtoOVc2cHdwSzhjZHF0VEVUZFF0Z2E5UG9sb3dnUjUwMHNOUWJFckg0c2NjNUFzQmFxbDFnYzY0clpmSGUxZHJ0ZnBvR0tKSjhhUFd6bjNxZGQ5SV9DYk5tazFkUWY3NGVaclhfVUYtdzJubDlsRDRISnVDdHVSYXlVRGhR?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Pucallpa",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "Perú 21"
+          ],
+          "articulos": [
+            {
+              "titulo": "Huaico afecta la carretera Federico Basadre y restringe el tránsito hacia Pucallpa",
+              "fuente": "Perú 21",
+              "fecha_peru": "2026-12-20 14:32",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdWZvOGRYQVk2UmtoOVc2cHdwSzhjZHF0VEVUZFF0Z2E5UG9sb3dnUjUwMHNOUWJFckg0c2NjNUFzQmFxbDFnYzY0clpmSGUxZHJ0ZnBvR0tKSjhhUFd6bjNxZGQ5SV9DYk5tazFkUWY3NGVaclhfVUYtdzJubDlsRDRISnVDdHVSYXlVRGhR?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.5726,
+          -7.6357
+        ]
+      },
+      "properties": {
+        "id": "gdacs_FL_1104259",
+        "capa": "oficial",
+        "categoria": "inundacion",
+        "titulo": "Flood in Peru",
+        "descripcion": "Flood in Peru",
+        "fuente": "GDACS",
+        "confiabilidad": "alta",
+        "severidad": "baja",
+        "fecha_utc": "2026-12-20T19:01:37Z",
+        "fecha_peru": "2026-12-20 14:01:37",
+        "url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
+        "ubicacion_aproximada": false,
+        "metadata": {
+          "alertlevel": "Green",
+          "eventtype": "FL"
         }
       }
     },
