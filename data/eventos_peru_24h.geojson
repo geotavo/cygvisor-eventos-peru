@@ -1,12 +1,42 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "actualizado_utc": "2026-12-19T23:21:00Z",
-    "actualizado_peru": "2026-12-19 18:21:00",
+    "actualizado_utc": "2026-12-20T02:07:53Z",
+    "actualizado_peru": "2026-12-19 21:07:53",
     "ventana_horas": 24,
-    "total": 5
+    "total": 6
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.59,
+          -11.77
+        ]
+      },
+      "properties": {
+        "id": "igp_2026-0872",
+        "capa": "oficial",
+        "categoria": "sismo",
+        "titulo": "Sismo M3.5 - 46 km al O de Ancón, Lima - Lima",
+        "descripcion": "Magnitud 3.5 | Profundidad 59 km | 46 km al O de Ancón, Lima - Lima | Intensidad: II-III Ancón",
+        "fuente": "IGP (CENSIS)",
+        "confiabilidad": "alta",
+        "severidad": "baja",
+        "fecha_utc": "2026-12-20T01:54:27Z",
+        "fecha_peru": "2026-12-19 20:54:27",
+        "url": "https://www.igp.gob.pe/servicios/api-acelerometrica/ran/file/20260872_20261220_015427.pdf",
+        "ubicacion_aproximada": false,
+        "metadata": {
+          "codigo": "2026-0872",
+          "magnitud": 3.5,
+          "profundidad_km": 59,
+          "intensidad": "II-III Ancón"
+        }
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -20,34 +50,75 @@
         "id": "newsgrp_e97ff3c707aa",
         "capa": "noticias",
         "categoria": "huaico_deslizamiento",
-        "titulo": "Huancavelica: Gobierno entregará bono mensual de S/500 a familias afectadas por fatal deslizamiento de rocas y lodo",
-        "descripcion": "22 notas agrupadas de 12 medio(s) en Huancavelica.",
+        "titulo": "Huancavelica: suben a 22 los fallecidos por el deslizamiento en el distrito de Ascensión",
+        "descripcion": "22 notas agrupadas de 11 medio(s) en Huancavelica.",
         "fuente": "RPP Noticias (+21)",
         "confiabilidad": "por_verificar",
         "severidad": "alta",
-        "fecha_utc": "2026-12-19T23:00:31Z",
-        "fecha_peru": "2026-12-19 18:00:31",
-        "url": "https://rpp.pe/peru/actualidad/huancavelica-gobierno-entregara-bono-mensual-de-s-500-a-familias-afectadas-por-fatal-deslizamiento-de-rocas-y-lodo-noticia-1723588",
+        "fecha_utc": "2026-12-20T01:07:46Z",
+        "fecha_peru": "2026-12-19 20:07:46",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeU9fWmU5YjNWZ2E4NDhKSDVuVDh5UjNtZWpKU0x2d1VyYzdmU2E1Ym9fZ3Q5OFFhNW9kOGVMOU0zQ3kxa2ZPRjhWRl9mY20yZEhrbGs1VHdtQ3BzeVRfRnJ6WHRtV2pEVWZhMjlvMGRsQjdGYTNXVkVVRWx3amNjNU84MHVVbHd5czhSbGNwUG9wN2RLUTUtdjB6eTFRVVNObVhVS3FoS1hETjcxMEs5dFFBbGdPdzNkQi1HNFNOM3EzSEFfWjFTSjJGakRBUzQ?oc=5",
         "ubicacion_aproximada": true,
         "metadata": {
           "lugar_detectado": "Huancavelica",
           "total_notas": 22,
-          "total_medios": 12,
+          "total_medios": 11,
           "medios": [
             "RPP Noticias",
-            "notiperú",
+            "Agencia Andina",
+            "Facebook",
+            "El Peruano",
+            "Diario Expreso",
             "tvperu.gob.pe",
             "Gaceta Perú TV",
             "La República",
             "Diario Correo",
             "La Verdad de Tamaulipas",
-            "Agencia Andina",
-            "Facebook",
-            "Perú 21",
-            "Exitosa Noticias",
-            "Infobae"
+            "Perú 21"
           ],
           "articulos": [
+            {
+              "titulo": "Huancavelica: suben a 22 los fallecidos por el deslizamiento en el distrito de Ascensión",
+              "fuente": "RPP Noticias",
+              "fecha_peru": "2026-12-19 20:07",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeU9fWmU5YjNWZ2E4NDhKSDVuVDh5UjNtZWpKU0x2d1VyYzdmU2E1Ym9fZ3Q5OFFhNW9kOGVMOU0zQ3kxa2ZPRjhWRl9mY20yZEhrbGs1VHdtQ3BzeVRfRnJ6WHRtV2pEVWZhMjlvMGRsQjdGYTNXVkVVRWx3amNjNU84MHVVbHd5czhSbGNwUG9wN2RLUTUtdjB6eTFRVVNObVhVS3FoS1hETjcxMEs5dFFBbGdPdzNkQi1HNFNOM3EzSEFfWjFTSjJGakRBUzQ?oc=5"
+            },
+            {
+              "titulo": "Autoridades continúan labores de búsqueda y rescate tras deslizamiento en Huancavelica",
+              "fuente": "Agencia Andina",
+              "fecha_peru": "2026-12-19 19:46",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMUtTTmoxa3ljbUhVckdsZ2x1ZUZKV0RmMFJFMzZrN2FTUUxranExOU5tSEhnMjRiTnMwSVhmUG1KWEM0YkY2Y1FneGhsaDlIbHpEM0gzNDJReUpGX2VyWEFxZWN2WDVleE1odlF5elVyLVZSVDRfVXhvSUJmblBLNjh2ME9jWTFzMmNyRG04OTFJVVNYTGVnNERDTEFBQVFEc1V6QU9jSWNBejNNR1JrZlJXZmV5ei1oUFMyMFdkeFJIN01CSXc?oc=5"
+            },
+            {
+              "titulo": "El Búho.pe. . PASÓ EN EL PERÚ | El devastador deslizamiento en el distrito de Ascensión, Huancavelica, deja 21 fallecidos y 15 personas desaparecidas. Aunque las causas aún son materia de evaluación, las lluvias y la acumulación de agua en las laderas del cerro Aparinacu habrían contribuido a la erosión del terreno. El peligro ya había sido advertido por el Ingemmet en 2018, que identificó una alta y muy alta susceptibilidad a movimientos en masa y recomendó implementar sistemas de drenaje.\n\nTras la tragedia, las autoridades mantienen la alerta ante el riesgo de nuevos desprendimientos y han dispuesto la evacuación preventiva de las familias que viven en las zonas cercanas. En este video, el viceministro de Políticas para la Defensa responde sobre las posibles causas del desastre y las condiciones de riesgo que aún enfrenta la población.\n\n📌 Un programa de la Red Regional de Medios del Perú\n\n#noticias #noticiasenvivo #noticiasdehoy #noticiasdeúltimahora #noticiasdeúltimahora #huancaveli",
+              "fuente": "Facebook",
+              "fecha_peru": "2026-12-19 19:09",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNci1RZWl5Y2hGRUprem9tdkZydG94cnd4NXNnYTZVYVV1NDhRMkt1RWl6eE5RSmUzREtzbVR3aF82V3FWWkEwajk5MkZXNWRvUmo4LTRzbUowTDRJbFZBaktEOHBldU0xdEwtVFdrSmc4QnQ0VDdLaTBRdnhSWVJGXzlxTFk4SXhoc3lZdk9FR3BKVzBKVTJkYzNfYzVOTHg2d0ZIajllbHBTOHR4NlcyRlhIRHkxMGFkZzRPaVFGY05YclVqZVB3czRSdXJVbVctaTNNR3BOa3hoN2VSUFdRZ2pkMEc2NU81LU5R?oc=5"
+            },
+            {
+              "titulo": "Midis entrega ayuda a la población damnificada por deslizamiento en Huancavelica",
+              "fuente": "El Peruano",
+              "fecha_peru": "2026-12-19 18:53",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2VJaHRjNXlDeUZNc3dONjJMc3NwVzVwUGtRRzJRRHFRU1NYNHJPb3ZqT3ZvTEdqRWNCRXdDanV1Mm52Um9hRTVLcDBlVDBlMDBKT0FFMVhvSUc2Tk5KbV96X3lnZk1xLW84QjdsejlCdUh4Q3FqOVBydHBHVHpsYkZlQVlSYWV0Z0UxQmpYSXZpSHVEaXl6Undoc2VJY2VPMzkxalJ2bXctdXZvVXNDTzhXVTVLOHc?oc=5"
+            },
+            {
+              "titulo": "Cenepred recomienda el reasentamiento de las familias afectadas por deslizamiento en Huancavelica",
+              "fuente": "El Peruano",
+              "fecha_peru": "2026-12-19 18:25",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdi1QRTl4b2FfYklPVzg2WV9Nd3RyYmdQUTBvWUJWRktmMUQta29vQkY3WDJoSTdQYlp0TkFlR1NJMGRkenhWYnU0WGkyeGhnbkgwYk5LQjBrNUJsdEhaOTBsWU5mQzM1QkxTZF9LdGZPSUtoT3hSMXNkTEhtTDVQQWdJRzhGeEtwOHlsaE5KTkdxMDBrZTg2NjRsRTlUY19jNWhfcDE4STZqZm5jM0pNN3NaUlE1QkczX1Y4VkNvUWY3WDI0VWY3RTZ0dXdsZw?oc=5"
+            },
+            {
+              "titulo": "Huancavelica: Gobierno otorgará bono de alquiler a familias afectadas por fatal deslizamiento en el cerro Aparinacu",
+              "fuente": "Diario Expreso",
+              "fecha_peru": "2026-12-19 18:20",
+              "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOU05Bc29aekMxYkRZVkliUkx0Sl90VndKVUdQcTVvV2hZZTNEY21SNEtWa29yRl9MakxiajdJdjRXOUc2ZXE0RC10XzFZZ2RJZ3MxWTl2ZzZPWm1RV1RmeGU4V0Q4eFV6eDZRSXc5ZU9CWUZZOC1JY2pnQXhPZUNmSFllWTRFSXJvenJWeXRzamFUZVl1QnZuWVNSUDgtTVYxSi1WWHd1emhRME9nQThpWGFDa3BkUXpfRjBWV0hYeV9wazI4ZHZKU3h6RnQxOW1TRXRzWjlWZEhuUzkwRlJMTzZfd0lYek9QcDdQLU9xeHJlV3pvazk1Nm9lbG0teV9iZjNB?oc=5"
+            },
+            {
+              "titulo": "Midis lleva ayuda a población damnificada por deslizamiento en Huancavelica",
+              "fuente": "tvperu.gob.pe",
+              "fecha_peru": "2026-12-19 18:07",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa0dHS0V0MzdERy10Wm9tQ0p3SkJ5VlQtU3FuRm5sUFJjVnZmejVqTmkzRHJ3LWNpT01KcVRxQXdxdDRyWTFWTDVGeXdOOFpXMDJ2SGxFTDQzaHVIelF6ajc3QUltRHltcTRHcUozQkJEVUc1M3dEbVlQOHNfeEtTLWZaT2x0OVc2UVBCWkRWNlE1QXNoSUxMc0RSY2FtVVZ0akZpWklUUm14bE9oZVlaSWFkZVNxUEt1TFhn?oc=5"
+            },
             {
               "titulo": "Huancavelica: Gobierno entregará bono mensual de S/500 a familias afectadas por fatal deslizamiento de rocas y lodo",
               "fuente": "RPP Noticias",
@@ -55,16 +126,10 @@
               "url": "https://rpp.pe/peru/actualidad/huancavelica-gobierno-entregara-bono-mensual-de-s-500-a-familias-afectadas-por-fatal-deslizamiento-de-rocas-y-lodo-noticia-1723588"
             },
             {
-              "titulo": "Cenepred promueve reasentamiento de familias afectadas por deslizamiento en Huancavelica",
-              "fuente": "notiperú",
-              "fecha_peru": "2026-12-19 17:47",
-              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQVJTa29ISkh0YmF6TmRWZnFvYjllYlN4RXdqMWdFcGNKWXVZNFRsaTJWM2tFUU1tTC1iZ0g3TElhdDVZWFphbUFPT1hBdThPY1RYQlpRdXVReU8yM2hQTmNsVnZIU3FXUy12Y1dhSkNFOHNjUEtlZFF1M1E4UmN6cV9IMTBzQXdfNnRRNXlrdHZ2bC1wRW5Ud24yVjVDZHlqa01aN1Y1d0g4UW5mTFV2SUxRWVRZR3JNZnoxd3BlMHZCVnljWVdGQkxJWkxWZFVMemZoa2hHcXhmWl9k?oc=5"
-            },
-            {
-              "titulo": "Midis lleva ayuda a población damnificada por deslizamiento en Huancavelica",
-              "fuente": "tvperu.gob.pe",
-              "fecha_peru": "2026-12-19 17:31",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa0dHS0V0MzdERy10Wm9tQ0p3SkJ5VlQtU3FuRm5sUFJjVnZmejVqTmkzRHJ3LWNpT01KcVRxQXdxdDRyWTFWTDVGeXdOOFpXMDJ2SGxFTDQzaHVIelF6ajc3QUltRHltcTRHcUozQkJEVUc1M3dEbVlQOHNfeEtTLWZaT2x0OVc2UVBCWkRWNlE1QXNoSUxMc0RSY2FtVVZ0akZpWklUUm14bE9oZVlaSWFkZVNxUEt1TFhn?oc=5"
+              "titulo": "Deslizamiento en Huancavelica deja 21 muertos y 13 desaparecidos",
+              "fuente": "Gaceta Perú TV",
+              "fecha_peru": "2026-12-19 15:47",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbHVJdEpBckNTLXhfbnlBOHdQLVM5SUtFb0VaZDBuMmlhSmNuZzFsdDRmVl8wdDB4RnlZaWh2Y00yb3RQWVJzbnRTTVRlWkdSVTZISnhoaGZWQlRaaU1oOVplVHM0M25ISUx2UzI4QmR6eWtremhVbU5NeUN6SFB4MXVpRi1WVkVLRWRSRXVGNjZNbHE1ZTZxU2ZzSDhVZnVJR0JJ?oc=5"
             },
             {
               "titulo": "Huancavelica: gobernador regional reconoce que no tenían identificado un sector del cerro Aparinacu como zona de riesgo tras el deslizamiento",
@@ -79,10 +144,10 @@
               "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbUg3WnpfclZuWnJaZlpPRXFrdnVCX2d6OS1jUGN2YkNjQ0VQVndDNTR2a2pPOUkzUFpsVnJhUFVyUWFiYVlhYjVxNTN0NkhsVlUtSUxtTGk0X0xLTW1MTTd6b2tZa1BSbWx0NW5aUzJoendDVUU5N0dqUU0xaXhWZ2lEYjRkV19qbWlHYnZiRFIwaHJrTG9KWERmaUx4cE9WYm1lVTZNalJ1TF9ZeEE?oc=5"
             },
             {
-              "titulo": "Deslizamiento en Huancavelica deja 21 muertos y 13 desaparecidos",
-              "fuente": "Gaceta Perú TV",
-              "fecha_peru": "2026-12-19 13:07",
-              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbHVJdEpBckNTLXhfbnlBOHdQLVM5SUtFb0VaZDBuMmlhSmNuZzFsdDRmVl8wdDB4RnlZaWh2Y00yb3RQWVJzbnRTTVRlWkdSVTZISnhoaGZWQlRaaU1oOVplVHM0M25ISUx2UzI4QmR6eWtremhVbU5NeUN6SFB4MXVpRi1WVkVLRWRSRXVGNjZNbHE1ZTZxU2ZzSDhVZnVJR0JJ?oc=5"
+              "titulo": "🔴🔵 Deslizamiento en Huancavelica: Ministerio de Vivienda anuncia plan de reasentamiento para damnificados",
+              "fuente": "Facebook",
+              "fecha_peru": "2026-12-19 12:55",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUXkwbFZrVERrZnZzNC1hYWhOVHZmNmI0SnJkUG1tcDJyWEUzai1YSnp0bWMxbGhQOXZWd0NpdXlZTEhtMW96bzYyTnB2emtuQWFEcEp0U01vVFducFpHRXFDYllQQ3F4TkJwR0FNUTlNeWFVWHFjVEoyWUJONmhpTlhDM1Y1NGozZVBORDFPRlJNN0diNVJNM3oxaWd4ai1wOUZ6QzdhaC1GZmRxOUZJWmxkYXZOOVZkODNEVE9Vb2lydENyLWFnMVdOdG1URW1ydEtjb2tqakdzbTlYVlE?oc=5"
             },
             {
               "titulo": "Ciudadano encara a ministro de Vivienda tras deslizamiento en Huancavelica: “Del Estado no ha llegado ninguna maquinaria”",
@@ -115,12 +180,6 @@
               "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbTh6dHc4UEtINmM3YnFYdmtLRkJlYjJsUUEtQklkUWdoT1FDVDJjMHo4czRxLUhWeVVtQ3pQX2xWLXlVRHc3M3FNS29rWGY0TlYwRFJWd2tXbFp4Q01RYlFXN01xYmQ0VDRtRTB5ZlpiR0c1TUFiQ19qTFpJZDRuSjhERjRzbEQwemlHM0dkNlNDdFpuOEhmS1YtRld5M2hfNDdvVE5uMnUzRGdGLUM1QUFZakptYUdETmdMY201ZHpURXdPd0NaUnJB?oc=5"
             },
             {
-              "titulo": "Jefe de Indeci dice que \"es muy probable que declaren inhabitable” la zona del deslizamiento del cerro en Ascensión",
-              "fuente": "RPP Noticias",
-              "fecha_peru": "2026-12-19 10:13",
-              "url": "https://rpp.pe/peru/huancavelica/jefe-de-indeci-dice-que-es-muy-probable-que-declaren-inhabitable-la-zona-del-deslizamiento-del-cerro-en-ascension-noticia-1723542"
-            },
-            {
               "titulo": "Exitosa Noticias. . 🔴🔵 #HablemosClaro💬💬 | En diálogo con Exitosa, el jefe del Instituto Nacional de Defensa Civil (Indeci), general de brigada Luis Enrique Vásquez, informó que la cifra de fallecidos por el deslizamiento ocurrido en Huancavelica asciende a 21. Además, señaló que continúan las labores de rescate.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe",
               "fuente": "Facebook",
               "fecha_peru": "2026-12-19 09:07",
@@ -149,36 +208,6 @@
               "fuente": "Facebook",
               "fecha_peru": "2026-12-18 21:57",
               "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTFJ1NWZtNmpNVVZ6a0tKazlyZXZtNC1BOTBGZnlFYnU1QXYtOWlmNWVsS0hHU0hjMHhZcjZ5VlV4dUlmVFJBNUMyNXpFZy1TTUNmdTVNYmdTQ0xzYkM2YVB1WHNnSUoxamxFMzN5cjVqZkNIRG5JYmdFVHpDMXBxMjAtNThfSU1ZRjE0NTkwU0gtdUlQNG8xampRLUx6Z0pjTGZiTzc3R0hLT2RKWjRmZm1iMkRSNGF4dEhhUzFINHZfQThXazJVMWpDaHExcGtPWEZ2MTNGSTY1dXFxTXZTY0psUkw?oc=5"
-            },
-            {
-              "titulo": "Deslizamiento en Ascensión: 311 familias damnificadas reciben albergue temporal en dos colegios regionales de Huancavelica",
-              "fuente": "Exitosa Noticias",
-              "fecha_peru": "2026-12-18 21:01",
-              "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYzlzMUZ0enVpcXZNdVJMNE1hWXpUaVhubFNxaUtiYmtIb2JXdFlWemVWeVAzajJ0YUxEVDRZb2lpUll1OURTUnRTNDJQZWZLaXdOdHMxSGNFekFYTmluYjlMdVJfbzZZTVFMNHREQ3BRNU5pUWt0TlY5SERweU5WRGJtY25MZW8wb0JObUJDYUdrakdkWVBGTHJNWUN2djU1VTJjX2FCNFlCRXBTcFVRaFJiZUdrQnNWc0hwamJDTmpveW1Uck1QTGczYlh3YVBmMENycEV2TUNGUmlIbVNYM3B1Z0tmaEQ0S2hvMUdBX002RFk3QmZ3?oc=5"
-            },
-            {
-              "titulo": "Huancavelica: cifra de fallecidos por deslizamiento se eleva a 21",
-              "fuente": "tvperu.gob.pe",
-              "fecha_peru": "2026-12-18 19:53",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOXlpb25pWGZ2SlBrQUhyMnZEZXVaNlVpTFFXdm5lQkV3T2NzaEFFTU1VY2xjMXVhdkNBUFJUaXNPZHAwSUhENVMtOXo1TVBXWFI3TjRmSUhZd291UFowM2poRW5OQV83Y2FvSmZuYnRHRTY2NTRuWE9tbXI4M3d0cnRqbDJySUhyMzNFTlUtY3VETlJ0clgzeG9MUWUxTTFoYmVVcXowMmNqVWsw?oc=5"
-            },
-            {
-              "titulo": "Aumentan a 21 los cuerpos recuperados tras devastador aluvión en Huancavelica: continúan las labores de rescate en Ascensión",
-              "fuente": "Infobae",
-              "fecha_peru": "2026-12-18 19:39",
-              "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORG4xVGg4cEtFOU1tRkE2ZXVpMU1JcTJaWmQzVXBQUHFGcEVFMXE4eWFMb2lkZzFNdDN2YmlsZjhPV3ZHRlJRSE85b0hIWnUxYUZOeHVOYzd1UUZBOWt2R1lmcXY4S1QwRDFCNjZySlcyZ1ZUWWNiZGRhZExlXzI1LTFpMjBNRXdoWWVUUFNvZER0bjY0enNUQzJJR0N0V01YZ2NBamItWHBPT1B6OE1sdVl1UzRpWkVQX1cyTlRmMzE1VHdDcDhkUmR1SzFXT09KMkY2Um9FakExU1l5YlVvZndrbnZDaWpPU3E1OGlCeDNFbF94WFBz0gGSAkFVX3lxTE0xUmgwQll2MExKeU1qLXVIUkl3OGdKQ2FwVGFiLTRGZ1N6Skx6eHp0eWVSTm1aYVRIbWMwTjFJWGk2Ymc0YU80TDVSUndBRWI4eUlueEtsZzhpQW5pRXFIZEwzMG5CNnhWV1Ayalh4WVc2Y0NndjRRbUFiUkpldFhOU25RTElsY0tXcFZ4RVlEdEpfNXlGY2xjMzhIOC1BUGgyRmc2b0MyNDdnOERuVWVfWmtaZngybVJ0b2Y0enFHYVdoOEZrT2pPWk0tQ3hMaTNFcGd2dE5WYTRISVRGSXBmMkVZdFBUQjNVRUJOdGtTVXI4aXVhZ1ItNHExa0ZHY1BHbXotQzhRQ3diMEFKclFNYlE?oc=5"
-            },
-            {
-              "titulo": "🔴🔵Continúan las labores de rescate tras el deslizamiento en el distrito de Ascensión, en Huancavelica, donde hasta el momento se han identificado 21 personas fallecidas. \n\n🌐Más información en: https://www.exitosanoticias.pe",
-              "fuente": "Facebook",
-              "fecha_peru": "2026-12-18 19:14",
-              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQN0w1MWZ6OWtkM3dUY1hWdjM3RUhYejd2cHdSOURvOGwtMFM2LTNnSkNoMm83VnIwTThYRTlJbkVRZUhTMGJMMy1EU1VaRnBlMTZaQjZGanJPWUhBdmRpelkydnRnQjRfeTR4U05xRmpMdVp2ZlNMNnI0RnViT3hwWVphMGtpU2JJTFhvMWExcjFqTEhJNXd2OTZzWW9NM2J4dzJ2MXB5RWJibEtuYjFpMVQ5NFlmTUZiQThCUmdyNTJWVFJDenR5akJjb0hVMEd0RXFGM3lfM0VUaW8xWGlQM2FLTjI?oc=5"
-            },
-            {
-              "titulo": "Deslizamiento en Huancavelica deja 19 fallecidos y desaparecidos",
-              "fuente": "Gaceta Perú TV",
-              "fecha_peru": "2026-12-18 19:00",
-              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGRUdzN2N0Zxd25ZTlJwVFBROHZrdFF0NFJjaTNoTFM0eWhucG5NZks0eHVoX3NqODYwUWJUWXJtRFBMeEx5RnMzZG1kSG9wQUl5aWNEMk9iZldrbTdFWTNwY2ozNVRRVUdFVy1NN3BwQVRaQTQ1LWRjaDlvRmRWMVNiWG9idzQ4NUJGOGJuRHhDclppNjNUeklCcGFpNFN0TGlB?oc=5"
             }
           ]
         }
