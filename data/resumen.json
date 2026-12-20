@@ -1,33 +1,33 @@
 {
-  "actualizado_utc": "2026-12-20T02:07:53Z",
-  "actualizado_peru": "2026-12-19 21:07:53",
+  "actualizado_utc": "2026-12-20T08:35:31Z",
+  "actualizado_peru": "2026-12-20 03:35:31",
   "ventana_horas": 24,
-  "total": 6,
+  "total": 7,
   "por_capa": {
     "oficial": 2,
-    "noticias": 4
+    "noticias": 5
   },
   "por_categoria": {
-    "sismo": 2,
+    "inundacion": 2,
     "huaico_deslizamiento": 3,
-    "inundacion": 1
+    "sismo": 2
   },
   "fuentes": {
     "IGP": {
       "estado": "ok",
-      "eventos": 2
+      "eventos": 1
     },
     "USGS": {
       "estado": "ok",
       "eventos": 0
     },
     "GDACS": {
-      "estado": "error",
-      "detalle": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /gdacsapi/api/events/geteventlist/SEARCH?alertlevel=Green;Orange;Red&eventlist=EQ;TC;FL;VO;WF&country=Peru (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f0304a2f260>, 'Connection to www.gdacs.org timed out. (connect timeout=15)'))"
+      "estado": "ok",
+      "eventos": 1
     },
     "NASA_EONET": {
-      "estado": "error",
-      "detalle": "HTTPSConnectionPool(host='eonet.gsfc.nasa.gov', port=443): Max retries exceeded with url: /api/v3/events?status=open&days=2 (Caused by NewConnectionError(\"HTTPSConnection(host='eonet.gsfc.nasa.gov', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      "estado": "ok",
+      "eventos": 0
     },
     "NASA_FIRMS": {
       "estado": "omitida",
@@ -35,7 +35,7 @@
     },
     "RSS_NOTICIAS": {
       "estado": "ok",
-      "eventos": 4
+      "eventos": 5
     }
   }
 }
