@@ -1,12 +1,92 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "actualizado_utc": "2026-12-21T01:49:19Z",
-    "actualizado_peru": "2026-12-20 20:49:19",
+    "actualizado_utc": "2026-12-21T08:24:39Z",
+    "actualizado_peru": "2026-12-21 03:24:39",
     "ventana_horas": 24,
-    "total": 9
+    "total": 15
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.118,
+          -12.056
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_4295820a433d",
+        "capa": "noticias",
+        "categoria": "inundacion",
+        "titulo": "Zonas de Lima y Callao con riesgo de inundación: conoce AQUÍ si tu cuadra está en peligro",
+        "descripcion": "Reporte de Agencia Andina. Ubicacion aproximada: Callao.",
+        "fuente": "Agencia Andina",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-21T08:15:02Z",
+        "fecha_peru": "2026-12-21 03:15:02",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdWhkNXU1VzdZRllSZkpNT3pfMlpzanlvSDRWbm9fS2NKb1ZlR1hCSjFPVXo5V21GWWU4cXZ6TWtoZHYtLVQwdXFiODR3aEQ3Snp1NGlRRjQ5NHJISXZtaHlrMmdfSy1nRXY3U0lTclMwOFdOTWNxUzE4SXZBd2RlVTdkM2NmNFFvWW5qcE5PYkdFT3dHZzNjV3VxWUV5ekhRdlBJV21PQ2Fvbkp4N0lHYlJzZzVQMm9rN3dWbFlwVQ?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Callao",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "Agencia Andina"
+          ],
+          "articulos": [
+            {
+              "titulo": "Zonas de Lima y Callao con riesgo de inundación: conoce AQUÍ si tu cuadra está en peligro",
+              "fuente": "Agencia Andina",
+              "fecha_peru": "2026-12-21 03:15",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdWhkNXU1VzdZRllSZkpNT3pfMlpzanlvSDRWbm9fS2NKb1ZlR1hCSjFPVXo5V21GWWU4cXZ6TWtoZHYtLVQwdXFiODR3aEQ3Snp1NGlRRjQ5NHJISXZtaHlrMmdfSy1nRXY3U0lTclMwOFdOTWNxUzE4SXZBd2RlVTdkM2NmNFFvWW5qcE5PYkdFT3dHZzNjV3VxWUV5ekhRdlBJV21PQ2Fvbkp4N0lHYlJzZzVQMm9rN3dWbFlwVQ?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.043,
+          -12.046
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_efe1de42d630",
+        "capa": "noticias",
+        "categoria": "inundacion",
+        "titulo": "Arrancó el verano y Senamhi advierte olas de calor de 40 °C en el norte y más de 36 °C en Lima",
+        "descripcion": "Reporte de RPP Noticias. Ubicacion aproximada: Lima.",
+        "fuente": "RPP Noticias",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-21T05:45:14Z",
+        "fecha_peru": "2026-12-21 00:45:14",
+        "url": "https://rpp.pe/peru/actualidad/verano-2027-en-peru-senamhi-preve-hasta-40-0c-y-lluvias-en-la-costa-noticia-1723726",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Lima",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "RPP Noticias"
+          ],
+          "articulos": [
+            {
+              "titulo": "Arrancó el verano y Senamhi advierte olas de calor de 40 °C en el norte y más de 36 °C en Lima",
+              "fuente": "RPP Noticias",
+              "fecha_peru": "2026-12-21 00:45",
+              "url": "https://rpp.pe/peru/actualidad/verano-2027-en-peru-senamhi-preve-hasta-40-0c-y-lluvias-en-la-costa-noticia-1723726"
+            }
+          ]
+        }
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -20,20 +100,21 @@
         "id": "newsgrp_e97ff3c707aa",
         "capa": "noticias",
         "categoria": "huaico_deslizamiento",
-        "titulo": "A 23 se eleva cifra de fallecidos por deslizamiento en el distrito de Ascensión, en Huancavelica",
-        "descripcion": "17 notas agrupadas de 13 medio(s) en Huancavelica.",
-        "fuente": "Perú Informa (+16)",
+        "titulo": "Deslizamiento en Huancavelica deja 23 fallecidos y decenas de viviendas dañadas",
+        "descripcion": "15 notas agrupadas de 12 medio(s) en Huancavelica.",
+        "fuente": "Revelación.pe (+14)",
         "confiabilidad": "por_verificar",
         "severidad": "alta",
-        "fecha_utc": "2026-12-21T01:29:35Z",
-        "fecha_peru": "2026-12-20 20:29:35",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWlRHSlloWnhfZ3BZTTJlUUUybGkyeFhrWWVScnN6a1ExVHZEVmlVQVNQSGFRQkVxR25yNlowaUc5UWtGakpsMFUxWE9ITlMybFJBaG5od3U3eWduS2tYNk43QkFEVjR2MHp2U095WE9QRE9Cc3NpRWJESlRZSE5rTnNSYUlCMWlpc2tlZXg0TG9QX09vYU5kYlJaVDZkWGszR1M2emdqMmpqb3VtQmpSREE3Qk8wbFhmM0pnekZkcFB6UQ?oc=5",
+        "fecha_utc": "2026-12-21T04:54:51Z",
+        "fecha_peru": "2026-12-20 23:54:51",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObFZLR1NRdEVuYkdyXzV6T2FDbXdzY3NDQnU3V3BjTlVzdG04cmxtbVVRbVNPdG16ZTZVNlhMcVlwaXJwME1URU5paWtMbVdpUjhKTTRycWFvbzRQU2pnMGJVUmRMQ2loelBiUHZydlJzal9YelRNc2hMRkkzMGlDWm42RmJINzFwblluWW8wTFUzZnl6Tk9yNG40eEVUSGFJbFdZaThGOGdCaXFGQlhfY2lwM3pnRDRxcl9jYUJUanNreGw4YTRZ?oc=5",
         "ubicacion_aproximada": true,
         "metadata": {
           "lugar_detectado": "Huancavelica",
-          "total_notas": 17,
-          "total_medios": 13,
+          "total_notas": 15,
+          "total_medios": 12,
           "medios": [
+            "Revelación.pe",
             "Perú Informa",
             "Diario Correo",
             "RPP Noticias",
@@ -44,11 +125,15 @@
             "La República",
             "Canal N",
             "Agencia Andina",
-            "www.apnoticias.pe",
-            "Diario El Pueblo",
-            "Infobae"
+            "www.apnoticias.pe"
           ],
           "articulos": [
+            {
+              "titulo": "Deslizamiento en Huancavelica deja 23 fallecidos y decenas de viviendas dañadas",
+              "fuente": "Revelación.pe",
+              "fecha_peru": "2026-12-20 23:54",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObFZLR1NRdEVuYkdyXzV6T2FDbXdzY3NDQnU3V3BjTlVzdG04cmxtbVVRbVNPdG16ZTZVNlhMcVlwaXJwME1URU5paWtMbVdpUjhKTTRycWFvbzRQU2pnMGJVUmRMQ2loelBiUHZydlJzal9YelRNc2hMRkkzMGlDWm42RmJINzFwblluWW8wTFUzZnl6Tk9yNG40eEVUSGFJbFdZaThGOGdCaXFGQlhfY2lwM3pnRDRxcl9jYUJUanNreGw4YTRZ?oc=5"
+            },
             {
               "titulo": "A 23 se eleva cifra de fallecidos por deslizamiento en el distrito de Ascensión, en Huancavelica",
               "fuente": "Perú Informa",
@@ -71,12 +156,12 @@
               "titulo": "🔴🔵 #ElInformativoDeExitosa 📺📺 | A 23 se ha incrementado el número de víctimas mortales tras el deslizamiento del cerro Aparinacu en Ascensión (Huancavelica) tras el hallazgo del cuerpo de un niño. En paralelo continúan las labores de búsqueda.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐http://exitosanoticias.pe",
               "fuente": "Facebook",
               "fecha_peru": "2026-12-20 16:42",
-              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQOXoxQjlUd2xkWXFWVHpKYkFKdHd5VFZqZnd4VDdCVERGN3FDeXpJam1SQndnUGxCamxsNzk5QVRhWUtJa2RYMUxDbjBId0dhSmVEaDRGYWlXV1pxdjZoWWJTTmRKNmtKc3IwNGliaFV0eUM2WDdGaEV5TWEwUXBsTG9ma09vV3FLSGY4dTZ1V0t1eFVIUlBGYVZlOHdLSnRmV3dyMnZNSmExUkhZSXNMZTlmdFRkRFlrWVBINndOc1FKT0ZjV2ZIU0ltN0ZKZ3FBZTZCN3h2b0R1ZGhQM1l0N2RpbGwxNE1vYW9EWg?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbmNnc09EV3ZjYnZ3a3c0QmYyeE9RNzl3QWw1TEpHOVBKTHVlajIyU2hnOUVqYmp2d1J2ZmNXM0E2dWtHNTRsOVo5UWczQWRkMjI1TnNPSWJSeEs5N3RuSFRfU3JkeWlFZ3lBbWNmeGFZNHdyOTRybUctTmJfaklQZnBhX1RBQVo0Q2J3TXdPbmlrOXduUC1aWVk4MF9aRG5paVdKY3FZaVZCRHhmN0EwNkpRSE91T095Z0tvWHpoYmN6TTY4bHBST1YyZTR0bXVuZGF3Qkg4Q05mUk81OU1XSWZDdWI1UHdfQWpr?oc=5"
             },
             {
               "titulo": "Huancavelica: cuatro niños figuran entre los 22 fallecidos por deslizamiento en Ascensión",
               "fuente": "Willax",
-              "fecha_peru": "2026-12-20 16:23",
+              "fecha_peru": "2026-12-20 16:28",
               "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS0lpQW1UWWRpam55MW9HS1EzWVIwNWZINGhSbDNsVUNlcW9zMi1vWTNhRGVia014ZTZQMTYzWWhZTXhuaUEzMExib0JYMnFWQzVsbmlZYTU4WGRGMFBQNEx4S1o0T3cwUXRIeGZncGNwLWcyaXF0N052c2JXQlkwQ2xJbjlkMDdNN3lVYk9TeFloQ1BkM2c?oc=5"
             },
             {
@@ -132,26 +217,153 @@
               "fuente": "www.apnoticias.pe",
               "fecha_peru": "2026-12-20 04:19",
               "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUnJrcVBYS1dSRTI1U1FvQlBZR1FhMHRDYWNNNkY0NFN2M0NIb2JoUDU5OUNJS19GTVNHbExmRlZtWERwUVJKT1lVcl85WjF5RTVKY0Z0TlFteC1sSW9sYWtLRGZYQTZValNRUEJfZlZ2cElFRXh6TFhSZnJvTDdTY2hIVE5nOVhvaUxSOXFBcWFNMnptWjVoOWFab2o1T0dYWkZDaG53b1VWVmNRNmdUMURuM1JXcWhSdFFUY2hsM0QyYWpSM3NrY1BXci1heXc?oc=5"
-            },
-            {
-              "titulo": "Deslizamiento en Huancavelica deja 21 muertos y 13 desaparecidos",
-              "fuente": "Gaceta Perú TV",
-              "fecha_peru": "2026-12-20 00:41",
-              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbHVJdEpBckNTLXhfbnlBOHdQLVM5SUtFb0VaZDBuMmlhSmNuZzFsdDRmVl8wdDB4RnlZaWh2Y00yb3RQWVJzbnRTTVRlWkdSVTZISnhoaGZWQlRaaU1oOVplVHM0M25ISUx2UzI4QmR6eWtremhVbU5NeUN6SFB4MXVpRi1WVkVLRWRSRXVGNjZNbHE1ZTZxU2ZzSDhVZnVJR0JJ?oc=5"
-            },
-            {
-              "titulo": "Ejército despliega equipos especializados para rescate tras deslizamiento en Huancavelica",
-              "fuente": "Diario El Pueblo",
-              "fecha_peru": "2026-12-20 00:36",
-              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUnZwN0tqOG9fU0hxc2J5Q3pRdDdwbGY2UVdTYlJnWXEwakV3M003cDNBaEY0QV94Unc3akRLbzhiZzBubHNNMldwSTFaMERPZWJVTmlCWUtDNFpxSzFaME9pSUdJQ2pyc3VvdUV6TFJFTVdUNzZNUXRYeFNBVU1vSTRUTkg3Q0ZUdGxPRjRrQjBkSFJMOEphMkpmdmJSWHp2NHJ6Ql9Ta3RjZ2ZLYjctcVdTNmJPQTBFM3ZwSTJBNWkzOFBMNXZFWlVmRQ?oc=5"
-            },
-            {
-              "titulo": "Aluvión en Huancavelica eleva a 22 la cifra de fallecidos: Midis lleva ayuda alimentaria a las familias damnificadas",
-              "fuente": "Infobae",
-              "fecha_peru": "2026-12-19 21:59",
-              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNzQ1X01WT3BxYVNReV9VQW8wcGxtbDJFMDNyQllMQVdxX0VUN0hnT3pVQUtrZUE1TURNNmUtOHlQNUVpSTJEYVlfU3Zta2pGZU4yQlFSZHVzblZQYzRES2tyM1o4Vmt0Q2tNdzYyNXVRcGFvYTMydUNUcU5pR3dveTh0YW1jNkZKRG4yMlhDdU15M1llVURENmxoeFBaM204SHJLWS1ENjRMZDdxRWVEYUpUYXYxU0E3WnNEWndOcE8tbWtHaHk3ZHJNVFVjLWk0YUx0ZXU3N2NwZGo1VmJQREgxMmY1Z1E0aGl3btIBhwJBVV95cUxQVndJY0VHTWIwb3BaUjBHM3g1SzF5UlgyekY2QjZ6LUIxWTdfRzBudXMwYjZvTTZrS2RBMmZRSVhyQnVsNlVRRG5hUW03V2pNZlJ2WHRHSmVxaHZBcnhNemZ5TVZvMWxVd0hzeTVxMkdRWXpoQjVjUjJoQkE1bUEwa3lwb09VeUcxTVNTeDZHZ0lwRWpacjJ2Q2lpSThEbW90dVNoMzB1YV9JS3BUMXBRNFlaZ1NIeVVsOEYyUGRINU1JXzVPR3VPQVhfbXNHdlJCQUg5YTVFMTBmYTk0b3BzS3V0dzBfNXY0Y3dUZG1MaUJwVWttNzVneDZEeFdhQ0h5Nlh4dW15RQ?oc=5"
             }
           ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.537,
+          -16.409
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_c1243a5b76ff",
+        "capa": "noticias",
+        "categoria": "sismo",
+        "titulo": "Terremoto moderado mag. 4.2 - 66 km al noroeste de Arequipa, Departamento de Arequipa, Perú, Sunday 20 Dec 2026 a las 23:08 (GMT -5)",
+        "descripcion": "Reporte de Volcano Discovery. Ubicacion aproximada: Arequipa.",
+        "fuente": "Volcano Discovery",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-21T04:13:38Z",
+        "fecha_peru": "2026-12-20 23:13:38",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNEVCTUJUQ2w1c2V6Q2VjcmMzSG1GaXJUQnRVdU1xOTlkdWw4MjdwU2drUnJBd01ZX0NFWEZ2TktySjdwbWxOeWd3R2FBRFhFWWtleWdGYWNxWUs1NS1mbW1JN20wdnd6dE1YQXdKcnF0VC1BV0U1TXBXZ1I3aTQweGZqX2VmYlBodFMweGd4WEllZmk3WFgxekNIdmhTeFlTNTltcWl0Sjkxdw?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Arequipa",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "Volcano Discovery"
+          ],
+          "articulos": [
+            {
+              "titulo": "Terremoto moderado mag. 4.2 - 66 km al noroeste de Arequipa, Departamento de Arequipa, Perú, Sunday 20 Dec 2026 a las 23:08 (GMT -5)",
+              "fuente": "Volcano Discovery",
+              "fecha_peru": "2026-12-20 23:13",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNEVCTUJUQ2w1c2V6Q2VjcmMzSG1GaXJUQnRVdU1xOTlkdWw4MjdwU2drUnJBd01ZX0NFWEZ2TktySjdwbWxOeWd3R2FBRFhFWWtleWdGYWNxWUs1NS1mbW1JN20wdnd6dE1YQXdKcnF0VC1BV0U1TXBXZ1I3aTQweGZqX2VmYlBodFMweGd4WEllZmk3WFgxekNIdmhTeFlTNTltcWl0Sjkxdw?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.9557,
+          -15.9571
+        ]
+      },
+      "properties": {
+        "id": "usgs_us7000u7iy",
+        "capa": "oficial",
+        "categoria": "sismo",
+        "titulo": "Sismo M4.2 - 8 km NE of Lluta, Peru",
+        "descripcion": "Magnitud 4.2 | Profundidad 119.902 km | 8 km NE of Lluta, Peru",
+        "fuente": "USGS",
+        "confiabilidad": "alta",
+        "severidad": "baja",
+        "fecha_utc": "2026-12-21T04:08:12Z",
+        "fecha_peru": "2026-12-20 23:08:12",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7iy",
+        "ubicacion_aproximada": false,
+        "metadata": {
+          "magnitud": 4.2,
+          "profundidad_km": 119.902
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.51,
+          -9.038
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_7f54d8f5750c",
+        "capa": "noticias",
+        "categoria": "sismo",
+        "titulo": "Terremoto moderado mag. 4.0 - 39 km al noroeste de Aguaytia, Ucayali, Perú, Sunday 20 Dec 2026 a las 20:46 (GMT -5)",
+        "descripcion": "2 notas agrupadas de 2 medio(s) en Aguaytia.",
+        "fuente": "Volcano Discovery (+1)",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-21T02:57:52Z",
+        "fecha_peru": "2026-12-20 21:57:52",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHNhV1NwUnphOUtzRWNJSlY1amZHLWFYS08zbzhJSnJSd05iSHNVNzhBSHZDbWJRNVlfNENGQXh5cmFaOFM1VmFxUmlyMXhMUk1IX09hTXYyVVNieDNseHZrLVJMcHJ2eXJGVjEybG5BUzhULVdHM3lsbWozVHVHRFRvSy1QOHNEMUpGQjlVeTZ0SEpCX01IeV9LRW1rYzlfWHJTbGR6TWo?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Aguaytia",
+          "total_notas": 2,
+          "total_medios": 2,
+          "medios": [
+            "Volcano Discovery",
+            "Infobae"
+          ],
+          "articulos": [
+            {
+              "titulo": "Terremoto moderado mag. 4.0 - 39 km al noroeste de Aguaytia, Ucayali, Perú, Sunday 20 Dec 2026 a las 20:46 (GMT -5)",
+              "fuente": "Volcano Discovery",
+              "fecha_peru": "2026-12-20 21:57",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHNhV1NwUnphOUtzRWNJSlY1amZHLWFYS08zbzhJSnJSd05iSHNVNzhBSHZDbWJRNVlfNENGQXh5cmFaOFM1VmFxUmlyMXhMUk1IX09hTXYyVVNieDNseHZrLVJMcHJ2eXJGVjEybG5BUzhULVdHM3lsbWozVHVHRFRvSy1QOHNEMUpGQjlVeTZ0SEpCX01IeV9LRW1rYzlfWHJTbGR6TWo?oc=5"
+            },
+            {
+              "titulo": "Sismo de magnitud 4 con epicentro en a Aguaytía, Ucayali",
+              "fuente": "Infobae",
+              "fecha_peru": "2026-12-20 21:01",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZHRSaFA3VjYyOU1mWXlsWFgzZmlYd2tZWXBWUHQ2ZVR6YXBuU09JRHNEUVlPekRjdmd4UDMwaThPTVdVTWNBcG9CSUg1NEdfMFAzUUE0V3VQdnFuU1lmd25BUUxkMUhlazdPc2lqQnVsYWpEa0lRUllrek16VUVnSkxhZFJjXzNNZEcxVi12VFV1YzQ5X0VfOVZ3LVPSAbcBQVVfeXFMTWNWTmhnWUgyUml2QWVGNi1FOWxtaGlIbk5HUEd2R3lscDZQVENsWTd6ZE54RzlBdVJrUUVTaHY1MDdnUHRhbXBZM3ZaTUl6R3pJT05INldQUUJJdjM2Y1FIU1ZoNkFzdnU4bUhpSHlXbEZNUUowQUdIOEJEVDVZM3h5NVNIeTFxOVhadmhtMXpOZU85T0lNajdVdWVKcmNDdzMwQ1h4YUhITkNHdkZQWEN6cUNEVnRj?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.65,
+          -8.72
+        ]
+      },
+      "properties": {
+        "id": "igp_2026-0873",
+        "capa": "oficial",
+        "categoria": "sismo",
+        "titulo": "Sismo M4 - 38 km al NO de Aguaytía, Padre Abad - Ucayali",
+        "descripcion": "Magnitud 4 | Profundidad 18 km | 38 km al NO de Aguaytía, Padre Abad - Ucayali | Intensidad: II-III Aguaytía",
+        "fuente": "IGP (CENSIS)",
+        "confiabilidad": "alta",
+        "severidad": "baja",
+        "fecha_utc": "2026-12-21T01:46:13Z",
+        "fecha_peru": "2026-12-20 20:46:13",
+        "url": "https://www.igp.gob.pe/servicios/api-acelerometrica/ran/file/20260873_20261221_014613.pdf",
+        "ubicacion_aproximada": false,
+        "metadata": {
+          "codigo": "2026-0873",
+          "magnitud": 4.0,
+          "profundidad_km": 18,
+          "intensidad": "II-III Aguaytía"
         }
       }
     },
@@ -237,6 +449,46 @@
               "fuente": "Perú 21",
               "fecha_peru": "2026-12-20 18:27",
               "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQzc2Vy1wQmJvNDNsMUhjWk4tQ2owNVNORl81OFVjWnZKeXozNWdEQVFaZDB2MGQ3dTQ1TnRmR2w5X2JSSHo0V0dETjFZXzJTeS1KUWdQWGZla1JhcXB0WjBRRm1nZlN1VmFHX1RGak9mdnVsUDhMUFF3VlhXUnZqNlI1WEoxUGUwT2c?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.512,
+          -8.188
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_ea29b859b064",
+        "capa": "noticias",
+        "categoria": "inundacion",
+        "titulo": "San Martín: Desborde del río Challayacu inunda viviendas en Tocache",
+        "descripcion": "Reporte de La Lupa. Ubicacion aproximada: Tocache.",
+        "fuente": "La Lupa",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-20T23:00:16Z",
+        "fecha_peru": "2026-12-20 18:00:16",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSFcwalZpQ3JFb2Y5VUpjSkIxTng2a3pTREpaNGJ2RERZd3FYV19XYUtmdDNyb1dhS1BmbVVxcHRiZGpaQ1YxWEZqRm9QdG54dTJacWFIWDZ5UEhldDFPY2pPSnFCLXVUSTVTTk5aYnI4bW4tTlZKVFFfTHItNmYzcE1JX0o3REozZnVKTk5wQngtXzA3TmljNWJvcks?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Tocache",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "La Lupa"
+          ],
+          "articulos": [
+            {
+              "titulo": "San Martín: Desborde del río Challayacu inunda viviendas en Tocache",
+              "fuente": "La Lupa",
+              "fecha_peru": "2026-12-20 18:00",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSFcwalZpQ3JFb2Y5VUpjSkIxTng2a3pTREpaNGJ2RERZd3FYV19XYUtmdDNyb1dhS1BmbVVxcHRiZGpaQ1YxWEZqRm9QdG54dTJacWFIWDZ5UEhldDFPY2pPSnFCLXVUSTVTTk5aYnI4bW4tTlZKVFFfTHItNmYzcE1JX0o3REozZnVKTk5wQngtXzA3TmljNWJvcks?oc=5"
             }
           ]
         }
@@ -439,36 +691,6 @@
               "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSm53MDV0c3RlalRTT0kyME9YZmJodlJjcVR4MFlNbUJLdHhmRVhfMTF6cmN1a1JILTBZNnZOZExfVzY3d3JLZ0Vrd29pRzdsVWVSS2RvWEI2ckRBVEVaT0dnc0w2ZFc4TzJLamUzRlYtRG9HR19CZkZFVXFEQXJMdV8xUDJ5UzRzXzcxUVg0NXNSQQ?oc=5"
             }
           ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -77.59,
-          -11.77
-        ]
-      },
-      "properties": {
-        "id": "igp_2026-0872",
-        "capa": "oficial",
-        "categoria": "sismo",
-        "titulo": "Sismo M3.5 - 46 km al O de Ancón, Lima - Lima",
-        "descripcion": "Magnitud 3.5 | Profundidad 59 km | 46 km al O de Ancón, Lima - Lima | Intensidad: II-III Ancón",
-        "fuente": "IGP (CENSIS)",
-        "confiabilidad": "alta",
-        "severidad": "baja",
-        "fecha_utc": "2026-12-20T01:54:27Z",
-        "fecha_peru": "2026-12-19 20:54:27",
-        "url": "https://www.igp.gob.pe/servicios/api-acelerometrica/ran/file/20260872_20261220_015427.pdf",
-        "ubicacion_aproximada": false,
-        "metadata": {
-          "codigo": "2026-0872",
-          "magnitud": 3.5,
-          "profundidad_km": 59,
-          "intensidad": "II-III Ancón"
         }
       }
     }
