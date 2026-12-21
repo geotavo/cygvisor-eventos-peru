@@ -1,15 +1,15 @@
 {
-  "actualizado_utc": "2026-12-21T08:24:39Z",
-  "actualizado_peru": "2026-12-21 03:24:39",
+  "actualizado_utc": "2026-12-21T18:05:33Z",
+  "actualizado_peru": "2026-12-21 13:05:33",
   "ventana_horas": 24,
-  "total": 15,
+  "total": 13,
   "por_capa": {
-    "noticias": 13,
-    "oficial": 2
+    "noticias": 10,
+    "oficial": 3
   },
   "por_categoria": {
-    "inundacion": 6,
-    "huaico_deslizamiento": 4,
+    "huaico_deslizamiento": 3,
+    "inundacion": 5,
     "sismo": 5
   },
   "fuentes": {
@@ -22,8 +22,8 @@
       "eventos": 1
     },
     "GDACS": {
-      "estado": "error",
-      "detalle": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Read timed out. (read timeout=15)"
+      "estado": "ok",
+      "eventos": 1
     },
     "NASA_EONET": {
       "estado": "ok",
@@ -35,7 +35,7 @@
     },
     "RSS_NOTICIAS": {
       "estado": "ok",
-      "eventos": 13
+      "eventos": 10
     }
   }
 }
