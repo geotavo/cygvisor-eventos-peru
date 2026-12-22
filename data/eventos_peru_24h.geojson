@@ -1,12 +1,110 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "actualizado_utc": "2026-12-22T00:56:19Z",
-    "actualizado_peru": "2026-12-21 19:56:19",
+    "actualizado_utc": "2026-12-22T07:21:41Z",
+    "actualizado_peru": "2026-12-22 02:21:41",
     "ventana_horas": 24,
-    "total": 15
+    "total": 12
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.5726,
+          -7.6357
+        ]
+      },
+      "properties": {
+        "id": "gdacs_FL_1104259",
+        "capa": "oficial",
+        "categoria": "inundacion",
+        "titulo": "Flood in Peru",
+        "descripcion": "Flood in Peru",
+        "fuente": "GDACS",
+        "confiabilidad": "alta",
+        "severidad": "baja",
+        "fecha_utc": "2026-12-22T07:13:02Z",
+        "fecha_peru": "2026-12-22 02:13:02",
+        "url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
+        "ubicacion_aproximada": false,
+        "metadata": {
+          "alertlevel": "Green",
+          "eventtype": "FL"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.005,
+          -5.146
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_1d5c5e95d4b3",
+        "capa": "noticias",
+        "categoria": "sismo",
+        "titulo": "Se registró un sismo de magnitud 4.1 en San Ignacio",
+        "descripcion": "Reporte de Infobae. Ubicacion aproximada: San Ignacio.",
+        "fuente": "Infobae",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-22T05:16:00Z",
+        "fecha_peru": "2026-12-22 00:16:00",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPejhvRGpkVTZsT29lWjlpbVRvY2VqTGQzR0FTT3ZMM1hXUndJS3Byc2dGeEs5UW5NaTg4ODh2c0ZLUEZfOVQwaWVTYUF1eHFvV2FRbHVFeEhaNWdsQkswWERQZnAxT0poQWxzc1p3MU1Bbno0SWUwRkVjaHlpRlhzUXFSN3ltYTRhUU1BbFk2SG5OUXd4ZUHSAbABQVVfeXFMT09NYTRubkJSMXBUbUk0dlMyM282RVAxeFVvNWxnZ29rSl9WbUpZUHFUZFpncDZDNWp2VkkyN1JPSkFQcldfOTdjZ0xzSkZyZGNmcGpHR0FpUUV5RDd2eUMzOVRJRnBDeE82ZjIyS1dUMTRlNkNfVVp1MmZBbjZwdG1zZTVpX3NOVUVzRFFEUGtidkIzQ19WZHp2N3d1cnM4VVEwdWpNN05EdUtheXlXUGY?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "San Ignacio",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "Infobae"
+          ],
+          "articulos": [
+            {
+              "titulo": "Se registró un sismo de magnitud 4.1 en San Ignacio",
+              "fuente": "Infobae",
+              "fecha_peru": "2026-12-22 00:16",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPejhvRGpkVTZsT29lWjlpbVRvY2VqTGQzR0FTT3ZMM1hXUndJS3Byc2dGeEs5UW5NaTg4ODh2c0ZLUEZfOVQwaWVTYUF1eHFvV2FRbHVFeEhaNWdsQkswWERQZnAxT0poQWxzc1p3MU1Bbno0SWUwRkVjaHlpRlhzUXFSN3ltYTRhUU1BbFk2SG5OUXd4ZUHSAbABQVVfeXFMT09NYTRubkJSMXBUbUk0dlMyM282RVAxeFVvNWxnZ29rSl9WbUpZUHFUZFpncDZDNWp2VkkyN1JPSkFQcldfOTdjZ0xzSkZyZGNmcGpHR0FpUUV5RDd2eUMzOVRJRnBDeE82ZjIyS1dUMTRlNkNfVVp1MmZBbjZwdG1zZTVpX3NOVUVzRFFEUGtidkIzQ19WZHp2N3d1cnM4VVEwdWpNN05EdUtheXlXUGY?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.54,
+          -13.0
+        ]
+      },
+      "properties": {
+        "id": "igp_2026-0876",
+        "capa": "oficial",
+        "categoria": "sismo",
+        "titulo": "Sismo M3.6 - 51 km al N de San Gabán, Carabaya - Puno",
+        "descripcion": "Magnitud 3.6 | Profundidad 12 km | 51 km al N de San Gabán, Carabaya - Puno | Intensidad: II San Gabán",
+        "fuente": "IGP (CENSIS)",
+        "confiabilidad": "alta",
+        "severidad": "baja",
+        "fecha_utc": "2026-12-22T01:05:08Z",
+        "fecha_peru": "2026-12-21 20:05:08",
+        "url": "https://www.igp.gob.pe/servicios/api-acelerometrica/ran/file/20260876_20261222_010508.pdf",
+        "ubicacion_aproximada": false,
+        "metadata": {
+          "codigo": "2026-0876",
+          "magnitud": 3.6,
+          "profundidad_km": 12,
+          "intensidad": "II San Gabán"
+        }
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -52,6 +150,120 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -74.976,
+          -12.786
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_e97ff3c707aa",
+        "capa": "noticias",
+        "categoria": "huaico_deslizamiento",
+        "titulo": "Deslizamiento en Huancavelica dejó 25 fallecidos: recuperan los últimos cuerpos y culminan labores de rescate tras cinco días",
+        "descripcion": "12 notas agrupadas de 9 medio(s) en Huancavelica.",
+        "fuente": "Infobae (+11)",
+        "confiabilidad": "por_verificar",
+        "severidad": "alta",
+        "fecha_utc": "2026-12-21T23:57:00Z",
+        "fecha_peru": "2026-12-21 18:57:00",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQnZiSHdMQ2otbDlyNU9FYlRIS0lFMlpLMUNLRW5SMGRkTHBMMkpzNS00Y0Z3VEljVUhXdk8xYU1jdTNZbmFtMzlvRGUyVG9JazVVQUVWWkppSE9UMlRpYkpjaFFaX1lRU1VLaWNLLTNWdHJKTmtDemg0SlBEY0M1M0lpU1R4V2ROcVFzTmpEdjFYSmV5cl9aS3FDMjRXWFRMTmlsSHFkaF93Nl9ua2pIOUM1RS1JT0pNQjNqXzBlYlI4ZlMwTlNKbVVCc0p2eU5xVlBCRkJRWHM2bzNqNDhjOEVvc1pRYllldXVNc9IBhwJBVV95cUxPTzJhRWwxdVJUdVdHT2otTWNzenJsMF9OTlFzcGtRVno0cGhDRFZCSkxMYWo4djg1MHBObU1kZjV5SzlGaHVHQlFseGc4bGlLZEpOalFwOGsyWUU3QnItUl9WSC1UMDk3d2thZjFBdDRWaWp3YjMwVkFlLVBfYlRDOHhYM1drMU5mbG5VbHFhNmhzdW9Eanl3akdBNHdMcWFYV3JOTElKaWM1MFVjZVRxSG1TZUJJcEtSOGoxS2ZHZ1RMdS1TYkFNY2NLMi1JdDd3VTk0cmktSmNYNzc3SmJobFU1NzVmR3c1LW83NTUwTl83d1g3aExJSl8yOUZxX00wMkpoNjJsdw?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Huancavelica",
+          "total_notas": 12,
+          "total_medios": 9,
+          "medios": [
+            "Infobae",
+            "Canal N",
+            "tvperu.gob.pe",
+            "Canal ViaX",
+            "Perú 21",
+            "Exitosa Noticias",
+            "DIARIO VIRAL",
+            "La República",
+            "El Comercio Perú"
+          ],
+          "articulos": [
+            {
+              "titulo": "Deslizamiento en Huancavelica dejó 25 fallecidos: recuperan los últimos cuerpos y culminan labores de rescate tras cinco días",
+              "fuente": "Infobae",
+              "fecha_peru": "2026-12-21 18:57",
+              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQnZiSHdMQ2otbDlyNU9FYlRIS0lFMlpLMUNLRW5SMGRkTHBMMkpzNS00Y0Z3VEljVUhXdk8xYU1jdTNZbmFtMzlvRGUyVG9JazVVQUVWWkppSE9UMlRpYkpjaFFaX1lRU1VLaWNLLTNWdHJKTmtDemg0SlBEY0M1M0lpU1R4V2ROcVFzTmpEdjFYSmV5cl9aS3FDMjRXWFRMTmlsSHFkaF93Nl9ua2pIOUM1RS1JT0pNQjNqXzBlYlI4ZlMwTlNKbVVCc0p2eU5xVlBCRkJRWHM2bzNqNDhjOEVvc1pRYllldXVNc9IBhwJBVV95cUxPTzJhRWwxdVJUdVdHT2otTWNzenJsMF9OTlFzcGtRVno0cGhDRFZCSkxMYWo4djg1MHBObU1kZjV5SzlGaHVHQlFseGc4bGlLZEpOalFwOGsyWUU3QnItUl9WSC1UMDk3d2thZjFBdDRWaWp3YjMwVkFlLVBfYlRDOHhYM1drMU5mbG5VbHFhNmhzdW9Eanl3akdBNHdMcWFYV3JOTElKaWM1MFVjZVRxSG1TZUJJcEtSOGoxS2ZHZ1RMdS1TYkFNY2NLMi1JdDd3VTk0cmktSmNYNzc3SmJobFU1NzVmR3c1LW83NTUwTl83d1g3aExJSl8yOUZxX00wMkpoNjJsdw?oc=5"
+            },
+            {
+              "titulo": "Huancavelica: Aumenta a 25 la cifra de fallecidos tras derrumbe de cerro y culminan labores de rescate",
+              "fuente": "Canal N",
+              "fecha_peru": "2026-12-21 18:17",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNamxfSEZzVUJNaG4wZWZPVC1rUENfYThVVHlIb2E2N2pHTzd4YjF5S05fRjZaUkhxOThTNWE2R0FheWN6b01abllHLXVRTklCRElGVWVoVWxPQ1FWbzNhVDFybm9JVTRGTXJ3bjN6NHBEQ1RFSHh0c3BTTUNpbFlpRTNKbUVYYU0?oc=5"
+            },
+            {
+              "titulo": "Huancavelica: comandos de rescate ubican al 100 % de desaparecidos tras deslizamiento",
+              "fuente": "tvperu.gob.pe",
+              "fecha_peru": "2026-12-21 18:13",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEIxQWIxN09tYWNveWxDVWpsTEt0WXlSYjk4WUpCSExWZ0xkcHgyQ0plaEtEZG9SV1pSV2Q3NzJ0LVVQd3JwSFhiVFBBTjNENmdWRUx4SUxtbVU4TmNQUzcteUlNTThMRU5YRXFmb0JnSGhQa2txUHRnRkRWNjdrbmprRXFpZTc0YjFRX1dFdGdsSGhuNEtpZVBQa1I1aEdTVTFwVVZrRmhWSWNxX1U1ekdRR2M?oc=5"
+            },
+            {
+              "titulo": "Huaico en Perú: suben a 21 los muertos por el deslizamiento en Huancavelica y 13 personas siguen desaparecidas",
+              "fuente": "Canal ViaX",
+              "fecha_peru": "2026-12-21 18:01",
+              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbG03NGx5ejNnaE1hYVo0SnIzMmVQdWtkbWQ5TG5NUFpQcnRwUVBIc0xrY2YtSmZqay1oaGt0dHBzNjVkSDVZZXhYbDN5WktDTU15WXgxbUwxa21LbEd6UEFjaE9Ja05kS0RGdWZwdFRybmtadzk3cW8tWHE1VXBad2FUdVpQUk16RDVvVHYyX0JTY3VpaHFIYnl0N0sxMHRITy1BZm4yVW95WkF3VXFjaFdVNDJWUmYwaTdkVVRsR04xczExU2J6ZzFxUHN4VlRLdTdGN0pSOFZ5dzkzSmR3?oc=5"
+            },
+            {
+              "titulo": "Sube a 25 el número de fallecidos por deslizamiento de un cerro en Huancavelica",
+              "fuente": "Perú 21",
+              "fecha_peru": "2026-12-21 17:36",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSnM1c2xVYU1EZXpXVGZjcHZCOXlSWVFRZjNERjlqMGswRlExWmxFU0ZKSEJTYWJHRTJnSjZMY0ZDUmpvRG9rNnJVVkpDMmxhYUlyWW5MblBFb0RLVEUzejJsNi0wYzlocEk4Wks1V0h4OGpTNjdLeGpoTEJsXzE4Y2ZCeUh6cWVZUXd3blhHc09OWk1JWUZ3LVNVQUpmM2dPU3c?oc=5"
+            },
+            {
+              "titulo": "Huancavelica: deslizamiento en Ascensión deja 25 fallecidos y culminan labores de rescate",
+              "fuente": "Exitosa Noticias",
+              "fecha_peru": "2026-12-21 16:16",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZjIwQjBmUGllbksyT3F2blNiSXAyS3pLTGpkV0hPVkRVb0FKVGZvdXF3X3MyaFVvVzVfTzE1TkZ3ZldhMFAyX2M5eWdVTUVVRVZHM0U1SkdwNzlTTDMxUEIySEdmQzV2dWpzSm5DQlNIRElNZlYyVTNQUzJpeTNwM01uTTdjYkYtWGd6MzRzOEl3VWFSWlFLbUY2Z1ZtRDQ4N0Z0U2FVSndPRWd1RnlSaHRCcFdGanZwU01wWVlhdXhmYkcwUHktYWJqaHE?oc=5"
+            },
+            {
+              "titulo": "Tragedia en Huancavelica: a 24 se elevan los fallecidos tras el deslizamiento de tierra en Ascensión",
+              "fuente": "Exitosa Noticias",
+              "fecha_peru": "2026-12-21 11:37",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdU1lNmJoVml0N1hSWkN5S2tzdmN6NFp5QnJLZFBrOEw3bjlBYWNPWHEwQlNQQ1F1bzNKMjI5SXVnY2hqOGNFUXQ2OVRvY3oybG1IRHpRYUpfLWFta0hmV2NJNWhMNmtWV1FBM1pWUDNWUjJVMFBTNlNoSnJwTllpNzJGSS1BbGFrWkFCeFBUaW9jckJiX0VYX2RJbHc2R00ycWRpMnZQMC0yNG90UzE0TU8wc04zeEF1UjBSSEd6SEE5M2tfTmYtSjFR?oc=5"
+            },
+            {
+              "titulo": "¡Tragedia! Deslizamiento en Huancavelica deja 23 fallecidos",
+              "fuente": "DIARIO VIRAL",
+              "fecha_peru": "2026-12-21 11:35",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUEFhZk9wV3V3anFtVUF0OTZTYVA4Wi1yUGJUYmRlenFaZThEU3hpQk9hLU4xV3plUzhQRzVzTzBpdjBLWG9FZ1VCLVhzdks3aDdDNjdkX2JPZGs0UHBKVk1kOTBfY0NwZ2N6ejNiZzQxUXExeVh1SzgzZVFfREVaZ3VwdUdJeW1FQXlOS3g0VlhJX2dGNEE?oc=5"
+            },
+            {
+              "titulo": "Huancavelica: cifra de fallecidos por deslizamiento en cerro Aparinacu se eleva a 23",
+              "fuente": "tvperu.gob.pe",
+              "fecha_peru": "2026-12-21 09:38",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQUFORVJaX1E1QzV1aWI2a3RCU3pNNVdCdUt2R0pKd216QzBnTnJwYzE3ZzBGcjItQ25HbDFBaDZTSmxGcHA5VVUzRm1lblpOYl9tdTRsd1M0VmFmMkNCcks1U3JtNGd6QkV2MGhtWmJpVHRkQmNZRHVpVkhtNDgzVENRSGNacHR1N0ZuZUpoeHdtWHVvMDdrTHJLelVnREVHNEwwWFg1MUM1M3FmV0E2dDhkeFJMQ2JiS1VyMkFVbE1sZw?oc=5"
+            },
+            {
+              "titulo": "Deslizamiento en Huancavelica: hallan cuerpo de menor de 6 años y cifra de muertos se eleva a 23",
+              "fuente": "La República",
+              "fecha_peru": "2026-12-21 09:01",
+              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZmQyMmVCcFZWdHhwUVdfWGdyY1dobHo0eENKNnVUTm5oZ215NU5Gc0VKZ1NpVVFhb2lMRlhMNTdZVEZtQUlyWlVFb0w1bEI3Y1NTYlpSTDUxdDI0d3pMWjNWWVdNcVJKX0RqTEVtNW8wNGxNaDJpMUNwWFJlelQ5YzB0NmV1bW9yWDN5T0M2OXUxdUVVVXpDQjN0UHVidmNieldBdDFEOU9MWUR5WTN5MEdKWlRoTW9NOGdndEZ4QWRDZW55Nmg0REdoQ1k1MU9iS0hGSEtmb0ZTVjdibFpn0gHkAUFVX3lxTE9JSXFCamZiYWVxcVIxQnZpV1pKaG16LVFhOXBpa3YxUkNrcjBhMU12UV80X1E3Y1d4YU9kZFZ6X1NLSUpBYW1zSmRySGZOZnRYcTEzRTZwMFlDc3ctZ0w2MmM5c21MWlVpd25vVzVwdS1CWEdhSDZvM3J3Y2NJM3JzVE0wdS03MnZVM25lMGhNS1JLalBrTVp2VjJLWVhKc0F1Ui0yQUZGbGJXTXhLbE9ieW1QQWtsZTd4NGd4azhqMzdaMEFUcG5Wa2pya2JoTkNoUnkyb0lGc25tNXpFTUFiTG1MdQ?oc=5"
+            },
+            {
+              "titulo": "Huancavelica: Indeci informa sobre labores de ayuda a afectados por deslizamiento en Ascensión",
+              "fuente": "Exitosa Noticias",
+              "fecha_peru": "2026-12-21 08:21",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYmhfR2VTZ184LUpYNEN2Q2JXVkxRWDdMOEczYk5BUzZwcmRsMEhZWC01UUgwM1VpcWNhQ19qRXpFanRhRmtFVFNCTF9ybjV4akRZZ2F0VmxKQ2Z1NHlLU1FYcER6eThnbFZCdHFrdE9OV0d4N3lYQ1QtU3laTXFlejBKdjI5MnFmRzhUUUhqZnhuTzNZbWNoQUpIUC1KTDM1cHc4czRpZnBfZ1NZcFpOYnAyTFJsbHd1UDU3SUwxVk80MXdobU42NXF3WQ?oc=5"
+            },
+            {
+              "titulo": "Deslizamiento en Huancavelica: Gobierno Regional confirma 23 muertos por la emergencia",
+              "fuente": "El Comercio Perú",
+              "fecha_peru": "2026-12-21 08:14",
+              "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNVnlkSk1Ba1B1aGE0UGF6SVhGMElHYjR1SVpPZjZGNnRaclRNVUdkNEVJemZUaHJSX0Jsamg2blhiNTNfRFFkVEpIWURlekVsbnVDTk5oWFZXM3ItYjE0QW9uMDZsS2NEWmF4MVJLVXRpU3BPa0JBMVVuSkZERFUtLWMtZXNsLVpuTmRwZUJzV1AtQm1HQVZ3dVNJSmJSa2FDUDNDeENFUzdRUUY2VjJjMUl5dTR0aU9aVk9sVGNvcnhHMzRwT3lNSHJ3QTYxMTRPbTZiN0dXQURFdEFRR2dDWWwtd3JqeFhfWm1vbFZlUzJiR3UxSnBYeWxtNllEeGhhM1N0VF8wRl9BbnBjXzlTYWFENELSAagCQVVfeXFMTllOdEwtZFI4LU1OMnZERXZpQlM1X0V6aVhxUV9WYkMxTDdON0hucEV6d2xzQ1BMSV9LS3NIeGJ3eGV6b0V6OU5nWWNmVF9WS1NBUVpCcGZxRDV4ejJDaU0wcnJKY0FfajJndGZHdUpBU2V4MjBoOWJ1T1RSUk42dmI0ZDFpcThPaWFkaGRkNVhGRlVBZnc4MFF6SzdrZ2NrZGZScjlBZ1p1SUx6WTYtcVBWbVZPUmZXVS16MG42VjhQeS1MbnYzaVNYb3hBQnAzUDdndVFuU1d2Wjd1OHdZVFRJV0FhcGxYd1F6Q2lpOWp1X2hVSlF5NlZIRVNLa2U0dnY0THdlMGxwOVk2bnFXcVV4djJRa1lSQk1GTFRSeS1ta3FIcXAtT1Y?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -79.029,
           -8.112
         ]
@@ -82,180 +294,6 @@
               "fuente": "Noticias Trujillo",
               "fecha_peru": "2026-12-21 18:52",
               "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdHVnWk9ZbjNqUkduVE9WUVVjOWtsZkd5SHUzaDdENWU5RlNXdlJMVGwwYXRMeWl6bERfaDZrdHMwdEFsVlJoZXRuanl1SGU0MHpPSWJaLTV4SUtKdFU1aVZMTWl4NzQycDVEcHNULTBQTUkyRlZxMWg2MmQ1VW1KcjZ3a1B2RlpPbE9rMm5RcXE3bGFvNGE0MldOSU5wZzNDNGZJaw?oc=5"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -78.5726,
-          -7.6357
-        ]
-      },
-      "properties": {
-        "id": "gdacs_FL_1104259",
-        "capa": "oficial",
-        "categoria": "inundacion",
-        "titulo": "Flood in Peru",
-        "descripcion": "Flood in Peru",
-        "fuente": "GDACS",
-        "confiabilidad": "alta",
-        "severidad": "baja",
-        "fecha_utc": "2026-12-21T23:30:51Z",
-        "fecha_peru": "2026-12-21 18:30:51",
-        "url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
-        "ubicacion_aproximada": false,
-        "metadata": {
-          "alertlevel": "Green",
-          "eventtype": "FL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.976,
-          -12.786
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_e97ff3c707aa",
-        "capa": "noticias",
-        "categoria": "huaico_deslizamiento",
-        "titulo": "Aumenta A 25 El Número De Fallecidos Tras Derrumbe De Cerro En Huancavelica",
-        "descripcion": "17 notas agrupadas de 11 medio(s) en Huancavelica.",
-        "fuente": "Infobae (+16)",
-        "confiabilidad": "por_verificar",
-        "severidad": "alta",
-        "fecha_utc": "2026-12-21T23:30:34Z",
-        "fecha_peru": "2026-12-21 18:30:34",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZzdLQXVYZFlKVUlqSkJPZ1BZNUdfUmlwcTVJR2QzSENxZEExODR6T2JUZHlDWTZSaDVtRkRmanRvYjBjakNIR2lzeFAtWlBSaU9JT01RTlI5NTNVT0hXRVhkSjA1ZV9PMXlyYkpuTHI3UlBNcC1OZ082UEdMa05uSGg3MTZCVjVvWkFNUEVCQkoyZkU3VEhmRWt3dkc5SHlReE1CNHZfZlJyRExiNzV1R01lbzdtYmNTTk9VaQ?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Huancavelica",
-          "total_notas": 17,
-          "total_medios": 11,
-          "medios": [
-            "Infobae",
-            "Canal N",
-            "tvperu.gob.pe",
-            "Exitosa Noticias",
-            "Canal ViaX",
-            "Facebook",
-            "DIARIO VIRAL",
-            "La República",
-            "El Comercio Perú",
-            "Revelación.pe",
-            "Perú Informa"
-          ],
-          "articulos": [
-            {
-              "titulo": "Aumenta A 25 El Número De Fallecidos Tras Derrumbe De Cerro En Huancavelica",
-              "fuente": "Infobae",
-              "fecha_peru": "2026-12-21 18:30",
-              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZzdLQXVYZFlKVUlqSkJPZ1BZNUdfUmlwcTVJR2QzSENxZEExODR6T2JUZHlDWTZSaDVtRkRmanRvYjBjakNIR2lzeFAtWlBSaU9JT01RTlI5NTNVT0hXRVhkSjA1ZV9PMXlyYkpuTHI3UlBNcC1OZ082UEdMa05uSGg3MTZCVjVvWkFNUEVCQkoyZkU3VEhmRWt3dkc5SHlReE1CNHZfZlJyRExiNzV1R01lbzdtYmNTTk9VaQ?oc=5"
-            },
-            {
-              "titulo": "Huancavelica: Aumenta a 25 la cifra de fallecidos tras derrumbe de cerro y culminan labores de rescate",
-              "fuente": "Canal N",
-              "fecha_peru": "2026-12-21 18:17",
-              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNamxfSEZzVUJNaG4wZWZPVC1rUENfYThVVHlIb2E2N2pHTzd4YjF5S05fRjZaUkhxOThTNWE2R0FheWN6b01abllHLXVRTklCRElGVWVoVWxPQ1FWbzNhVDFybm9JVTRGTXJ3bjN6NHBEQ1RFSHh0c3BTTUNpbFlpRTNKbUVYYU0?oc=5"
-            },
-            {
-              "titulo": "Huancavelica: comandos de rescate ubican al 100 % de desaparecidos tras deslizamiento",
-              "fuente": "tvperu.gob.pe",
-              "fecha_peru": "2026-12-21 18:13",
-              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEIxQWIxN09tYWNveWxDVWpsTEt0WXlSYjk4WUpCSExWZ0xkcHgyQ0plaEtEZG9SV1pSV2Q3NzJ0LVVQd3JwSFhiVFBBTjNENmdWRUx4SUxtbVU4TmNQUzcteUlNTThMRU5YRXFmb0JnSGhQa2txUHRnRkRWNjdrbmprRXFpZTc0YjFRX1dFdGdsSGhuNEtpZVBQa1I1aEdTVTFwVVZrRmhWSWNxX1U1ekdRR2M?oc=5"
-            },
-            {
-              "titulo": "Ministro de Justicia sobre ausencia de Keiko Fujimori en Huancavelica tras deslizamiento: \"Hay prioridades en la agenda\"",
-              "fuente": "Exitosa Noticias",
-              "fecha_peru": "2026-12-21 14:59",
-              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPOEFaNWdrZHFCNTU1OFlPbHFkOEZ1b2JvR2RDdFNiVFpoQ05pM0hGMHROSktteHVoSVBCSmstTU1KUGNtQVdkUmZITS0tZzBqZDNuMkZfYTNyVU9NaUpZNHRrcF9FdWI1aXl1aTRpZHB2cktTSWFnVnZIWHJGU05nQk5YbVpkdmhyeEhQc3VrcFl0Q0RuUVRFTDBVZnFuUF9melphV2o5WTRaZ0NnaDFyUjZ4Z3pyNWRMcnVSbTVTRjUwSUNXN3hoUG9LS2JPUloxQjdPR05EMGt4T0FORk5iR2JxVTJDMGc?oc=5"
-            },
-            {
-              "titulo": "Huaico en Perú: suben a 21 los muertos por el deslizamiento en Huancavelica y 13 personas siguen desaparecidas",
-              "fuente": "Canal ViaX",
-              "fecha_peru": "2026-12-21 14:09",
-              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbG03NGx5ejNnaE1hYVo0SnIzMmVQdWtkbWQ5TG5NUFpQcnRwUVBIc0xrY2YtSmZqay1oaGt0dHBzNjVkSDVZZXhYbDN5WktDTU15WXgxbUwxa21LbEd6UEFjaE9Ja05kS0RGdWZwdFRybmtadzk3cW8tWHE1VXBad2FUdVpQUk16RDVvVHYyX0JTY3VpaHFIYnl0N0sxMHRITy1BZm4yVW95WkF3VXFjaFdVNDJWUmYwaTdkVVRsR04xczExU2J6ZzFxUHN4VlRLdTdGN0pSOFZ5dzkzSmR3?oc=5"
-            },
-            {
-              "titulo": "Exitosa Noticias. . 🔴🔵🚨 #LOÚLTIMO | La tragedia en Ascensión, Huancavelica, sigue dejando víctimas. La cifra de fallecidos se elevó a 24 tras el hallazgo del cuerpo de David Gálvez Páucar, quien murió a consecuencia del deslizamiento de tierra. Mientras tanto, los equipos de emergencia continúan con las labores de búsqueda y rescate.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe",
-              "fuente": "Facebook",
-              "fecha_peru": "2026-12-21 11:50",
-              "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOYnozcENWZzR1R1FVRERZTUJGLTYxNzRoTWwyN240c3A1YS16NFh3Sk9aNTNFZEQ3VzN5UGhQYllBSHIyY3MzTXNaRmJlbkE1clZRei1CeWNWYUI1dEtrWm1nLVlOT3B6ZjFtR2dON05aV2VHNTRLZlkzcDVNMjhJR1RmajlVX05neEFBMURNdGllOWZsOG9RV3lRcW1EenRIQWEzTHRmQTYxMGJkak1pa2xqaV9CekxLenJ2T2RoeVZqbi0xMmVhOTlFNkI1TnFLSkEyb1htNHhZRWt4LXlIUGwwQUFZTDZuM2V4ZVJ1Q1NEWkk?oc=5"
-            },
-            {
-              "titulo": "🔴🔵La tragedia provocada por el deslizamiento de tierra en el distrito de Ascensión, región Huancavelica, sumó un nuevo fallecido este lunes 21 de diciembre, elevándose a 24 el número de víctimas mortales.",
-              "fuente": "Facebook",
-              "fecha_peru": "2026-12-21 11:42",
-              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRHpvYkt2WnktYWNleEJ5NmU5Rm14REl6eFFPV1dRT2NGaTA1cWxDUm92SVdlNDUxT216WmlVckZBQW9DUHVUVlJPQVlNeFlLMmd1NWRnZ0RzcVVWZVFmSjd3SjZ4X2xtZU9KQ3dGR2NaY21Ua3YtZjB5a0pQNm83VGRraEIxQUZzYzRKUXpQVEs4UXVEbDFwckZBODFGMkRqSFZleVJ2TnFZaVhCd2VBeUNHMTdITjZjSk1OQWxoandObS1TOTY1OERweEZfaWRNbl8tUV8wQVVsYy01bmVCcmFsU08?oc=5"
-            },
-            {
-              "titulo": "Tragedia en Huancavelica: a 24 se elevan los fallecidos tras el deslizamiento de tierra en Ascensión",
-              "fuente": "Exitosa Noticias",
-              "fecha_peru": "2026-12-21 11:37",
-              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdU1lNmJoVml0N1hSWkN5S2tzdmN6NFp5QnJLZFBrOEw3bjlBYWNPWHEwQlNQQ1F1bzNKMjI5SXVnY2hqOGNFUXQ2OVRvY3oybG1IRHpRYUpfLWFta0hmV2NJNWhMNmtWV1FBM1pWUDNWUjJVMFBTNlNoSnJwTllpNzJGSS1BbGFrWkFCeFBUaW9jckJiX0VYX2RJbHc2R00ycWRpMnZQMC0yNG90UzE0TU8wc04zeEF1UjBSSEd6SEE5M2tfTmYtSjFR?oc=5"
-            },
-            {
-              "titulo": "¡Tragedia! Deslizamiento en Huancavelica deja 23 fallecidos",
-              "fuente": "DIARIO VIRAL",
-              "fecha_peru": "2026-12-21 11:35",
-              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUEFhZk9wV3V3anFtVUF0OTZTYVA4Wi1yUGJUYmRlenFaZThEU3hpQk9hLU4xV3plUzhQRzVzTzBpdjBLWG9FZ1VCLVhzdks3aDdDNjdkX2JPZGs0UHBKVk1kOTBfY0NwZ2N6ejNiZzQxUXExeVh1SzgzZVFfREVaZ3VwdUdJeW1FQXlOS3g0VlhJX2dGNEE?oc=5"
-            },
-            {
-              "titulo": "🔴🔵 #MeganiñoEnElPerú ⚠️🌧️ | La tragedia en Huancavelica sigue dejando víctimas. A varios días del deslizamiento en el distrito de Ascensión, la cifra de fallecidos aumentó a 23. Mientras tanto, los equipos de rescate continúan buscando a las personas desaparecidas.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe",
-              "fuente": "Facebook",
-              "fecha_peru": "2026-12-21 11:26",
-              "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNYXc1Zktqd0JHS3dHcnBmQlNDQ0k0aWZVUlVLVUxyd0VWYTdIWjZWMG5fY2paN2V6N3E4cXlHa05qVEtidmxaUm5Tam15RXBVa1hBN09IVkFkNDRJd1J5bmxoZmpqTDA0UFlhTTlXZ2ZEOEdoYy16Ty1td0lZeS1LdUY2QXIzQU5fX0pXZ1dzQjhCVkQ3UlVvelpneG0zRS1Xa3VmeUd1a0FnMDk5N096NkJtbnEtSjNxTmFsX19Ud2pYNzE4ZUZ2RTBfb3BaMmJmT0NKVUVDZHgwZU9vNW9HQmNycFRtUExzTFAyNVZKZHF6U1dYbDFDNQ?oc=5"
-            },
-            {
-              "titulo": "Huancavelica: cifra de fallecidos por deslizamiento en cerro Aparinacu se eleva a 23",
-              "fuente": "tvperu.gob.pe",
-              "fecha_peru": "2026-12-21 09:38",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQUFORVJaX1E1QzV1aWI2a3RCU3pNNVdCdUt2R0pKd216QzBnTnJwYzE3ZzBGcjItQ25HbDFBaDZTSmxGcHA5VVUzRm1lblpOYl9tdTRsd1M0VmFmMkNCcks1U3JtNGd6QkV2MGhtWmJpVHRkQmNZRHVpVkhtNDgzVENRSGNacHR1N0ZuZUpoeHdtWHVvMDdrTHJLelVnREVHNEwwWFg1MUM1M3FmV0E2dDhkeFJMQ2JiS1VyMkFVbE1sZw?oc=5"
-            },
-            {
-              "titulo": "Deslizamiento en Huancavelica: hallan cuerpo de menor de 6 años y cifra de muertos se eleva a 23",
-              "fuente": "La República",
-              "fecha_peru": "2026-12-21 09:01",
-              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZmQyMmVCcFZWdHhwUVdfWGdyY1dobHo0eENKNnVUTm5oZ215NU5Gc0VKZ1NpVVFhb2lMRlhMNTdZVEZtQUlyWlVFb0w1bEI3Y1NTYlpSTDUxdDI0d3pMWjNWWVdNcVJKX0RqTEVtNW8wNGxNaDJpMUNwWFJlelQ5YzB0NmV1bW9yWDN5T0M2OXUxdUVVVXpDQjN0UHVidmNieldBdDFEOU9MWUR5WTN5MEdKWlRoTW9NOGdndEZ4QWRDZW55Nmg0REdoQ1k1MU9iS0hGSEtmb0ZTVjdibFpn0gHkAUFVX3lxTE9JSXFCamZiYWVxcVIxQnZpV1pKaG16LVFhOXBpa3YxUkNrcjBhMU12UV80X1E3Y1d4YU9kZFZ6X1NLSUpBYW1zSmRySGZOZnRYcTEzRTZwMFlDc3ctZ0w2MmM5c21MWlVpd25vVzVwdS1CWEdhSDZvM3J3Y2NJM3JzVE0wdS03MnZVM25lMGhNS1JLalBrTVp2VjJLWVhKc0F1Ui0yQUZGbGJXTXhLbE9ieW1QQWtsZTd4NGd4azhqMzdaMEFUcG5Wa2pya2JoTkNoUnkyb0lGc25tNXpFTUFiTG1MdQ?oc=5"
-            },
-            {
-              "titulo": "Huancavelica: Indeci informa sobre labores de ayuda a afectados por deslizamiento en Ascensión",
-              "fuente": "Exitosa Noticias",
-              "fecha_peru": "2026-12-21 08:21",
-              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYmhfR2VTZ184LUpYNEN2Q2JXVkxRWDdMOEczYk5BUzZwcmRsMEhZWC01UUgwM1VpcWNhQ19qRXpFanRhRmtFVFNCTF9ybjV4akRZZ2F0VmxKQ2Z1NHlLU1FYcER6eThnbFZCdHFrdE9OV0d4N3lYQ1QtU3laTXFlejBKdjI5MnFmRzhUUUhqZnhuTzNZbWNoQUpIUC1KTDM1cHc4czRpZnBfZ1NZcFpOYnAyTFJsbHd1UDU3SUwxVk80MXdobU42NXF3WQ?oc=5"
-            },
-            {
-              "titulo": "Exitosa Noticias. . 🔴🔵 #MeganiñoEnElPerú ⚠️🌧️ | Desde Huancavelica, se actualiza la cifra de víctimas tras el deslizamiento en Ascensión: los fallecidos aumentaron a 23. Mientras tanto, perros rescatistas ayudan a ubicar a las víctimas y continúan las labores de búsqueda y rescate.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe",
-              "fuente": "Facebook",
-              "fecha_peru": "2026-12-21 08:15",
-              "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNem5mU2xEdWxJYUlHRVVSWTZHMDdZYVNGc2trd3NwSzRnSFlyZXVZSXdDWkVWN2FjYmsxdERoUlJWUHdhbmI2WFpGcWJCSUl3c3BFQklEZnFwbVd3WFRmN3BnWjhIb3VOd3ZnY2xwYUJJNEJENUNIVW03MjJ0Wl9zMURYcE9uWFNRbEo4MVlDWmFMZHc4eVliMHhlMlUwTnpETXdrZ1JDTnlzcWZ0MlkzemVjYVRfUmU4UlVRbWViRDlOZ0d6SWVvcHFMZnlHdFZINmc5Z045OEV5QnE0X3ZURkczdTZGNlR0V0liN3Q5RkxSYWM?oc=5"
-            },
-            {
-              "titulo": "Deslizamiento en Huancavelica: Gobierno Regional confirma 23 muertos por la emergencia",
-              "fuente": "El Comercio Perú",
-              "fecha_peru": "2026-12-21 08:14",
-              "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNVnlkSk1Ba1B1aGE0UGF6SVhGMElHYjR1SVpPZjZGNnRaclRNVUdkNEVJemZUaHJSX0Jsamg2blhiNTNfRFFkVEpIWURlekVsbnVDTk5oWFZXM3ItYjE0QW9uMDZsS2NEWmF4MVJLVXRpU3BPa0JBMVVuSkZERFUtLWMtZXNsLVpuTmRwZUJzV1AtQm1HQVZ3dVNJSmJSa2FDUDNDeENFUzdRUUY2VjJjMUl5dTR0aU9aVk9sVGNvcnhHMzRwT3lNSHJ3QTYxMTRPbTZiN0dXQURFdEFRR2dDWWwtd3JqeFhfWm1vbFZlUzJiR3UxSnBYeWxtNllEeGhhM1N0VF8wRl9BbnBjXzlTYWFENELSAagCQVVfeXFMTllOdEwtZFI4LU1OMnZERXZpQlM1X0V6aVhxUV9WYkMxTDdON0hucEV6d2xzQ1BMSV9LS3NIeGJ3eGV6b0V6OU5nWWNmVF9WS1NBUVpCcGZxRDV4ejJDaU0wcnJKY0FfajJndGZHdUpBU2V4MjBoOWJ1T1RSUk42dmI0ZDFpcThPaWFkaGRkNVhGRlVBZnc4MFF6SzdrZ2NrZGZScjlBZ1p1SUx6WTYtcVBWbVZPUmZXVS16MG42VjhQeS1MbnYzaVNYb3hBQnAzUDdndVFuU1d2Wjd1OHdZVFRJV0FhcGxYd1F6Q2lpOWp1X2hVSlF5NlZIRVNLa2U0dnY0THdlMGxwOVk2bnFXcVV4djJRa1lSQk1GTFRSeS1ta3FIcXAtT1Y?oc=5"
-            },
-            {
-              "titulo": "Deslizamiento en Huancavelica deja 23 fallecidos y decenas de viviendas dañadas",
-              "fuente": "Revelación.pe",
-              "fecha_peru": "2026-12-21 00:04",
-              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObFZLR1NRdEVuYkdyXzV6T2FDbXdzY3NDQnU3V3BjTlVzdG04cmxtbVVRbVNPdG16ZTZVNlhMcVlwaXJwME1URU5paWtMbVdpUjhKTTRycWFvbzRQU2pnMGJVUmRMQ2loelBiUHZydlJzal9YelRNc2hMRkkzMGlDWm42RmJINzFwblluWW8wTFUzZnl6Tk9yNG40eEVUSGFJbFdZaThGOGdCaXFGQlhfY2lwM3pnRDRxcl9jYUJUanNreGw4YTRZ?oc=5"
-            },
-            {
-              "titulo": "A 23 se eleva cifra de fallecidos por deslizamiento en el distrito de Ascensión, en Huancavelica",
-              "fuente": "Perú Informa",
-              "fecha_peru": "2026-12-20 20:29",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWlRHSlloWnhfZ3BZTTJlUUUybGkyeFhrWWVScnN6a1ExVHZEVmlVQVNQSGFRQkVxR25yNlowaUc5UWtGakpsMFUxWE9ITlMybFJBaG5od3U3eWduS2tYNk43QkFEVjR2MHp2U095WE9QRE9Cc3NpRWJESlRZSE5rTnNSYUlCMWlpc2tlZXg0TG9QX09vYU5kYlJaVDZkWGszR1M2emdqMmpqb3VtQmpSREE3Qk8wbFhmM0pnekZkcFB6UQ?oc=5"
             }
           ]
         }
@@ -423,86 +461,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.005,
-          -5.146
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_1d5c5e95d4b3",
-        "capa": "noticias",
-        "categoria": "sismo",
-        "titulo": "Un sismo de magnitud 4.1 remeció la región Cajamarca esta tarde, según el reporte del IGP",
-        "descripcion": "Reporte de RPP Noticias. Ubicacion aproximada: San Ignacio.",
-        "fuente": "RPP Noticias",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-21T18:34:50Z",
-        "fecha_peru": "2026-12-21 13:34:50",
-        "url": "https://rpp.pe/peru/actualidad/un-sismo-de-magnitud-41-remecio-la-region-cajamarca-hoy-21-de-diciembre-noticia-1723792",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "San Ignacio",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "RPP Noticias"
-          ],
-          "articulos": [
-            {
-              "titulo": "Un sismo de magnitud 4.1 remeció la región Cajamarca esta tarde, según el reporte del IGP",
-              "fuente": "RPP Noticias",
-              "fecha_peru": "2026-12-21 13:34",
-              "url": "https://rpp.pe/peru/actualidad/un-sismo-de-magnitud-41-remecio-la-region-cajamarca-hoy-21-de-diciembre-noticia-1723792"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -77.043,
-          -12.046
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_efe1de42d630",
-        "capa": "noticias",
-        "categoria": "inundacion",
-        "titulo": "Lluvias en Lima: ¿tu casa está en zona de inundación por El Niño? Consúltalo aquí",
-        "descripcion": "Reporte de RPP Noticias. Ubicacion aproximada: Lima.",
-        "fuente": "RPP Noticias",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-21T18:24:05Z",
-        "fecha_peru": "2026-12-21 13:24:05",
-        "url": "https://rpp.pe/peru/actualidad/lluvias-en-lima-tu-casa-esta-en-zona-de-inundacion-por-el-nino-consultalo-aqui-noticia-1723793",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Lima",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "RPP Noticias"
-          ],
-          "articulos": [
-            {
-              "titulo": "Lluvias en Lima: ¿tu casa está en zona de inundación por El Niño? Consúltalo aquí",
-              "fuente": "RPP Noticias",
-              "fecha_peru": "2026-12-21 13:24",
-              "url": "https://rpp.pe/peru/actualidad/lluvias-en-lima-tu-casa-esta-en-zona-de-inundacion-por-el-nino-consultalo-aqui-noticia-1723793"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -78.72,
           -5.2
         ]
@@ -565,104 +523,6 @@
               "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYUFGVmR6NXlGbExUN181NjZodW5sV1NWNW9UOHVpWTZucmRiRHhkaUQ5cE5fbER3RXRUZXhwbE9aN2RuUFM3UWkxTC1DU2ZMcDVWQ1R6OHdIVGtFX0laTzZHMFVzYUdsN2tmY3Q4TEVzQV9xb3E5dXNhTzliV0FGZTZmdVpRM3NUbjNXZFFJWXY2SUZJTTdkeDNULVlYWG42TFJ5cjM5c0tvbmQ4SjVlS0tJOE1uVEdCZGxmb0tKdGhfZmtLNFNOdVU1OTNhUdIB0wFBVV95cUxQRjk1RzFLVllBV0x0NHI0clFpZC1EVzNhZGI5NXVoUjB3d1g3alVmQXRjVmlyd1RaaUpxOVV1OW5nZVFpMS1ORUtucnA5UkxHR09LamhKcm5CQ1hfdFhsdU1Hb2I2QzRfVllWYVFKdm9LdEhxMXJ5SkV2a3JudUEzdmVqVzl6T2NuejBhZlkwQ0tqT2RObGNoakg4MWtzdU9OTGlReEExNUpFd2ZvZV9nb0NHRVZleEtfZURmaHFVR1MzMEM1dUdDdkZTaklQNXlqcGpV?oc=5"
             }
           ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -71.9557,
-          -15.9571
-        ]
-      },
-      "properties": {
-        "id": "usgs_us7000u7iy",
-        "capa": "oficial",
-        "categoria": "sismo",
-        "titulo": "Sismo M4.2 - 8 km NE of Lluta, Peru",
-        "descripcion": "Magnitud 4.2 | Profundidad 119.902 km | 8 km NE of Lluta, Peru",
-        "fuente": "USGS",
-        "confiabilidad": "alta",
-        "severidad": "baja",
-        "fecha_utc": "2026-12-21T04:08:12Z",
-        "fecha_peru": "2026-12-20 23:08:12",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7iy",
-        "ubicacion_aproximada": false,
-        "metadata": {
-          "magnitud": 4.2,
-          "profundidad_km": 119.902
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -75.51,
-          -9.038
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_7f54d8f5750c",
-        "capa": "noticias",
-        "categoria": "sismo",
-        "titulo": "Sismo de magnitud 4 con epicentro en a Aguaytía, Ucayali",
-        "descripcion": "Reporte de Infobae. Ubicacion aproximada: Aguaytia.",
-        "fuente": "Infobae",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-21T02:01:00Z",
-        "fecha_peru": "2026-12-20 21:01:00",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZHRSaFA3VjYyOU1mWXlsWFgzZmlYd2tZWXBWUHQ2ZVR6YXBuU09JRHNEUVlPekRjdmd4UDMwaThPTVdVTWNBcG9CSUg1NEdfMFAzUUE0V3VQdnFuU1lmd25BUUxkMUhlazdPc2lqQnVsYWpEa0lRUllrek16VUVnSkxhZFJjXzNNZEcxVi12VFV1YzQ5X0VfOVZ3LVPSAbcBQVVfeXFMTWNWTmhnWUgyUml2QWVGNi1FOWxtaGlIbk5HUEd2R3lscDZQVENsWTd6ZE54RzlBdVJrUUVTaHY1MDdnUHRhbXBZM3ZaTUl6R3pJT05INldQUUJJdjM2Y1FIU1ZoNkFzdnU4bUhpSHlXbEZNUUowQUdIOEJEVDVZM3h5NVNIeTFxOVhadmhtMXpOZU85T0lNajdVdWVKcmNDdzMwQ1h4YUhITkNHdkZQWEN6cUNEVnRj?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Aguaytia",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "Infobae"
-          ],
-          "articulos": [
-            {
-              "titulo": "Sismo de magnitud 4 con epicentro en a Aguaytía, Ucayali",
-              "fuente": "Infobae",
-              "fecha_peru": "2026-12-20 21:01",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZHRSaFA3VjYyOU1mWXlsWFgzZmlYd2tZWXBWUHQ2ZVR6YXBuU09JRHNEUVlPekRjdmd4UDMwaThPTVdVTWNBcG9CSUg1NEdfMFAzUUE0V3VQdnFuU1lmd25BUUxkMUhlazdPc2lqQnVsYWpEa0lRUllrek16VUVnSkxhZFJjXzNNZEcxVi12VFV1YzQ5X0VfOVZ3LVPSAbcBQVVfeXFMTWNWTmhnWUgyUml2QWVGNi1FOWxtaGlIbk5HUEd2R3lscDZQVENsWTd6ZE54RzlBdVJrUUVTaHY1MDdnUHRhbXBZM3ZaTUl6R3pJT05INldQUUJJdjM2Y1FIU1ZoNkFzdnU4bUhpSHlXbEZNUUowQUdIOEJEVDVZM3h5NVNIeTFxOVhadmhtMXpOZU85T0lNajdVdWVKcmNDdzMwQ1h4YUhITkNHdkZQWEN6cUNEVnRj?oc=5"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -75.65,
-          -8.72
-        ]
-      },
-      "properties": {
-        "id": "igp_2026-0873",
-        "capa": "oficial",
-        "categoria": "sismo",
-        "titulo": "Sismo M4 - 38 km al NO de Aguaytía, Padre Abad - Ucayali",
-        "descripcion": "Magnitud 4 | Profundidad 18 km | 38 km al NO de Aguaytía, Padre Abad - Ucayali | Intensidad: II-III Aguaytía",
-        "fuente": "IGP (CENSIS)",
-        "confiabilidad": "alta",
-        "severidad": "baja",
-        "fecha_utc": "2026-12-21T01:46:13Z",
-        "fecha_peru": "2026-12-20 20:46:13",
-        "url": "https://www.igp.gob.pe/servicios/api-acelerometrica/ran/file/20260873_20261221_014613.pdf",
-        "ubicacion_aproximada": false,
-        "metadata": {
-          "codigo": "2026-0873",
-          "magnitud": 4.0,
-          "profundidad_km": 18,
-          "intensidad": "II-III Aguaytía"
         }
       }
     }
