@@ -1,21 +1,19 @@
 {
-  "actualizado_utc": "2026-12-23T20:52:39Z",
-  "actualizado_peru": "2026-12-23 15:52:39",
+  "actualizado_utc": "2026-12-24T01:10:53Z",
+  "actualizado_peru": "2026-12-23 20:10:53",
   "ventana_horas": 24,
-  "total": 10,
+  "total": 4,
   "por_capa": {
-    "noticias": 5,
-    "oficial": 5
+    "oficial": 4
   },
   "por_categoria": {
-    "huaico_deslizamiento": 5,
     "inundacion": 1,
-    "sismo": 4
+    "sismo": 3
   },
   "fuentes": {
     "IGP": {
       "estado": "ok",
-      "eventos": 4
+      "eventos": 3
     },
     "USGS": {
       "estado": "ok",
@@ -34,8 +32,8 @@
       "detalle": "OMITIDA: falta variable FIRMS_MAP_KEY"
     },
     "RSS_NOTICIAS": {
-      "estado": "ok",
-      "eventos": 5
+      "estado": "error",
+      "detalle": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(huaico+OR+deslizamiento+OR+inundacion+OR+desborde+OR+derrumbe+OR+aluvion+OR+terremoto+OR+incendio+forestal)+Peru+when:1d&hl=es-419&gl=PE&ceid=PE:es-419"
     }
   }
 }
