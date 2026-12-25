@@ -1,10 +1,10 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "actualizado_utc": "2026-12-25T07:54:55Z",
-    "actualizado_peru": "2026-12-25 02:54:55",
+    "actualizado_utc": "2026-12-25T15:28:23Z",
+    "actualizado_peru": "2026-12-25 10:28:23",
     "ventana_horas": 24,
-    "total": 13
+    "total": 15
   },
   "features": [
     {
@@ -12,26 +12,92 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -78.5726,
-          -7.6357
+          -70.425,
+          -14.068
         ]
       },
       "properties": {
-        "id": "gdacs_FL_1104259",
-        "capa": "oficial",
-        "categoria": "inundacion",
-        "titulo": "Flood in Peru",
-        "descripcion": "Flood in Peru",
-        "fuente": "GDACS",
-        "confiabilidad": "alta",
-        "severidad": "baja",
-        "fecha_utc": "2026-12-25T07:50:42Z",
-        "fecha_peru": "2026-12-25 02:50:42",
-        "url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
-        "ubicacion_aproximada": false,
+        "id": "newsgrp_8dd6cdecbf6e",
+        "capa": "noticias",
+        "categoria": "huaico_deslizamiento",
+        "titulo": "🔴🔵 El número de víctimas mortales por el huaico registrado en el distrito de San Gabán, provincia de Carabaya, en la región Puno, continúa en aumento. Este viernes 25 de diciembre, el alcalde electo de la localidad, Edwin Díaz, informó que la cifra de fallecidos se elevó a 73. Los cuerpos de las víctimas fueron encontrados en distintos sectores de la zona afectada por el desastre.\n\n🌐 Más información en: https://www.exitosanoticias.pe",
+        "descripcion": "Reporte de Facebook. Ubicacion aproximada: Carabaya.",
+        "fuente": "Facebook",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-25T15:13:24Z",
+        "fecha_peru": "2026-12-25 10:13:24",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSzNNX0hsUV91ZjJSeVVLdS12RE5qNmZyY2VXSURYc3Rrb1FOcndLVVd2LW5UVGF1OEVkeG5fTVV2WElDcFdsbVhKN01sMGhSNFZsN3NBYnJDTlkwTWEwNjBUWTJsUjhVdTNWMEZTX0x5RHFPZ2dLTC1CSzQyZldkLVpnQnJ1c0o4SndPTEN3SzdfVGRMYXJ0ZmtwcHI3bDB1TllybldiWGtsdjEySTVSeVJIakx3a290TmEzYnpCaUlMaHdoczBoSUVKYzROMWRyRE5nZk1TdnV6RlE0QXhZbVZfSjdONnpiZVp4dg?oc=5",
+        "ubicacion_aproximada": true,
         "metadata": {
-          "alertlevel": "Green",
-          "eventtype": "FL"
+          "lugar_detectado": "Carabaya",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "Facebook"
+          ],
+          "articulos": [
+            {
+              "titulo": "🔴🔵 El número de víctimas mortales por el huaico registrado en el distrito de San Gabán, provincia de Carabaya, en la región Puno, continúa en aumento. Este viernes 25 de diciembre, el alcalde electo de la localidad, Edwin Díaz, informó que la cifra de fallecidos se elevó a 73. Los cuerpos de las víctimas fueron encontrados en distintos sectores de la zona afectada por el desastre.\n\n🌐 Más información en: https://www.exitosanoticias.pe",
+              "fuente": "Facebook",
+              "fecha_peru": "2026-12-25 10:13",
+              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSzNNX0hsUV91ZjJSeVVLdS12RE5qNmZyY2VXSURYc3Rrb1FOcndLVVd2LW5UVGF1OEVkeG5fTVV2WElDcFdsbVhKN01sMGhSNFZsN3NBYnJDTlkwTWEwNjBUWTJsUjhVdTNWMEZTX0x5RHFPZ2dLTC1CSzQyZldkLVpnQnJ1c0o4SndPTEN3SzdfVGRMYXJ0ZmtwcHI3bDB1TllybldiWGtsdjEySTVSeVJIakx3a290TmEzYnpCaUlMaHdoczBoSUVKYzROMWRyRE5nZk1TdnV6RlE0QXhZbVZfSjdONnpiZVp4dg?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.233,
+          -12.138
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_fdcd0c048e6f",
+        "capa": "noticias",
+        "categoria": "huaico_deslizamiento",
+        "titulo": "Huarochirí: deslizamiento de rocas y lodo bloque la Carretera Central en San Mateo en medio de la Navidad",
+        "descripcion": "3 notas agrupadas de 3 medio(s) en Huarochiri.",
+        "fuente": "Exitosa Noticias (+2)",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-25T14:36:46Z",
+        "fecha_peru": "2026-12-25 09:36:46",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQXzAxQlVPTlV5TEd4LTlGX2xJTElUYzdVVm5DbU9QbHB0cXk3bERwbG9lbzc4dGRQZktYZ0dKY0h4WHhwd0dvd0E0a2ZwVVR4VVJTU1ZUS1BhTEJyWndfN3pIRF84OFRzQVdXbXk5RDJwX3NUQ2FQdHJGRXh1M2V0UWZZOE02OXFxV015anVsOHpjQ0FRaWVXSVJyeUh2NHFkRk11WlpBa3pDYWthSXdoelZ2aU11VU9JU19nbXFfVUVvZnI0SWp3ZUhxdDVVM0E?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Huarochiri",
+          "total_notas": 3,
+          "total_medios": 3,
+          "medios": [
+            "Exitosa Noticias",
+            "La República",
+            "Infobae"
+          ],
+          "articulos": [
+            {
+              "titulo": "Huarochirí: deslizamiento de rocas y lodo bloque la Carretera Central en San Mateo en medio de la Navidad",
+              "fuente": "Exitosa Noticias",
+              "fecha_peru": "2026-12-25 09:36",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQXzAxQlVPTlV5TEd4LTlGX2xJTElUYzdVVm5DbU9QbHB0cXk3bERwbG9lbzc4dGRQZktYZ0dKY0h4WHhwd0dvd0E0a2ZwVVR4VVJTU1ZUS1BhTEJyWndfN3pIRF84OFRzQVdXbXk5RDJwX3NUQ2FQdHJGRXh1M2V0UWZZOE02OXFxV015anVsOHpjQ0FRaWVXSVJyeUh2NHFkRk11WlpBa3pDYWthSXdoelZ2aU11VU9JU19nbXFfVUVvZnI0SWp3ZUhxdDVVM0E?oc=5"
+            },
+            {
+              "titulo": "Huaico bloquea la Carretera Central en Huarochirí y restringen el tránsito en San Mateo",
+              "fuente": "La República",
+              "fecha_peru": "2026-12-25 08:13",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcmlHQ2p1T3dIc1VGRjV0LXgwSG93UlF4MmlsS29FWkRxdFNXNHBocldvZmk3TEF0SXhwWWdmWUUyMS1xQXF3cjRGMU5vTVRfYWxwNHpNX0VfOFR4UUdXNy1UOFBEdmMxRXdhRHZkSXhCdG1ORHVTeHE3NmhFTTdmcFpwWVNPa3BKcVB6bjM3YlIzNFo4RnVFSDNpazktNUFkSU9PMk9JNEJfM2VWWWl5MlE2TE9kRUU3LThxT1hMc055b2xqN1FzWjNmWE5aRExHeWpN0gHYAUFVX3lxTE1DdGxvYlBLQ2dfWTB1YnJ2VEo2ZEo5dDlJWTRXckVEbW9lMGRTYWNRR3E1M09qakEwRHBGZUlxbDU5Z2ZUS1dEODNrc2FIdzZ1VEwySXhGUFQ3bmhHS0Q4YVQwR19vSk5uNUdfRndIT0dMS2R2YVZxMHVvNjdRMTNXaDFQQUh2UDZjc0trT0ZIeDUzSnBkSzd4b19hZFBWcFVSbVN0WG1iVTl4cEZaVkFBMUtPNGJraHZCUC1GVXZhUThNSElZamRRWERZbmJLUXBQOThjUi1Rbw?oc=5"
+            },
+            {
+              "titulo": "Emergencia en Huarochirí por caída de huaico: vía bloqueada por caída de piedras y lodo en la carretera Central",
+              "fuente": "Infobae",
+              "fecha_peru": "2026-12-25 07:37",
+              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONnNCZ3JNZGxQRUpvVllGMGFGcXA1WjA0bmdlSFFvNUVoN0M5VDRwSlVrTGpzeFpnN0RNRldWOVhzT0M1eHJaYkpBY1cyeGxYdzhzaG90SG9SZWNnOUJiTG5HcktIYzlCdTRZdjVzdVRNWS1OMkFWTElIazQxQUU3RmJqTWJ6bnF1ZVZIN3QzU2luTTAwQXNWeE14S0RvUmxOaVpZRFJNYjRhc3BzZDFFazE3cjA5YkliX05kQkIyY2ZlY0RydHdMd3Z1dzU4c1dGa2pLLTJrV0Vhb3hueU52VEVnc1drUdIBgAJBVV95cUxNRGYwb3g0ZE5iUmVpdDhJNklWb05pWndiRndqdHpzOS1hdXZKQ2ZscXdEYXVYZDlBSGI2WjdmTEk5WjIzdGNuNUNHcW55NEx4TTVfX2NBRUZMRDV6Yk5OYmdXbVFaMFJlSER5WjRxem5UVzQ1MmFabm1CaFVlbGN0SmlvRWpORVA5d3JMNERhaVltZ2tuMUJnQ2xCV3NqWllPSTVySldDeHhWQVI3VzJBeGtLSHBIMklnLXZOVzktR3o5Mm5Rcy1peHk0Mkpla0c3d25oRU5Ea19RS3NiTm1HZHNvblZGSVVrMXpWeGlWdzhQOHh5UXNzaV9JZzlyeTV6?oc=5"
+            }
+          ]
         }
       }
     },
@@ -48,38 +114,47 @@
         "id": "newsgrp_b9ed08154447",
         "capa": "noticias",
         "categoria": "huaico_deslizamiento",
-        "titulo": "Tragedia en Puno: Hallan 60 cuerpos tras huaico pero serían 90",
-        "descripcion": "24 notas agrupadas de 16 medio(s) en Puno.",
-        "fuente": "www.apnoticias.pe (+23)",
+        "titulo": "Puno: a 70 se incrementa la cifra de fallecidos tras huaico en San Gabán",
+        "descripcion": "21 notas agrupadas de 13 medio(s) en Puno.",
+        "fuente": "Exitosa Noticias (+20)",
         "confiabilidad": "por_verificar",
         "severidad": "alta",
-        "fecha_utc": "2026-12-25T07:27:30Z",
-        "fecha_peru": "2026-12-25 02:27:30",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdmxRa2hLdUFTODlTems1V29oZl9Ocno4OUVXOHJaRUhpU2FvSklJQ3lnT0lVN2JqT09hRHdMNTVwYWRoTU9GZHR1djQ5eXV2c2F0SGVPajNpaktFYUwzTWNTVVA1SEFOX3Vaemk1VHBzb3NxX1ByMTdPeGQ3a011MjJNYTdCbkI5TGZVaXpKekJzQTE2ejdxLUEwS3NuWVhxakE?oc=5",
+        "fecha_utc": "2026-12-25T13:48:59Z",
+        "fecha_peru": "2026-12-25 08:48:59",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ25SVXVUcnc5TDBldXlBUFUwSW5leGVHWENFQnFTZjJTNnkta2hxYzFyODA2V2pEQ0FjcHZUWmd6bGpDZy1pYkFxeVZudFBYT1g2VmNIbmdFclNvTkszZWFJakFFTGhsWUpERFRZclBoSWZqZk9MQUVuWEFFLVp2UjQxT1VncjVxazg3SUVVaV9SMmNYOHJXTjdQS2RaNk9RVXpWeTV5ZUtDZzdoQ2c?oc=5",
         "ubicacion_aproximada": true,
         "metadata": {
           "lugar_detectado": "Puno",
-          "total_notas": 24,
-          "total_medios": 16,
+          "total_notas": 21,
+          "total_medios": 13,
           "medios": [
+            "Exitosa Noticias",
+            "Infobae",
             "www.apnoticias.pe",
             "Latina Noticias",
             "La República",
             "teleSUR",
             "El Comercio",
-            "Infobae",
             "El Comercio Perú",
             "DIARIO VIRAL",
             "Gestión",
             "RPP Noticias",
             "El Men",
-            "Diario Expreso",
-            "Canal N",
-            "Pulzo",
-            "Facebook",
-            "Exitosa Noticias"
+            "Diario Expreso"
           ],
           "articulos": [
+            {
+              "titulo": "Puno: a 70 se incrementa la cifra de fallecidos tras huaico en San Gabán",
+              "fuente": "Exitosa Noticias",
+              "fecha_peru": "2026-12-25 08:48",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ25SVXVUcnc5TDBldXlBUFUwSW5leGVHWENFQnFTZjJTNnkta2hxYzFyODA2V2pEQ0FjcHZUWmd6bGpDZy1pYkFxeVZudFBYT1g2VmNIbmdFclNvTkszZWFJakFFTGhsWUpERFRZclBoSWZqZk9MQUVuWEFFLVp2UjQxT1VncjVxazg3SUVVaV9SMmNYOHJXTjdQS2RaNk9RVXpWeTV5ZUtDZzdoQ2c?oc=5"
+            },
+            {
+              "titulo": "Tragedia en Puno: Familiares de desaparecidos pasaron Navidad buscando a las víctimas en medio del lodo y piedras del huaico de San Gabán",
+              "fuente": "Infobae",
+              "fecha_peru": "2026-12-25 08:34",
+              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNbzFORnJIUHJDMW9TWVBwYmhzTDZJalNYeXoyTENLdERZbnc1OWVlRGp6Z0dwRDgyUkE0TmFIaGVvWWdqVkxRTkFJa250dkJteHFxMFZUUGN5VGxDS3o5SUllcnlXbklQSDhOSzByRkR5WU1uZm9vbUo0X0RiQVExMDFRR21YOVViUjBMREpUSnJiSWJpYU5NSEVLUnE4cVFrNHVJNkh2bkx4R0FVWEw4bHZpblpFbV9md0pXVnJ5c3lhbi0xaVAzZ2tQc29pYzlDQm1kdVNGdTcwTmo5bGJpSGpsdzJsY2VGeVU5cnZ3eFVOMHlqM2UyR2Nqcjk2OW9oVlp4c2t1MFfSAaMCQVVfeXFMTjcwRUplaGhnREM5WXN1cWUtZlRzLXRSYzFCakNQaUx1LWFKbWppRk1CR3k2MllfVVZOUEp4R0NzSnZfWENfOHVhWVM0LUg0bWZtYk5KNFlxb2tGVm9QU1JuRng2Z1Z5enBtY2thajJQT2pnSzJmNFJNZTRyQUszWXZxZF94SklURE1xUC1Zamo5aEtVdUpERXJTV2RLM0RKdXBSdEhrSnByaWhreENiZ2ZFYkkxbHVLVU1VdHhJQ3ZNNkxtX3lQSEgzU01WQzhWT05tZ0R3TEt0WXozNnFBUTFrNXFSY0loa1FtODVHOWRyMk1TdDdONGg1M1BzUDR3MlRoS3UxZEhYeXBLczFzQ3hLSUlzYVRLZjhfZVU0RUI2OV9j?oc=5"
+            },
             {
               "titulo": "Tragedia en Puno: Hallan 60 cuerpos tras huaico pero serían 90",
               "fuente": "www.apnoticias.pe",
@@ -193,36 +268,144 @@
               "fuente": "Diario Expreso",
               "fecha_peru": "2026-12-24 10:45",
               "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNdmlBMFkyVl9GeW9fbFpqY3hFaFRLSDRNMHlpZDJnZS12MzJjVVZHbnR6Q1dZMmJSTUdiYnk2ZmluYWFfNGg4SmswaEJpRndGSUUwaG5EaWVYRzVWeC1uLUktenhOTXQ1QkxNTWFtS21LZlBWS1ZuS215QUxqQ3BUWEEzbTJaQVRncEJEdkNEa2xvckxOR1BfYmhDZk5hRVVTQk52WENJeDJ2blh2dWNjd2k2LTVZMUJoUEZ0UjhFTVdwTV9EWldxb3k2bVRRY2tXODQ0WjdpNnFaZGZ5eS1oeDZMbXNyaDRmaW82WWcwSE9WMnFUWDNCcE1PQ0pUZ2o4ZUpGMjY1YXMwRy1mVkMxaS1vRmp2Zw?oc=5"
-            },
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.761,
+          -10.751
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_09a4c5f41af5",
+        "capa": "noticias",
+        "categoria": "sismo",
+        "titulo": "Un sismo de magnitud 3.5 remeció la región Lima esta mañana de Navidad",
+        "descripcion": "Reporte de RPP Noticias. Ubicacion aproximada: Barranca.",
+        "fuente": "RPP Noticias",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-25T12:15:04Z",
+        "fecha_peru": "2026-12-25 07:15:04",
+        "url": "https://rpp.pe/lima/actualidad/lima-sismo-de-magnitud-35-remecio-la-region-esta-manana-de-navidad-noticia-1724338",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Barranca",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "RPP Noticias"
+          ],
+          "articulos": [
             {
-              "titulo": "Puno: Huaico en San Gabán deja 61 muertos y 60 desaparecidos",
-              "fuente": "Canal N",
-              "fecha_peru": "2026-12-24 08:42",
-              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdWcxUWtBZGFmRTNfZEJGM3h5YVFxSHFUZDFGZWYwaExxeGRqd0RZSW1yNWd5YjgwX0JQWjJfVEc3SndtYl9LUmwzbHkxcmxhNmRhMXNpNjJ3cjR6QzZuTjlOUXZaZ2ZraEhKVEs1WDhLMDEtY2dvNDV3ck1QNGRySkdHYWE1TkFEaG0yWkF5LVU?oc=5"
-            },
+              "titulo": "Un sismo de magnitud 3.5 remeció la región Lima esta mañana de Navidad",
+              "fuente": "RPP Noticias",
+              "fecha_peru": "2026-12-25 07:15",
+              "url": "https://rpp.pe/lima/actualidad/lima-sismo-de-magnitud-35-remecio-la-region-esta-manana-de-navidad-noticia-1724338"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.3,
+          -11.09
+        ]
+      },
+      "properties": {
+        "id": "igp_2026-0888",
+        "capa": "oficial",
+        "categoria": "sismo",
+        "titulo": "Sismo M3.5 - 69 km al SO de Supe Puerto, Barranca - Lima",
+        "descripcion": "Magnitud 3.5 | Profundidad 49 km | 69 km al SO de Supe Puerto, Barranca - Lima | Intensidad: II Supe Puerto",
+        "fuente": "IGP (CENSIS)",
+        "confiabilidad": "alta",
+        "severidad": "baja",
+        "fecha_utc": "2026-12-25T11:58:52Z",
+        "fecha_peru": "2026-12-25 06:58:52",
+        "url": "https://www.igp.gob.pe/servicios/api-acelerometrica/ran/file/20260888_20261225_115852.pdf",
+        "ubicacion_aproximada": false,
+        "metadata": {
+          "codigo": "2026-0888",
+          "magnitud": 3.5,
+          "profundidad_km": 49,
+          "intensidad": "II Supe Puerto"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.5726,
+          -7.6357
+        ]
+      },
+      "properties": {
+        "id": "gdacs_FL_1104259",
+        "capa": "oficial",
+        "categoria": "inundacion",
+        "titulo": "Flood in Peru",
+        "descripcion": "Flood in Peru",
+        "fuente": "GDACS",
+        "confiabilidad": "alta",
+        "severidad": "baja",
+        "fecha_utc": "2026-12-25T11:35:28Z",
+        "fecha_peru": "2026-12-25 06:35:28",
+        "url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
+        "ubicacion_aproximada": false,
+        "metadata": {
+          "alertlevel": "Green",
+          "eventtype": "FL"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.976,
+          -12.786
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_e97ff3c707aa",
+        "capa": "noticias",
+        "categoria": "huaico_deslizamiento",
+        "titulo": "Huaico en Perú: suben a 21 los muertos por el deslizamiento en Huancavelica y 13 personas siguen desaparecidas",
+        "descripcion": "Reporte de Canal ViaX. Ubicacion aproximada: Huancavelica.",
+        "fuente": "Canal ViaX",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-25T10:24:48Z",
+        "fecha_peru": "2026-12-25 05:24:48",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbG03NGx5ejNnaE1hYVo0SnIzMmVQdWtkbWQ5TG5NUFpQcnRwUVBIc0xrY2YtSmZqay1oaGt0dHBzNjVkSDVZZXhYbDN5WktDTU15WXgxbUwxa21LbEd6UEFjaE9Ja05kS0RGdWZwdFRybmtadzk3cW8tWHE1VXBad2FUdVpQUk16RDVvVHYyX0JTY3VpaHFIYnl0N0sxMHRITy1BZm4yVW95WkF3VXFjaFdVNDJWUmYwaTdkVVRsR04xczExU2J6ZzFxUHN4VlRLdTdGN0pSOFZ5dzkzSmR3?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Huancavelica",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "Canal ViaX"
+          ],
+          "articulos": [
             {
-              "titulo": "Huaico en San Gabán, Puno: deslizamiento deja decenas de fallecidos y desaparecidos en el sur de Perú",
-              "fuente": "Pulzo",
-              "fecha_peru": "2026-12-24 08:36",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQakVZRkc1ZnBWRm1iLThST2tkZzlMUU5pZWdRMFhRdWFrQ0plZ2lSR1BqR1R2ZUV3QzQ1VkpuYjBMc0NXTV9pbUZKTXlIOVhHazd1Uk5GVHRRVEFvVjFZX1VYWDV0TEdPUldZVXZCR21iS3NkcTEzeFFQRzNXWUVWTm92cUFhLTlya2tfcGU2cjRab1hQV0UxLTVwVzQ4YlV4NXhhS1Y1OXJpWE0tQlZ0WGlhQVhrYUFBT3h4SjNpczJZd9IBxwFBVV95cUxOMlE4Z2hKdkREQUtTZGpNc1hTMDNsdlpQanltZDJ5WjZaUG9IZE9MSTNJWlpZalNHN0I2cEUwdjBvVmFpZTJjaGtYN0RmeXlVTGpCYWt5dWZ6TklaX2xsR1htUUwxMmxkYjk5OGduWWtIWWs0Wlg2QllCVG1icmpEMWF2SDBFVWxLZTRUcVBMcGQ1dzZrQVRwNGw4WGtZcy1DZ04xQnBibm9kRlV1em1GSjRVazdFYUVOX3ZXTlpZaDU4ZERBYmpB?oc=5"
-            },
-            {
-              "titulo": "Exitosa Noticias. . 🔴🔵 #MeganiñoEnElPerú ⚠️🌧️ | La tragedia en San Gabán, Puno, sigue dejando dolor. La cifra de fallecidos por el huaico se elevó a 60, mientras continúan las labores de búsqueda y rescate para recuperar a las víctimas.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe",
-              "fuente": "Facebook",
-              "fecha_peru": "2026-12-24 06:52",
-              "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNOVN1c09JVE1nRG5ER290NlZ6ajJ2dmZiVllyWW5Rckw3QlZXMU15TlFjYmFfOXBSY2dXRkZvcXA2UkZzbWlBYV92REVJVEtxb0xkNDZFWUFJSlBWMjlnMkVBUy0yc1dVUnRtVmllaEtFaVVkckxTdEgwY1d3emg2Y08zUlotUXZMd1NEVTFURmt5NWJGUzJLenlsYmJIVTUwTmxnRE9lOWpkOWVnZUdqZHppdUZiNkNSOUtVV2xybGxmNkZjQzVsWVh3N2s3a2pnVXFuRTZFYlJydXZTYzRXYkpKVFFCT1N0RnRGUUNVZENMem8?oc=5"
-            },
-            {
-              "titulo": "Tragedia en Puno: sube a 61 la cifra de fallecidos por huaico en San Gabán y alcalde exige ayuda urgente",
-              "fuente": "Exitosa Noticias",
-              "fecha_peru": "2026-12-24 06:33",
-              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQlBSVWd6dGpwOGZ3aDVfbjc0TlR5OW5wOThvQVVRNGFSWVNsbnBYQXhXR19xWWloZVozT1NqUWdKcll6UElzeW9STDRIMTg3NXZTb01temNzTzA2Y1hGRVVUN1U2cC1MejJSQ3kyMnVMM3VFWGRCaU5heWxzaUpqSGNKNUFzdV9MUnBKQjVRZDl0QVVqNmxCWkFxVGl4aFU5VTQ4WmdLdGhYUVBIQU1UbHpIN1IybmZaX3FPYmpUUmt6RTRWb285bGFWU1oxVWRI?oc=5"
-            },
-            {
-              "titulo": "¡AUMENTA A 54 la CIFRA de MUERTOS por HUAICO en PUNO! Hay 60 desaparecidos | Trome",
-              "fuente": "www.apnoticias.pe",
-              "fecha_peru": "2026-12-24 02:56",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTEJKYnY3aFg3R2M3RTMxUElvSXNDVTdYQzFlQjNKU0Jsa01TRHJybU9sMTlNOVRpaWVQWEo0aFJ0dl9LVWUxZjYxZ3pjUUZLeGloVml4VHVaRENVb0xKUzZuNVhwcWt0QjlNNXpFNnRNYnlQNl9kM3pRdVhMZUtfSkJRUEJ2R2IzYlRhdHFnTUVXSlNzQ0l3Qk9rNDNIS1UyNzUtRlp6SmIzbU45bmx5aEJVdVRJelNq?oc=5"
+              "titulo": "Huaico en Perú: suben a 21 los muertos por el deslizamiento en Huancavelica y 13 personas siguen desaparecidas",
+              "fuente": "Canal ViaX",
+              "fecha_peru": "2026-12-25 05:24",
+              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbG03NGx5ejNnaE1hYVo0SnIzMmVQdWtkbWQ5TG5NUFpQcnRwUVBIc0xrY2YtSmZqay1oaGt0dHBzNjVkSDVZZXhYbDN5WktDTU15WXgxbUwxa21LbEd6UEFjaE9Ja05kS0RGdWZwdFRybmtadzk3cW8tWHE1VXBad2FUdVpQUk16RDVvVHYyX0JTY3VpaHFIYnl0N0sxMHRITy1BZm4yVW95WkF3VXFjaFdVNDJWUmYwaTdkVVRsR04xczExU2J6ZzFxUHN4VlRLdTdGN0pSOFZ5dzkzSmR3?oc=5"
             }
           ]
         }
@@ -415,6 +598,46 @@
         ]
       },
       "properties": {
+        "id": "newsgrp_efe1de42d630",
+        "capa": "noticias",
+        "categoria": "inundacion",
+        "titulo": "Lluvias intensas en Lima: cuánto cuesta impermeabilizar el techo de tu casa para evitar filtraciones",
+        "descripcion": "Reporte de Infobae. Ubicacion aproximada: Lima.",
+        "fuente": "Infobae",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-24T18:42:00Z",
+        "fecha_peru": "2026-12-24 13:42:00",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWFpJMkxYZFVmZ25yS1N3VHh0ZDRxQ2lSRWE0d09sM3FIbmVpenVuWVZnTW5JZ3p1dGMtZTV0WDVPR2NrNjEzU1VRS2JURmR0OWNJdlg0elplU2lzaGpYalZFTWxjemVTYmdoTllBMWtTMkRyblpFNVd3VmZxRDV4YmgwaFBDdTFYOVJkbFkxcXg1NXJZcDZnTF9SUm9HbEtwQ2ZSYk1oOFN1NFEzV3VjUm5TZlBNZGJzMFpfNjM2ZlNZUUtIQWRpVUwwTnlHaU9ENkxOdGRLY9IB8gFBVV95cUxPbmlNZHJEZlg4WFRFdEhRUmpQSndmd0hwMUM4eEp4cmVwRlZmLWo5V1FHdldqZ1dzc09KRE1aNTZmTW85aUxJNWF1MWV6QUJqQ2c1Y2tQSXRoNmE4aFJFMTBIamIyR1pLZkJfOExyNFkwcWI4aHFlVEJEc3E3dW5MSnF1eEVmYktJS1B1RzNIWUdjOFVpdkZpdHI2VUtRQ05UVTJXVF9pT2lMdndmbl9MZXBxb3U1cVFCTTZKSDhKa1NMVDNlenlMYm9Nd3BxcWlCbGlXMTFnNjBRZW5OSmUxWjd2TnE4d3hGb1VyOXJPT1hoUQ?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Lima",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "Infobae"
+          ],
+          "articulos": [
+            {
+              "titulo": "Lluvias intensas en Lima: cuánto cuesta impermeabilizar el techo de tu casa para evitar filtraciones",
+              "fuente": "Infobae",
+              "fecha_peru": "2026-12-24 13:42",
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWFpJMkxYZFVmZ25yS1N3VHh0ZDRxQ2lSRWE0d09sM3FIbmVpenVuWVZnTW5JZ3p1dGMtZTV0WDVPR2NrNjEzU1VRS2JURmR0OWNJdlg0elplU2lzaGpYalZFTWxjemVTYmdoTllBMWtTMkRyblpFNVd3VmZxRDV4YmgwaFBDdTFYOVJkbFkxcXg1NXJZcDZnTF9SUm9HbEtwQ2ZSYk1oOFN1NFEzV3VjUm5TZlBNZGJzMFpfNjM2ZlNZUUtIQWRpVUwwTnlHaU9ENkxOdGRLY9IB8gFBVV95cUxPbmlNZHJEZlg4WFRFdEhRUmpQSndmd0hwMUM4eEp4cmVwRlZmLWo5V1FHdldqZ1dzc09KRE1aNTZmTW85aUxJNWF1MWV6QUJqQ2c1Y2tQSXRoNmE4aFJFMTBIamIyR1pLZkJfOExyNFkwcWI4aHFlVEJEc3E3dW5MSnF1eEVmYktJS1B1RzNIWUdjOFVpdkZpdHI2VUtRQ05UVTJXVF9pT2lMdndmbl9MZXBxb3U1cVFCTTZKSDhKa1NMVDNlenlMYm9Nd3BxcWlCbGlXMTFnNjBRZW5OSmUxWjd2TnE4d3hGb1VyOXJPT1hoUQ?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.043,
+          -12.046
+        ]
+      },
+      "properties": {
         "id": "newsgrp_2e97affcad9c",
         "capa": "noticias",
         "categoria": "sismo",
@@ -472,132 +695,6 @@
           "magnitud": 4.1,
           "profundidad_km": 58,
           "intensidad": "II-III San Vicente de Cañete"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -76.242,
-          -9.93
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_70a1af550d44",
-        "capa": "noticias",
-        "categoria": "huaico_deslizamiento",
-        "titulo": "Tragedia en San Gabán: huaico en Puno deja 56 fallecidos y 60 desaparecidos mientras MTC, Ejército y Fiscalía despliegan rescate",
-        "descripcion": "Reporte de Tu Diario Huánuco. Ubicacion aproximada: Huanuco.",
-        "fuente": "Tu Diario Huánuco",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-24T13:30:44Z",
-        "fecha_peru": "2026-12-24 08:30:44",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUk41aGZqQ0pPLTN4NzQ5aGNieVVXbUxGbV9nbkdJOXJmN3R5SlBMTEhhRWxBV0dRRmJBazNlY2NIQnl3Vk9CVmdWVVZPbXhnSFNVR0wwbHYwNEVCSzU4TkdUUXBqUF9kWENIRktveWVBNnpabGRkME51UFZ3TU9LckFuV1ZFX3JXeEtlckxZNk9LRlY4UE9peU1fbmF6aXdkYlFFaDdvMDI4elZCeWZ5UA?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Huanuco",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "Tu Diario Huánuco"
-          ],
-          "articulos": [
-            {
-              "titulo": "Tragedia en San Gabán: huaico en Puno deja 56 fallecidos y 60 desaparecidos mientras MTC, Ejército y Fiscalía despliegan rescate",
-              "fuente": "Tu Diario Huánuco",
-              "fecha_peru": "2026-12-24 08:30",
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUk41aGZqQ0pPLTN4NzQ5aGNieVVXbUxGbV9nbkdJOXJmN3R5SlBMTEhhRWxBV0dRRmJBazNlY2NIQnl3Vk9CVmdWVVZPbXhnSFNVR0wwbHYwNEVCSzU4TkdUUXBqUF9kWENIRktveWVBNnpabGRkME51UFZ3TU9LckFuV1ZFX3JXeEtlckxZNk9LRlY4UE9peU1fbmF6aXdkYlFFaDdvMDI4elZCeWZ5UA?oc=5"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -76.8,
-          -5.12
-        ]
-      },
-      "properties": {
-        "id": "igp_2026-0883",
-        "capa": "oficial",
-        "categoria": "sismo",
-        "titulo": "Sismo M4 - 35 km al SO de Barranca, Datem del Marañón - Loreto",
-        "descripcion": "Magnitud 4 | Profundidad 118 km | 35 km al SO de Barranca, Datem del Marañón - Loreto",
-        "fuente": "IGP (CENSIS)",
-        "confiabilidad": "alta",
-        "severidad": "baja",
-        "fecha_utc": "2026-12-24T11:10:22Z",
-        "fecha_peru": "2026-12-24 06:10:22",
-        "url": "https://www.igp.gob.pe/servicios/api-acelerometrica/ran/file/20260883_20261224_111022.pdf",
-        "ubicacion_aproximada": false,
-        "metadata": {
-          "codigo": "2026-0883",
-          "magnitud": 4.0,
-          "profundidad_km": 118,
-          "intensidad": ""
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.6635,
-          -10.7401
-        ]
-      },
-      "properties": {
-        "id": "gdacs_EQ_1584152",
-        "capa": "oficial",
-        "categoria": "sismo",
-        "titulo": "Earthquake in Peru",
-        "descripcion": "Earthquake in Peru",
-        "fuente": "GDACS",
-        "confiabilidad": "alta",
-        "severidad": "baja",
-        "fecha_utc": "2026-12-24T08:27:01Z",
-        "fecha_peru": "2026-12-24 03:27:01",
-        "url": "https://www.gdacs.org/report.aspx?eventid=1584152&episodeid=1754225&eventtype=EQ",
-        "ubicacion_aproximada": false,
-        "metadata": {
-          "alertlevel": "Green",
-          "eventtype": "EQ"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -70.0296,
-          -15.8223
-        ]
-      },
-      "properties": {
-        "id": "gdacs_FL_1104326",
-        "capa": "oficial",
-        "categoria": "inundacion",
-        "titulo": "Flood in Peru",
-        "descripcion": "Flood in Peru",
-        "fuente": "GDACS",
-        "confiabilidad": "alta",
-        "severidad": "baja",
-        "fecha_utc": "2026-12-24T07:58:21Z",
-        "fecha_peru": "2026-12-24 02:58:21",
-        "url": "https://www.gdacs.org/report.aspx?eventid=1104326&episodeid=2&eventtype=FL",
-        "ubicacion_aproximada": false,
-        "metadata": {
-          "alertlevel": "Green",
-          "eventtype": "FL"
         }
       }
     }
