@@ -1,12 +1,40 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "actualizado_utc": "2026-12-25T01:04:57Z",
-    "actualizado_peru": "2026-12-24 20:04:57",
+    "actualizado_utc": "2026-12-25T07:54:55Z",
+    "actualizado_peru": "2026-12-25 02:54:55",
     "ventana_horas": 24,
-    "total": 14
+    "total": 13
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.5726,
+          -7.6357
+        ]
+      },
+      "properties": {
+        "id": "gdacs_FL_1104259",
+        "capa": "oficial",
+        "categoria": "inundacion",
+        "titulo": "Flood in Peru",
+        "descripcion": "Flood in Peru",
+        "fuente": "GDACS",
+        "confiabilidad": "alta",
+        "severidad": "baja",
+        "fecha_utc": "2026-12-25T07:50:42Z",
+        "fecha_peru": "2026-12-25 02:50:42",
+        "url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
+        "ubicacion_aproximada": false,
+        "metadata": {
+          "alertlevel": "Green",
+          "eventtype": "FL"
+        }
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -20,22 +48,25 @@
         "id": "newsgrp_b9ed08154447",
         "capa": "noticias",
         "categoria": "huaico_deslizamiento",
-        "titulo": "Huaico en Puno: muertos se elevan a 70 y rescatistas buscan a otras 50 personas",
-        "descripcion": "30 notas agrupadas de 19 medio(s) en Puno.",
-        "fuente": "La República (+29)",
+        "titulo": "Tragedia en Puno: Hallan 60 cuerpos tras huaico pero serían 90",
+        "descripcion": "24 notas agrupadas de 16 medio(s) en Puno.",
+        "fuente": "www.apnoticias.pe (+23)",
         "confiabilidad": "por_verificar",
         "severidad": "alta",
-        "fecha_utc": "2026-12-25T00:50:32Z",
-        "fecha_peru": "2026-12-24 19:50:32",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRGRZWU11Y25zOE9iSWNRalFQUmNPRUdzcHpoU3YtWDdtekYwdFJMcXFac1R4RlZ6QTlaN05oY24ycHpPMm4wT1FtUS1uYWRhVzRwZ19CcFlhUGt0MnN6MGF0Y2QwYkwzdDN1N1lzQ0ZQZ3hoY25MYVdRQ01nODBNMzRIZGpKZVJCVUhKSE5FWjllSGNsRXJZUUFZTENET2hCb1B1dVZGWXJwX1hCM0NXRHlPVUxrdHZza09YVmhtUm1QbzTSAcgBQVVfeXFMUFpwaUtBb3FVRWpvbnpOcG9rNlF4RVdHTHV6TEdNVTUtZVFNbnNNSl82amxvbWRkTWk3UGZaMDZabmcxaHRVWE03OVBsWWJzcGNxdEN6Z09IV2ZVLWhNbklMaThmV1JNdGhmb2d1a1dYR2MxVU1lX2ZQd2tjOUxjbXByWU13ZTQ0NFd4b0ZfMVJlOWFyN2dzZnhwSzNEVDNNbDJveGgtcUhPZkx2WF94N0ZZTXZQRmZFOE9MNnp4UTAtdmdqX3BKNi0?oc=5",
+        "fecha_utc": "2026-12-25T07:27:30Z",
+        "fecha_peru": "2026-12-25 02:27:30",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdmxRa2hLdUFTODlTems1V29oZl9Ocno4OUVXOHJaRUhpU2FvSklJQ3lnT0lVN2JqT09hRHdMNTVwYWRoTU9GZHR1djQ5eXV2c2F0SGVPajNpaktFYUwzTWNTVVA1SEFOX3Vaemk1VHBzb3NxX1ByMTdPeGQ3a011MjJNYTdCbkI5TGZVaXpKekJzQTE2ejdxLUEwS3NuWVhxakE?oc=5",
         "ubicacion_aproximada": true,
         "metadata": {
           "lugar_detectado": "Puno",
-          "total_notas": 30,
-          "total_medios": 19,
+          "total_notas": 24,
+          "total_medios": 16,
           "medios": [
+            "www.apnoticias.pe",
+            "Latina Noticias",
             "La República",
             "teleSUR",
+            "El Comercio",
             "Infobae",
             "El Comercio Perú",
             "DIARIO VIRAL",
@@ -46,15 +77,27 @@
             "Canal N",
             "Pulzo",
             "Facebook",
-            "Exitosa Noticias",
-            "Agencia Andina",
-            "Radio Paulina",
-            "www.apnoticias.pe",
-            "Latina",
-            "tvperu.gob.pe",
-            "BeritaJejaring.co.id"
+            "Exitosa Noticias"
           ],
           "articulos": [
+            {
+              "titulo": "Tragedia en Puno: Hallan 60 cuerpos tras huaico pero serían 90",
+              "fuente": "www.apnoticias.pe",
+              "fecha_peru": "2026-12-25 02:27",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdmxRa2hLdUFTODlTems1V29oZl9Ocno4OUVXOHJaRUhpU2FvSklJQ3lnT0lVN2JqT09hRHdMNTVwYWRoTU9GZHR1djQ5eXV2c2F0SGVPajNpaktFYUwzTWNTVVA1SEFOX3Vaemk1VHBzb3NxX1ByMTdPeGQ3a011MjJNYTdCbkI5TGZVaXpKekJzQTE2ejdxLUEwS3NuWVhxakE?oc=5"
+            },
+            {
+              "titulo": "Sobreviviente de huaico en Puno da desgarrador testimonio: 'Pareja y su bebé salieron volando'",
+              "fuente": "www.apnoticias.pe",
+              "fecha_peru": "2026-12-25 02:27",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUWlkSm4zRUNITTdLaXU2M01oNWNKZUtET3p3cFoxYjR3NjZHS3JnR29IaXhjcTZFVG0zMXFzWWQycm9DWmp6SG1EU2ViQm9jMjV5SnBzSXc3ODZFSWl5bklyNnVGb05VV3RxVGx3anRKSWtqcWMyOEpVV09fOGhXcEtub2draGpOUG05ZE84R0w1OWQ3anFWNy1LUVlUdjBhdVFUXzcyRUE2ZmUwSFgwdk5oZmcxUGctLW5FLUs0cXlMdjhqYmxsTXFn?oc=5"
+            },
+            {
+              "titulo": "Huaico en Puno: sobreviviente relata los minutos de terror que vivió antes de ser rescatada",
+              "fuente": "Latina Noticias",
+              "fecha_peru": "2026-12-24 21:01",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbG5MMzlTb2F0MVNvRTFmTF9tSVNBVmxGeVlrREI2cWhhbmhYdTljV0hhOWtiU0tJVG5aZ3Z5UGN5Q3BiRjk5OWs3V21hNm8tcUhvbXdEd3RmUG9sZVRHeDJUa0ZDb3FTQTBrOUhnSS1kUzlmRjl2d2VxNlg5ZTY4M2JTZDJsOTV4UVhJbFMxS0lWRm1EZzVxWmdwN21KQnJ0TmxNYjN2UWlfTUQxUDkxaFZoSE9kS3FxQlZycURWZ3ZNMjJENkk5SnFPUQ?oc=5"
+            },
             {
               "titulo": "Huaico en Puno: muertos se elevan a 70 y rescatistas buscan a otras 50 personas",
               "fuente": "La República",
@@ -66,6 +109,12 @@
               "fuente": "teleSUR",
               "fecha_peru": "2026-12-24 17:40",
               "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93cmhsdjBBS3FkY2s5OW9La3h5Z2pQbjlTQ21JWmg1SmF3RmpxZWpHM0xqMnpzLUdjNlJNZFNMWUY0YXRHSG5GVE1kYWoyQTdsb0VETGV6bDkteEVIaW5HZTNxZncxU1Z5bFBPUUdVTXJPcWZDZ29TUg?oc=5"
+            },
+            {
+              "titulo": "Perú eleva a 64 los fallecidos por un alud en Puno, que deja 60 desaparecidos",
+              "fuente": "El Comercio",
+              "fecha_peru": "2026-12-24 17:12",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTHROWlJaOXZ0ajI2eC1MOW42WWhJQ2xlTzA3OFkxSmJtYWJETlM4X0Z6anVTWXhWcHRiTDFjMTRhcmhhY0Y3eHYybG5oRlhpNWFYZjVSZHFMZ0l0ckFfUjh3MG1fdlR6TGU0aWl4Q2xrdzNmcEhibmxaenY3X3Fsc0JPWU1fejNfT0Rfeno4U3MwbE5LcFFNYzhSbklhcmlQb244?oc=5"
             },
             {
               "titulo": "Volvía a casa por Navidad y murió en el huaico de Puno: su último pedido fue que cuidaran a su bebé de tres meses",
@@ -116,7 +165,7 @@
               "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaGVFRzZxcFlscjk0cS1KTTl4eGNIZGc2UC13ZTlENjFYSHVCYnpRYkpxUzFneVI1bmJibklkN1c1c0pkb0hEUnRJUDk0TExsS0FRTmQ0QnJxTWkzTXhKbi1COWY5RVNVUTV6SFhmT0YxM0pDWF9feW5LNDRUUEE4Y2RzN1RJMG1OVk5CRUw3N3VYYjRQRXZBYTQ5bllVWGh6VFB2Qk8zMjRCLWZjV3dua09kU0pRdWpxVktfRg?oc=5"
             },
             {
-              "titulo": "Ya son 61 fallecidos por huaico en San Gabán, Puno: familias buscan a sus desaparecidos en vísperas de Navidad",
+              "titulo": "Ya son 70 fallecidos por huaico en San Gabán, Puno: familias buscan a sus desaparecidos en vísperas de Navidad",
               "fuente": "La República",
               "fecha_peru": "2026-12-24 13:22",
               "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcnA4TVNBWmhMa1Fmemk1eVFwMy15Vlk2WGZJNGd6U2RWZ2YyZGozTWFEbHJnM0xkZUVVbUVDSUN0TDBjdDhDNmFmVFFhTXlEQnRYbjc3UE42TTY5a0R6VjdXTXNYUnpBTW5zaF8xcGR5bTNZQmtfQTRLdVpSczZLNExUZjd5NWtVSTdBNGdWY2FodGNjM013STF6bjhDUWZIZU9MdFZ5dW9rTHE4eFZjV0x3ajhCY1Qwdmt5NWdZNDU4SzdiVWdHSFlFTUZNUHFQaG9uR0FfVVJ3LVZDQ0xPT0V3SXpJQjNadXN3dFludEPSAfYBQVVfeXFMTm4wc010ekRWVUM5TUZWcGg3SjJ6NVlSWGMxUFBqdG1iMEs1dml2SThqdnJTRzdyT3d4U25peGpVZkw2UWZOckZyRm1lbFlJRjBnZVA4RzJCYkRjanZPRTN1QlRhQlZZNXZhaE9HdmlPSjBibHp4THluNERlRkNVaVZUMXNxSTQwVklMM2lHYmY4aUZVVnhfRW1UYWpZSF95aFNEZ2NNNnFXRlV6ZktnLU93YUJyeXFTdWFvblcyQVEyUDAwdTJtMEwtWXRxZUJxck95OEtzVUEtbEhjN01oMmozcFE4TnYzRUlIUzVRVjQ5X3lwOGNB?oc=5"
@@ -126,6 +175,12 @@
               "fuente": "Infobae",
               "fecha_peru": "2026-12-24 11:11",
               "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNV295TjlYVXVKUlhrSFJ6WU54YzA0ZnphLXVSNzBmcEtSQ3IzM2hFaDdBSE85LWVhMVFOLXhvZTZjaVppRE9QWE9pYkl6WDZsclhnRks2RlAzS21pdjByZno2OGlWQVFaS0xNcWJuRmJvTUt1SHUzY3Bfakd1aWFrV3pDYWZJUkdweGtPT053WW45UDZxdWdTLTB2bEhLdHZNMXBrOFc3akZsNmZnYzY5U2FjeG90V0JtR056SUdUS0RCY2V2ZHlEc2FzcGtnSlIwcnM5QTA3OUNlUdIB9AFBVV95cUxPOF9RcnZtczZZYnZhckpydTBSbTBRYXRfSllRX3NFVkt0Z0hjOXVVeF9UWkYyd3VoVlk0UFktQzItTkVycHhfSTNDNVdhb0NJM1RmM2JrZHlrVUlVdWFTTUF6STF0WkpBN21kME12SUhmS0pzcXdSQ1k2Vmk4eUljUTBWb3ZCWUFObnBSLVRYY0k2LWpsS1ljVVcxcVF1eWtGSXZVRldYa1FHVkhrLXFRWUIyckR4TWZqZWttT2NBRXZXZ1FQc0dUcFBqSk9yem1WaTZWRzl0RDBDdzJpeWlMZXd6SE9WTjF1TTFRMXdMMGVaTnEy?oc=5"
+            },
+            {
+              "titulo": "Huaico en Puno: despliegan tres helicópteros y 115 rescatistas para atender la emergencia",
+              "fuente": "Latina Noticias",
+              "fecha_peru": "2026-12-24 11:00",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLUpscTlUX3I2Z1l0Z0k2LWI3TkNOd05lbjlkMUp4UjB0NGo5d0NhMk5FdGNUTkEzcHozRjVCb2hKaHA4UWF0ckFWR3BqNjZtQllMMlhTNXhxQUV6dGxKaWdxRHMtallCSHpxcGs5bFhpSlhGbjVuOVpBczNSQ1dXVTFkazZ5NlY4aVN3eUdSUXl6d1pFbk5JLWdISTZIYmJQX1ZOd1VMckpDT0xNSVp1Rk1McEVkcXBYQU1YbGUzeDFaUGFsdzcyaQ?oc=5"
             },
             {
               "titulo": "Ya van 54 fallecidos tras huaico en Puno",
@@ -164,78 +219,42 @@
               "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQlBSVWd6dGpwOGZ3aDVfbjc0TlR5OW5wOThvQVVRNGFSWVNsbnBYQXhXR19xWWloZVozT1NqUWdKcll6UElzeW9STDRIMTg3NXZTb01temNzTzA2Y1hGRVVUN1U2cC1MejJSQ3kyMnVMM3VFWGRCaU5heWxzaUpqSGNKNUFzdV9MUnBKQjVRZDl0QVVqNmxCWkFxVGl4aFU5VTQ4WmdLdGhYUVBIQU1UbHpIN1IybmZaX3FPYmpUUmt6RTRWb285bGFWU1oxVWRI?oc=5"
             },
             {
-              "titulo": "Mindef: 3 helicópteros y 115 rescatistas atienden la emergencia por huaico en Puno",
-              "fuente": "Agencia Andina",
-              "fecha_peru": "2026-12-24 05:24",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdE1IYWZrMFQ2bTNaOFpnLUxrMUowZEdsWS1hRi03dnIxdXRnTEZTSUJyUWZjdVJ6M0MtMy16UG1GM0ZFNENwdmIzUV9QMzRKcEx5dmFUa05sR2NUb29EYkFLV2ZJYkZGcEo1MkhjdWxWR3NnaXRIdjZaYW9XeVozUnV0cXdNQy1LS0hUemx5aDk2ajJGWW5uQTRITWp1WDlaRFNzS1F3NGU3Z3M3eGUxNTFQWjBnMTBDVlE?oc=5"
-            },
-            {
-              "titulo": "Aluvión en Puno, Perú: 56 muertos y 60 desaparecidos",
-              "fuente": "Radio Paulina",
-              "fecha_peru": "2026-12-24 04:30",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeUljMkhyR3ZhT3kzdS1TLUNsYm1sNS00aGE3Q3BvdnBTT3A3NVYzdUh5UlRyRC1IejRDckZzZjNxOXU2VlQwRDRITUFDY2IxallxamJ1bmlQdUZDb2FOVGVleVlIZWxwZmkyZm85RXR1b1VLa0t4Sml1OUxPdWR5a0ViM2FBTE5ldEVXMHBTaGlXWHhWTmppRnF4TUlWUQ?oc=5"
-            },
-            {
               "titulo": "¡AUMENTA A 54 la CIFRA de MUERTOS por HUAICO en PUNO! Hay 60 desaparecidos | Trome",
               "fuente": "www.apnoticias.pe",
               "fecha_peru": "2026-12-24 02:56",
               "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTEJKYnY3aFg3R2M3RTMxUElvSXNDVTdYQzFlQjNKU0Jsa01TRHJybU9sMTlNOVRpaWVQWEo0aFJ0dl9LVWUxZjYxZ3pjUUZLeGloVml4VHVaRENVb0xKUzZuNVhwcWt0QjlNNXpFNnRNYnlQNl9kM3pRdVhMZUtfSkJRUEJ2R2IzYlRhdHFnTUVXSlNzQ0l3Qk9rNDNIS1UyNzUtRlp6SmIzbU45bmx5aEJVdVRJelNq?oc=5"
-            },
-            {
-              "titulo": "Aumenta a 34 los fallecidos por huaico en Puno: Así continúan labores de rescate casi 2 días después",
-              "fuente": "www.apnoticias.pe",
-              "fecha_peru": "2026-12-24 02:52",
-              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM0luWWRtUmF3SEozMHVPT1NYX0VsTTRVNGhPekY4TGFIcUZ2M3ctQUx5RkFsNU52Um9yaWdGWGZjbFRxODRGamZYRmFSMTFWQUJ6T3F5MG5jMDFhMFlkLWxja2VZYVIxZzJ2LTVCbDFUQjhfQk1tUnFybXdJMEJCbVplM1NJU09WMHNXaDNtX0dyS25JYUQydzZ3SFBzZDFTeGswYjhzX2ZpZGJFVnVZU2FRNktjTFZ0SktCWUI1S3o3ZjZFRkpfdktqSFhadUROem5KRw?oc=5"
-            },
-            {
-              "titulo": "4 niños entre fallecidos por huaico en Puno: Lluvias complicaron labores de rescate en helicóptero",
-              "fuente": "www.apnoticias.pe",
-              "fecha_peru": "2026-12-24 02:52",
-              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVHZFZ2o2NWN2RHBDMy1OZTZrUVdSVmtpc2N3dllCOTJlak8yMm5lazdkd2ZzbFdCYVlQQkxsS3l4Rm8wTlg5RVJzYzNCcVh3QndyWHhPM0VRejd1N2owVlNaV2NWVTVjazh4Y1dJQ0x5ajl6c2hyRDQzU3h6NENmMVBkbml3Y2xHQ0gwYzc3TlhHU3dIa2dORXFZc0VTTExKRkZjemVQVmpLTEFuU0d0Q2RXeUQzRWlVenFwTTFqdHhfS1FIOEdydjZicjlFdEpmSFE?oc=5"
-            },
-            {
-              "titulo": "Fuerzas Armadas evacúan a más de 50 heridos tras huaico en Puno",
-              "fuente": "Latina",
-              "fecha_peru": "2026-12-23 23:44",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ3labnFGWTlUZzZCSTVwcUZiSXAwVWwyOTlodzBCejhuX3VOeGRoZmN2Z2xnUXdjMnFsc3hnVk4zdUNMSUszdWJGOE9wU3Jua0pYNDh6b3phSGhaZjJ2ckpTWDVYS0NLWk5ldUN3N01DaG02eGE0M0JWd3pzZGNqTndhU1MxLUJ4YjU0aFVpeW5SOGFrOVp0aDlYNnl5ejl3WlZrVTFTZW1XWklS?oc=5"
-            },
-            {
-              "titulo": "Huaico en Puno: cifra de fallecidos sube a 56 y hay 60 desaparecidos",
-              "fuente": "Latina",
-              "fecha_peru": "2026-12-23 23:04",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbTIwa3JhbEVXZktkV1gxN0I4TmJBbDlGc1VOWkY4dXZBZFFqSXgwMGZTdGRUWGs3WWZhZlFXVzgyR3lJb0V2Z21hZ0R0UnFkdmFNSDNKbHRUSFhjQXlhSkdFZy1ZSzVCQWJtRDZ0NS1kc3VXQllDajhBeEc0NzdFSXI4VVJOaXJJdTVVTXZ2b0pqX0FodnZqU2lFcGx4ZWhiSlF3UUxKek0xajEw?oc=5"
-            },
-            {
-              "titulo": "Puno: huaico en la Interoceánica Sur deja 54 fallecidos y 60 heridos",
-              "fuente": "tvperu.gob.pe",
-              "fecha_peru": "2026-12-23 21:52",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZmFQZGUzdTNGQWtybmd1YXFPZHE5bG40bnZtbjVpQ1Y1ZGNKWGxBRmRPTTRXZ1F3U0dLUGZqdnQ2R0JHZEZpaldYbnlIeURBWXJXSjNLVjlQRUdrNmxNV1pNbnpYclNUZnVoVnQxbE0wbHk2eWNIM213RDZyT1ZON2FsR0E2QktnNnhheVdHdDdsNEZnV1RTY3BRNFZRQzRBdnlRX0t4VlJKNUdHSEZfN0U4aw?oc=5"
-            },
-            {
-              "titulo": "Huaico en Puno deja al menos 23 fallecidos y continúan las labores de búsqueda de desaparecidos",
-              "fuente": "tvperu.gob.pe",
-              "fecha_peru": "2026-12-23 21:52",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY3IzU0hMNlFCUjVfSFlwcDllNUhIZ2swWmF0Ml9TOFpFT2FVc1RPVnAybXQ0YVlXV2tadnRQbzFOMkRIeHNOc3ZDWFpGLVB1OGhvLTZscXV6SDA2QTdNNUJMV256S0w5bm1PV3hxUjFCZVpBeGVVaXdGcmJIbEg3cHY1bHdjbU1hbnY2RGdweFhoWmFuVmFhOHhFX2w0RS1MdUN4Y0lEZHZ6a1NhRDFtWXE1MDBRWmtCbUNUUi1HY2VoUQ?oc=5"
-            },
-            {
-              "titulo": "Huaico en Puno: evacúan a más de 50 heridos y despliegan 115 militares para labores de rescate",
-              "fuente": "tvperu.gob.pe",
-              "fecha_peru": "2026-12-23 21:52",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVFVyd1hVSjRvcE45S0FCWDFJZzlPQ2hoTG9Sc2kyN0ItS0o3OWlEMTFnb28zMG9wUTBGQ1VnRDBBM2tLdWRKbnNPMkxYWk8yLUNqbDF4NzRHX1FLODh1cnVjWnhUM1A5QlV4SlJHVDBSeVRQWU5MajhueHVUTXBqdjlXNGFTWEYzSTNEM0VCRnVsRV8xaEtLWnJxYVBldm4xd0czd0g1dXhfRzJ4aXpja3FVRWlQWTVkUGc?oc=5"
-            },
-            {
-              "titulo": "Alud en Puno deja 54 muertos y 60 desaparecidos en Perú",
-              "fuente": "BeritaJejaring.co.id",
-              "fecha_peru": "2026-12-23 21:22",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nSm9YR0VKRElYaC1FZVNjaE1yclhHX09PSzBkMUU1TXBFNzdpdEhwVzZ6Z2dTb0haOGxXMDhUYXRGclpKVl9yS2ZsVmtDTUxNVmlqemRkWEpvWVJDNG1xUDFnZExHR00wck1Wdg?oc=5"
-            },
-            {
-              "titulo": "Ministerio Público: se eleva a 56 los fallecidos por huaico en San Gabán, Puno",
-              "fuente": "Agencia Andina",
-              "fecha_peru": "2026-12-23 20:12",
-              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWXVqb2Nmb0lGcnhibXo0anVmejgxN25ZeGUxZF9Ra1NmWGVMR2NnMXV4NUdXcnFEckp2Y2RjcXRFYXQyN1pXemxLTVR3bEpqTTNqWElfMlMtTVZqUHMtMkttQW1QTEFFQlVXQUZGOGIwQ0lXZVgyVXViWjhPUUdUX3VVaHlsR05FTkpvM3NYMy16MW90dGhBby14OE9GeG81S0JOZ1dIZnRnYkFhZWd0Wi01Wi1UWTg?oc=5"
             }
           ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.76,
+          -11.48
+        ]
+      },
+      "properties": {
+        "id": "igp_2026-0887",
+        "capa": "oficial",
+        "categoria": "sismo",
+        "titulo": "Sismo M3.7 - 45 km al SO de Huacho, Huaura - Lima",
+        "descripcion": "Magnitud 3.7 | Profundidad 58 km | 45 km al SO de Huacho, Huaura - Lima | Intensidad: III Huacho",
+        "fuente": "IGP (CENSIS)",
+        "confiabilidad": "alta",
+        "severidad": "baja",
+        "fecha_utc": "2026-12-25T03:26:58Z",
+        "fecha_peru": "2026-12-24 22:26:58",
+        "url": "https://www.igp.gob.pe/servicios/api-acelerometrica/ran/file/20260887_20261225_032658.pdf",
+        "ubicacion_aproximada": false,
+        "metadata": {
+          "codigo": "2026-0887",
+          "magnitud": 3.7,
+          "profundidad_km": 58,
+          "intensidad": "III Huacho"
         }
       }
     },
@@ -266,34 +285,6 @@
           "magnitud": 4.6,
           "profundidad_km": 115,
           "intensidad": "II-III Barranca"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -78.5726,
-          -7.6357
-        ]
-      },
-      "properties": {
-        "id": "gdacs_FL_1104259",
-        "capa": "oficial",
-        "categoria": "inundacion",
-        "titulo": "Flood in Peru",
-        "descripcion": "Flood in Peru",
-        "fuente": "GDACS",
-        "confiabilidad": "alta",
-        "severidad": "baja",
-        "fecha_utc": "2026-12-24T23:28:03Z",
-        "fecha_peru": "2026-12-24 18:28:03",
-        "url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
-        "ubicacion_aproximada": false,
-        "metadata": {
-          "alertlevel": "Green",
-          "eventtype": "FL"
         }
       }
     },
@@ -419,25 +410,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -76.387,
-          -13.076
+          -77.043,
+          -12.046
         ]
       },
       "properties": {
-        "id": "newsgrp_438a0792bc85",
+        "id": "newsgrp_2e97affcad9c",
         "capa": "noticias",
         "categoria": "sismo",
         "titulo": "Un sismo de magnitud 4.1 remeció la región Lima a pocas horas de la Navidad",
-        "descripcion": "Reporte de RPP Noticias. Ubicacion aproximada: Canete.",
+        "descripcion": "Reporte de RPP Noticias. Ubicacion aproximada: Lima.",
         "fuente": "RPP Noticias",
         "confiabilidad": "por_verificar",
         "severidad": "media",
         "fecha_utc": "2026-12-24T17:20:01Z",
         "fecha_peru": "2026-12-24 12:20:01",
-        "url": "https://rpp.pe/peru/lima/sismo-en-lima-temblor-de-magnitud-41-remecio-la-region-a-pocas-horas-de-la-navidad-noticia-1724266",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS19IejlBcHZLVF9MajNrLXBNeVBYbGxLYklSc2hXa2JxSlBOcmpSSldrY3JLV0xVbWF0QWtwTTJGUmhMSEJRS2ZHVDlEVkNLTmF3ejRVY1lmWkJlUTltby15TGRlYm12OTFYSkJad0pNM3ZwZzJUZDlGQV9COVRIajN5T3NFaF93RTNyMWdTZmpRWU8yb0JJd21GM3ZTMXZoUHdGUFdRNzZBQkd2emp2aXJ5eWQ1b0xPWkU4YlA0eE0?oc=5",
         "ubicacion_aproximada": true,
         "metadata": {
-          "lugar_detectado": "Canete",
+          "lugar_detectado": "Lima",
           "total_notas": 1,
           "total_medios": 1,
           "medios": [
@@ -448,7 +439,7 @@
               "titulo": "Un sismo de magnitud 4.1 remeció la región Lima a pocas horas de la Navidad",
               "fuente": "RPP Noticias",
               "fecha_peru": "2026-12-24 12:20",
-              "url": "https://rpp.pe/peru/lima/sismo-en-lima-temblor-de-magnitud-41-remecio-la-region-a-pocas-horas-de-la-navidad-noticia-1724266"
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS19IejlBcHZLVF9MajNrLXBNeVBYbGxLYklSc2hXa2JxSlBOcmpSSldrY3JLV0xVbWF0QWtwTTJGUmhMSEJRS2ZHVDlEVkNLTmF3ejRVY1lmWkJlUTltby15TGRlYm12OTFYSkJad0pNM3ZwZzJUZDlGQV9COVRIajN5T3NFaF93RTNyMWdTZmpRWU8yb0JJd21GM3ZTMXZoUHdGUFdRNzZBQkd2emp2aXJ5eWQ1b0xPWkU4YlA0eE0?oc=5"
             }
           ]
         }
@@ -607,66 +598,6 @@
         "metadata": {
           "alertlevel": "Green",
           "eventtype": "FL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.67,
-          -10.71
-        ]
-      },
-      "properties": {
-        "id": "igp_2026-0882",
-        "capa": "oficial",
-        "categoria": "sismo",
-        "titulo": "Sismo M4.7 - 10 km al E de Atalaya, Atalaya - Ucayali",
-        "descripcion": "Magnitud 4.7 | Profundidad 129 km | 10 km al E de Atalaya, Atalaya - Ucayali | Intensidad: III Atalaya",
-        "fuente": "IGP (CENSIS)",
-        "confiabilidad": "alta",
-        "severidad": "media",
-        "fecha_utc": "2026-12-24T07:40:46Z",
-        "fecha_peru": "2026-12-24 02:40:46",
-        "url": "https://www.igp.gob.pe/servicios/api-acelerometrica/ran/file/20260882_20261224_074046.pdf",
-        "ubicacion_aproximada": false,
-        "metadata": {
-          "codigo": "2026-0882",
-          "magnitud": 4.7,
-          "profundidad_km": 129,
-          "intensidad": "III Atalaya"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.62,
-          -14.24
-        ]
-      },
-      "properties": {
-        "id": "igp_2026-0881",
-        "capa": "oficial",
-        "categoria": "sismo",
-        "titulo": "Sismo M4 - 14 km al S de Soras, Sucre - Ayacucho",
-        "descripcion": "Magnitud 4 | Profundidad 100 km | 14 km al S de Soras, Sucre - Ayacucho",
-        "fuente": "IGP (CENSIS)",
-        "confiabilidad": "alta",
-        "severidad": "baja",
-        "fecha_utc": "2026-12-24T01:53:06Z",
-        "fecha_peru": "2026-12-23 20:53:06",
-        "url": "https://www.igp.gob.pe/servicios/api-acelerometrica/ran/file/20260881_20261224_015306.pdf",
-        "ubicacion_aproximada": false,
-        "metadata": {
-          "codigo": "2026-0881",
-          "magnitud": 4.0,
-          "profundidad_km": 100,
-          "intensidad": ""
         }
       }
     }
