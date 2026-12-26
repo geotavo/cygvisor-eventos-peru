@@ -1,21 +1,21 @@
 {
-  "actualizado_utc": "2026-12-26T19:00:14Z",
-  "actualizado_peru": "2026-12-26 14:00:14",
+  "actualizado_utc": "2026-12-26T22:55:51Z",
+  "actualizado_peru": "2026-12-26 17:55:51",
   "ventana_horas": 24,
-  "total": 15,
+  "total": 16,
   "por_capa": {
-    "noticias": 13,
-    "oficial": 2
+    "oficial": 3,
+    "noticias": 13
   },
   "por_categoria": {
-    "inundacion": 4,
+    "sismo": 3,
     "huaico_deslizamiento": 10,
-    "sismo": 1
+    "inundacion": 3
   },
   "fuentes": {
     "IGP": {
       "estado": "ok",
-      "eventos": 1
+      "eventos": 2
     },
     "USGS": {
       "estado": "ok",
@@ -26,8 +26,8 @@
       "eventos": 1
     },
     "NASA_EONET": {
-      "estado": "error",
-      "detalle": "HTTPSConnectionPool(host='eonet.gsfc.nasa.gov', port=443): Read timed out. (read timeout=15)"
+      "estado": "ok",
+      "eventos": 0
     },
     "NASA_FIRMS": {
       "estado": "omitida",
