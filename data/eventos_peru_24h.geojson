@@ -1,10 +1,10 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "actualizado_utc": "2026-12-26T14:04:31Z",
-    "actualizado_peru": "2026-12-26 09:04:31",
+    "actualizado_utc": "2026-12-26T19:00:14Z",
+    "actualizado_peru": "2026-12-26 14:00:14",
     "ventana_horas": 24,
-    "total": 14
+    "total": 15
   },
   "features": [
     {
@@ -12,157 +12,42 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -70.021,
-          -15.84
+          -80.632,
+          -5.194
         ]
       },
       "properties": {
-        "id": "newsgrp_b9ed08154447",
+        "id": "newsgrp_fe79249e451f",
         "capa": "noticias",
-        "categoria": "huaico_deslizamiento",
-        "titulo": "Puno en emergencia por el huaico de San Gabán: 74 muertos, 57 heridos y decenas de desaparecidos tras el deslizamiento en Thiuni",
-        "descripcion": "19 notas agrupadas de 14 medio(s) en Puno.",
-        "fuente": "Infobae (+18)",
+        "categoria": "inundacion",
+        "titulo": "Piura: reportan desborde del río Piura en el distrito de Tambogrande [VIDEO]",
+        "descripcion": "2 notas agrupadas de 1 medio(s) en Piura.",
+        "fuente": "RPP Noticias (+1)",
         "confiabilidad": "por_verificar",
-        "severidad": "alta",
-        "fecha_utc": "2026-12-26T13:47:00Z",
-        "fecha_peru": "2026-12-26 08:47:00",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaWdGSlNUdEFfUDJRTmhNVFhZRE83Zy1UdlRYRnpUMFpuYzJxVzdtek0yU2NLRUhoZXo5NVhnVEV4U0hvSjFqRXlEekFFTmltc09HUm50Qzc1NURjaklLVWtEQm41eURFdDIwNm1BemdrcW40ZUdoUW8yVjhzR2tHSkdZMFg3eloxSUIxVEVNeHY2dmxZUVFKVmlzcHVtWnJHeEpNSWFfT0oxX2swcnQwN2w2SnBuS0FDWldUSFNzYmN4dGl1cER5NlFFTlQxUXh6eFc0NW1FWERzZmNBcU1BZ3paOXN4aHJpTkRVcHFROE_SAYsCQVVfeXFMUE5GMlJtdkYxTFBfck5TREZEOHJOQzZ1dFN1eGlEajZ3R3V2WVU4bzNtV3BvNFVQSW1McXZjU1NvdGxXZUVVbGVXcHB6MzlsT1ZmN042TzN4OXZDbDhPM2ZwUHVoMXU4NVdZTjhfS0dBX0s1ckhhZWZKQnVQTmJwRjlLQzVKeE9iQjBQbkczendYMEtpWDRuZHJveVE0R3dxOHR5YWxMSVlqTFNQakdxQ01TTVdLUlUyUWhaZlpySkJ2eHpkbG5SOVBnTHNXV0ZMbWFRaVpvRnM3anI4TGdsNnpjTHd3emxCSHlWQ0NzeW83YkNZaUNXVGFxMjd3S1plMzFGMEhad01VelFV?oc=5",
+        "severidad": "media",
+        "fecha_utc": "2026-12-26T17:10:20Z",
+        "fecha_peru": "2026-12-26 12:10:20",
+        "url": "https://rpp.pe/rotafono/emergencias/piura-reportan-desborde-del-rio-piura-en-el-distrito-de-tambogrande-fenomeno-el-nino-video-noticia-1724467",
         "ubicacion_aproximada": true,
         "metadata": {
-          "lugar_detectado": "Puno",
-          "total_notas": 19,
-          "total_medios": 14,
+          "lugar_detectado": "Piura",
+          "total_notas": 2,
+          "total_medios": 1,
           "medios": [
-            "Infobae",
-            "La iguana TV",
-            "teleSUR",
-            "Gaceta Perú TV",
-            "tvperu.gob.pe",
-            "El Comercio Perú",
-            "La Prensa Oriente",
-            "RPP Noticias",
-            "El Diario Ecuador",
-            "Facebook",
-            "Diario Expreso",
-            "Gestión",
-            "Canal N",
-            "La República"
+            "RPP Noticias"
           ],
           "articulos": [
             {
-              "titulo": "Puno en emergencia por el huaico de San Gabán: 74 muertos, 57 heridos y decenas de desaparecidos tras el deslizamiento en Thiuni",
-              "fuente": "Infobae",
-              "fecha_peru": "2026-12-26 08:47",
-              "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaWdGSlNUdEFfUDJRTmhNVFhZRE83Zy1UdlRYRnpUMFpuYzJxVzdtek0yU2NLRUhoZXo5NVhnVEV4U0hvSjFqRXlEekFFTmltc09HUm50Qzc1NURjaklLVWtEQm41eURFdDIwNm1BemdrcW40ZUdoUW8yVjhzR2tHSkdZMFg3eloxSUIxVEVNeHY2dmxZUVFKVmlzcHVtWnJHeEpNSWFfT0oxX2swcnQwN2w2SnBuS0FDWldUSFNzYmN4dGl1cER5NlFFTlQxUXh6eFc0NW1FWERzZmNBcU1BZ3paOXN4aHJpTkRVcHFROE_SAYsCQVVfeXFMUE5GMlJtdkYxTFBfck5TREZEOHJOQzZ1dFN1eGlEajZ3R3V2WVU4bzNtV3BvNFVQSW1McXZjU1NvdGxXZUVVbGVXcHB6MzlsT1ZmN042TzN4OXZDbDhPM2ZwUHVoMXU4NVdZTjhfS0dBX0s1ckhhZWZKQnVQTmJwRjlLQzVKeE9iQjBQbkczendYMEtpWDRuZHJveVE0R3dxOHR5YWxMSVlqTFNQakdxQ01TTVdLUlUyUWhaZlpySkJ2eHpkbG5SOVBnTHNXV0ZMbWFRaVpvRnM3anI4TGdsNnpjTHd3emxCSHlWQ0NzeW83YkNZaUNXVGFxMjd3S1plMzFGMEhad01VelFV?oc=5"
-            },
-            {
-              "titulo": "Lluvias asociadas a El Niño provocan deslizamiento en Puno, Perú: Reportan 73 fallecidos",
-              "fuente": "La iguana TV",
-              "fecha_peru": "2026-12-26 08:03",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb1R1VEMwUVRyXzhwbk8wYXhnb2VQZGFVQUpVU0lfT0RiaGZlVDFRaXV6Wi1lRWZ4b1FpS3ZiMG5LbHI0MWM2SlBCMllCMUJxZXpqbmtQWm5OOHlHSG1tTG1nYmUzd3JUekRZR3VncS1zd3EwRzNEbURwbmVPRTZITWFkVEF5elN2STU4?oc=5"
-            },
-            {
-              "titulo": "Emergencia por lluvias en Perú: deslizamiento deja 73 muertos en Puno",
-              "fuente": "teleSUR",
-              "fecha_peru": "2026-12-26 05:31",
-              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRFVWbUEzSEJXN0otRXoya2w1d0VOYVpyeU05NXYxNlhHVHlZaWJfMVlvWjd3S2Radjg4R0RDQ1Fra0tpUDVnTzVORXBCeVd1MFR4Y0VaZ2g5YnVHT1hSbGlKX3JuRDM5dzhVekprSXkzLWxxbktZUHUtNTJrblZoSnZxekVfLUE?oc=5"
-            },
-            {
-              "titulo": "Huaico en San Gabán eleva a 73 los muertos en Puno",
-              "fuente": "Gaceta Perú TV",
-              "fecha_peru": "2026-12-25 22:46",
-              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdzRpdENuTUNiamlLRF9ZNXc3NVZ5SFY3V3lLVzRYRUQ3SFBtYXMybmZLNEljVWp3M05GWFp2N21fdnpjQlJabjVtaDhFSklWcGRCckRLLURrRTVrdFFmdFVTNXhDQUc5c2hhejBKWnpIUGRNdjdNdHQ3bXBCX0w1YXdTN1BPd1R1ai1qdUFxUkM?oc=5"
-            },
-            {
-              "titulo": "Puno: Ejército y FAP intensifican búsqueda de desaparecidos tras huaico en San Gabán",
-              "fuente": "tvperu.gob.pe",
-              "fecha_peru": "2026-12-25 17:17",
-              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVUVGVDVvZkV2VHRoeGtvWUt0a2tzR0laNTk5QWZEdExtRnhxSGRpdUlqYW8tV1JaRzZqNlZUMVVYRGxCRzZMXzc3cE5fcjRIRFZWQkdIMXpTd0hfRGVoN2FSVXJPNFNGNTNBUnN1VXRjUTNhRDllWnhXRWMxZHBwZmpOcmhzLWd2V1hrX0Vmdk9HX1NJMFRiTUctaFFlMzBITFBhdWhVZmFvU2JhUDh4VlpEZm94dWJJNzhtNHRmeEM?oc=5"
-            },
-            {
-              "titulo": "Huaico en Puno deja 54 muertos: las versiones del MTC y los transportistas sobre la tragedia los enfrentan y dejan más dudas",
-              "fuente": "El Comercio Perú",
-              "fecha_peru": "2026-12-25 17:02",
-              "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMmFrSDFnRG5CZ1Z1bnRseTNhcWt1LWdYX29haUZKY2dCT05ma25kQzV3U1U0UlhZdU00akplVVBERzRfa1BqbEpOdjNKNTNaYXl1WjJReElBYzRVQ2xQTWJnaWhUMkh2S2tfd0VaUWZ0N2lOQmVvSVJsVkF3NGQ2M2xZVlVnOFhGQmF2Ty1YRFVuX1BzQWhjaHM0SEREYmdmS0w1REUxVW5LWmh3LWZRdFBsM0pkeUtTVjNTQWw3amZrVFUxZEhXUHl0UWY2SHhnQ0hPcENNNDJ2cTNfa0p5YzZaelQ4V0NydkVCSlp5VdIBgwJBVV95cUxOZFVXeHZ6M284ZzhtQlhfZ1d1bGZ5Z0ZIek5qR3E2ZDFIZ01SajJlSVhhMDhDaElES1hrbkRwdHNndkZYS29ySjg0bGRCcFN5OWhZRHFBUkNOWjh6Z3ExQmF1TU41TTBuZUVUcV90U3JNdGJqS1VVYVVIejNxbVhYQS0wdTB0NklVeURicmYzTElrMG1uUEJhQm1zSDczZUhMWG9DaDVwbC1sOW5GRkhsbHQxQjd4eTlmNWhFMlRjaXJFeVF3eTJfLVZRZlRxZEJBc1I4MU1QMzM0WkJudTBldmFpUWs3T3VGRE1CSkRoX29mNlZWQnlLX3dVb2NhOFh3VVpJ?oc=5"
-            },
-            {
-              "titulo": "Huaico en el sur de Perú deja 73 muertos y decenas de desaparecidos en la región de Puno",
-              "fuente": "La Prensa Oriente",
-              "fecha_peru": "2026-12-25 16:55",
-              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbkRqSzlfRTJ4Rl9PN19YNGZsOTlxVVoxTjFzbWxfQURpLVlKUzkxU2NyblVBUXhVUlh2V1pHRzRSamFwb2ZwX1VqaVBhdU5XbzNNSGc0My1hdTBFa1ptSEM5dW9UTkgwbGhnS3Z1YzQwWC0xQnAxXzVFUTFsUjY0ZF9tb2E1UjZKSXZQbXZRSU5iQ2IyTEp6ZFJXWGpjN2JXdTJwVlh0TDJpVDIxcTRlT1Q4eFVOQ2NrRmhrT01Hb3R5QTRCQVlsV2xjTjl1X01pb0E?oc=5"
-            },
-            {
-              "titulo": "Tragedia en Puno: huaico en San Gabán deja hasta el momento 72 fallecidos, 57 heridos y 31 desaparecidos",
+              "titulo": "Piura: reportan desborde del río Piura en el distrito de Tambogrande [VIDEO]",
               "fuente": "RPP Noticias",
-              "fecha_peru": "2026-12-25 16:07",
-              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMWpMdk16Y2cyRF92RlYtbG9JQlJFZEFDNjF6dU5KT3R1SW9RMW5SSVI5QmZZWnItOEVfYU15MkZRSWFyVmRTRWJqZTg2dDlTTGlZTXp5VUY5d3dibHpydndRMTZNM3o4cHRIWVFIZlJWWVQ4S3lGVDJMSHZpU29qNXBHQlNQU1lHX1NoY01DNnVoZ3BsSEgzQ1RMQlZ6cWtNMTYzcUdoaUxYYlBlbGx2RTV2NjdJUnc3SkFpZjZkd25ZRm50cENkVVJQUnVWNVRSQ3h5cm1PWTBCLVE5VVZ3Tmd0WQ?oc=5"
+              "fecha_peru": "2026-12-26 12:10",
+              "url": "https://rpp.pe/rotafono/emergencias/piura-reportan-desborde-del-rio-piura-en-el-distrito-de-tambogrande-fenomeno-el-nino-video-noticia-1724467"
             },
             {
-              "titulo": "Aumentan a 73 los fallecidos por el deslizamiento de tierra en Puno, Perú",
-              "fuente": "El Diario Ecuador",
-              "fecha_peru": "2026-12-25 14:42",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdVFfUXoxb2UtX0ZSeUZ1NGlsMV9XLUd3Rm1RNlNBOEMtZlUzWWhnOXo5VFdoNmRvMVNhOUdTUGpUbDNmeV9RSnVNNzNTYVVwYmZJRk1BS0NkbldnMmpha0FoLWQxdDYwa1lGb0pPVFNUQlI1U3Rrc0RpcTZIU01xNVJuOUNmSG5hYzF6X1RzM01qbUo3ZGpaOTVnZEF6OGJJU3ZMS0ZYTzVlTzlwNE9kQ0NR?oc=5"
-            },
-            {
-              "titulo": "Sobreviviente a la tragedia de Puno narra cómo ocurrió el huaico que terminó sepultando su bus y provocó la muerte de pasajeros",
-              "fuente": "Infobae",
-              "fecha_peru": "2026-12-25 14:00",
-              "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQ0JzY2ctMWJDNENWaElLYXNIS2FkSkRzOWotbV91ZnVaMTdHT29XMU5YMHFRUjFDZm82U3dXUHNBdGJwanVKaWNRRVRENVVKeXh4U19sUEdLcDVEV1JmRE9KSjd2R0NRRFdBdVZMZTZFd1ZGZkpTeURFc0szSVdjUGNHZE43VmdiT3hOeF9BVmpLclIyZ3htdnJQbGw0RzVkTnJ6RGdMaWhwRlEwb2VkVWh6cklSZGhacEw4eUlaLVp5LWFFUWZhNTdvRTNnSHR4SncwSTRRR0tIMzUtdk1vUmhPTzB1ZE5BdGh2TUZFNm0xaHFVMFZOdTNGZUnSAZcCQVVfeXFMTnNGNUdrQ3Z2VjdYcTA3U01JX1c5MkZlQVFNM0RpbFFheEVwRTJVNDJuVi1LS2Jrek9helBNdGU5YjJwMk1uS2hWSHNiRXFBZmVjZl92YVZxTG5rcDVfWHFkZllrbktHek4tWjNPNXpodG0yTXlXN1dXYmp0QUJpWU1Mckg1TlJ0QUQ2RlFhZWNlY1B4V2ZZMzJzTWlRM0pOYTJhVWVZZFphbkk1S2VFZjI4R2EzWmdSa1g2VzJ1S3ZNQXRYWW5YUGZOQUxfTFFoZllQMzBQZi1nRTFMUEdjNFRKcEp4YWRaWTFhT05ZTWlDSDRUU2wwUWtYeDBLeVBTMXUzU3ZlcHlibnRjQnVfTWZKWFZDUGpR?oc=5"
-            },
-            {
-              "titulo": "🔴🔵 Tras el huaico en San Gabán, Puno, dos nuevos deslizamientos ocurrieron en el centro poblado de Chacanaque, a cinco minutos de distancia de la caída del huaico, durante la mañana de este 25 de diciembre. Al momento, la cifra de fallecidos asciende a 74, según indicó el alcalde Antonio Escobar. Además se registró la caída de una torre de alta tensión.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n 🌐http://exitosanoticias.pe",
-              "fuente": "Facebook",
-              "fecha_peru": "2026-12-25 12:52",
-              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMXdTSkVSekNsbi1TOFZNek5hX05rdEE1c0FfUUZfTFNCT2NRUkFRNkNsODFNSlJzdDJrVUhKc2dYWGNQZkI3cFZpYm5YYkJiMmhTeVhtZFhSeUw0cUk1UUZJOUU4dzdkLTNBaTFvMzdoczhqQjY5blh6UmRUVjdQcXZtbjFjNnY1cERnLXJzdnFpNGlFNE4wbkl2Zy1sbWEtSjYyam1hSWdmWXZJeHA5QmZUd0J2UVdtdXJQdm1scFV5ZlRtWEhHc0YyekJnX1lHZG5VTHlyeE00ZVRNLUdYVV9iS01PUQ?oc=5"
-            },
-            {
-              "titulo": "🚨 Tragedia en Puno: aumenta a 73 el saldo de fallecidos por huaico en San Gabán mientras continúan labores de rescate",
-              "fuente": "Facebook",
-              "fecha_peru": "2026-12-25 11:11",
-              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb3gxelR0Q2dEUnhxYWpUSEluSmFQZ0Z2SHZBMkdZWjBKSzVtQ094M3otR241QnZ6aldZRmV4aHF6ZzVYS3prNDU1QzVlRVNTbEpwMkdSbW96WFFyeF9SQnVISVo5aUtRQWxFVG5XVzB2WDFiTmlMelFPa0Y5SDNVVGNpSzlLV3Z0Sm5NamxQYjZRSGdEd05GeEpUel91dEljV3ZveTNsZlJPRC10QUJGajh5SV90QkxxU2pHcmN1STlVY19NYkVDa3cwdG1fWlNxR2JvbEp1X3ZtV3ZyOGRFaWdkcw?oc=5"
-            },
-            {
-              "titulo": "Tragedia en Puno: aumenta a 73 el saldo de fallecidos por huaico en San Gabán mientras continúan labores de rescate",
-              "fuente": "Diario Expreso",
-              "fecha_peru": "2026-12-25 11:11",
-              "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOV3NqTFQ4emt4WFZ6TURmX2JER2xjUjExZGxOWmlEVjVEdllJbGZjLVQzSTVFMnZLQUFsU3FCVF9fVVB2dGVhVFp5WVhCWVlvaEdNaGVIY283SzE4SURJaUFkWGZNVk1NY3lXeUc3Um9zZUozUFdYWXFnVUlEdXNTUTdtT2U2LUZYZGpkcEZ5QW1YSXY3VnR0UG5EcHdtSlBPUGFZZlNLUG43UDdkcnRJcGo1VHJkcHd3MlVaOUl3TmF0bS1GX09fcVpwUEEzSHdfb0lTZXdpeHJfN0FqQTFIQTJDdXdLZjFRNFBxZ2xoRVY3QmhQSEoxTlpPRER3dDctdFMtV1lhY19XQQ?oc=5"
-            },
-            {
-              "titulo": "Tragedia en Puno: Víctimas del huaico mortal en San Gabán se incrementa a 73 fallecidos y más de 50 desaparecidos",
-              "fuente": "Infobae",
-              "fecha_peru": "2026-12-25 10:53",
-              "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaVF6VjhjcERTUC1GRWVacXQ1c1hINlI2d0V6VU1VUWJEZXJzV1Z6QXp0MWRBZ3BiQ1VudzFWaVNDTGpGX20yUURFWVY4QTNSRUdzN2Y3ZUN3YUlwTWtZd25FQmVWM2M2b2xtWlpieHl4azJHcTBmME85MlVpVFFZTm5BM1c0Mmk4MUpMQzFMRkQtY2dVb003MmFnbUk4RGhPNWxBd1RHNjNZVjNWaU43RWJoVU5oc05mak9nTkx3NDQ2M3d1bF8yQ2JkcVhJTkxWRzdaTnpMaTNLS0VBMF90WEJBMEFYMmZw0gGDAkFVX3lxTE4tV19uQkd6eDBqclBvZWdEUE9fMmxLUUEzZVFQQVROREJkYlBCTm1LTjdPVmR2bzVoVFBKa2N6NDhkaWtzX0JBdmtQYzJnZFpJMmFvakdlbmdRQ1RORFpPajlYSkRSQjZ5U3BpQ1I1dlBWZWJsSUtqejZwTzBDZVJMaU9ldHh6cERlOUktR3lCcElydFpDYVNKODhMX2JZeTZXWWtYbHFJLUJpdUpjYjRQLTdmTkxOMU96SWNDdWhWOHk4R2R6THROYkF0ZUFXRFlSa0NZelJFOExCQkhEUHNSODktTnNIRHlfSjM3aGNleks4aS1NYnRUTXNyZFpGbHQ0Wm8?oc=5"
-            },
-            {
-              "titulo": "Ascienden a 70 los fallecidos por huaico en Puno, Perú: familias buscan a sus desaparecidos",
-              "fuente": "teleSUR",
-              "fecha_peru": "2026-12-25 10:39",
-              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wd0t4QkF1cl9aQ01kM1NYSjFxcGFXRkhpVVdmR2dmYm5ra0dxeE1WbkZacFRnU3RxSHZEVlhkME9vTmJfdDFyV3BVTzNyQVNCeV9zakNGSlBkR2c0YjdDZEU5ek12R0huSHBEMS1tejVOR3FhMW4yUEVoNkQ?oc=5"
-            },
-            {
-              "titulo": "Puno: Sube a 73 la cifra de fallecidos por huaico que arrastró buses en la Interoceánica",
-              "fuente": "Gestión",
-              "fecha_peru": "2026-12-25 10:31",
-              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdmJ3Q1dZcFhCemF2UWh1VHBSRF9PS2I0TW1td2l5OVZxdms0SUVENzB1SzY4ZjNfZUZqNC1vTk83eFBvZmtZaU5qc2xVYWtqMFNrWFJ2VklMdmZINWl3aGJMX2g4NGxqLXh3S3drTWdaVEliV1gzZ3RQNVVDMlpPOGxDb29OV1N6TkxEZ3FEbERpbDluc3FMNWl6d3hXS0JyaHkzR19HWWJHUnR0c1dKWlJwY19TTTl4YzJGR0lZS2tzT3pndmFtWE9rZw?oc=5"
-            },
-            {
-              "titulo": "Puno: Alcalde de San Gabán reporta 73 muertos tras deslizamiento",
-              "fuente": "Canal N",
-              "fecha_peru": "2026-12-25 10:28",
-              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qUE9GMi1SVnJkb1BjNHNPT1p0SWZDbFR2OGVHakgwbHhXZHRiTXpkVXNoaHdhOHo0RWlZQ2hGZzRPR0I1aXc0eGhnVGxrYVBWci1EeWk1MFc1bmlwRENJWF9aT0gtOWJYREZUNUU2Z1FSMEVfZkJ4cWlMbHc?oc=5"
-            },
-            {
-              "titulo": "Navidad de luto en Puno: huaico en San Gabán deja 73 fallecidos y piden alimentos y medicinas",
-              "fuente": "La República",
-              "fecha_peru": "2026-12-25 10:27",
-              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObkQxdFUtSENZYm1HTzhkNTdEU1ptLXp5TWpXRGF5Ri1fV3pyUG1GNlljWXFXcFNoTktUbzJvSjBnSlZNRnN2Mnh0Um40WmNGcXJMeHRkRFRnRHFPNzZubVZMMWI4aTFDWS1qQVdxMWRxVmpsSEV5ekgtUm0wWFAteXYxckpiOVRXNjRMUGpRNjhvTExRNE5ZWFVtdHVna1dPNmVmdzNUV1hWaGUwQm8xQy1BcV84QlE4eFVMR081UmlmaEY0em12Z0V6c3cwclppeHlneFY1NDdWZ9IB3wFBVV95cUxPNC1ONFRfcG5pWXlfdjNVdy16aEpqc2ljbUd3Qlh1RElpUzdKdFZiWEFwUnBGM2RfYkRFSEdqbXBGMERBWmhWc1BDYTRHaFU2cGo0QVhzRnViaWFIYXRTUnBzdFV1RjYxcVJzNFp3ZUJYaXBsNWozWS1FQWJjVE5PX01qZXZIbE5JODgxZ3pyM2R4aTFrYjhZd2xjSThKaW12NnpZbnhHdEdlYkI3ZXVnMGJreDZOOFQ3TkxQckNOVTZBbkJCdDhlNWo0LUIyM1Vqd1FLd2hoZ0dhYkwyaF8w?oc=5"
-            },
-            {
-              "titulo": "Huaico en Puno: alcalde de San Gabán confirma que son 73 muertos y sigue la búsqueda de personas desaparecidas",
-              "fuente": "El Comercio Perú",
-              "fecha_peru": "2026-12-25 10:26",
-              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaVdXNFRsaTMxd0VZOGNtNHpvdFFGd0Q0MWlIdHl6RG8wQ0NPM2ZCeUxZNjNBWE1pMXNucmpfME1UWEZSdUxCbTNmaVBMdEVlTGdHWnhzRGNqMlhIZVo5TTUzUUtaTkpxSzRJdUJlN3BHd05CNjlHNmxLbk56VXNjVkpBcDNjY3VzYm9nR2h0OFhkWTlFNzdpM2JYWW5zWUZndGtFck5qNGNNMUxhTGMybGgwbUdMUlRVZWVnN2x5NEFSZ2VEbnVBM2FyQ1NNbTRDVUt6Sm0yRVJhMGtIc0HSAfIBQVVfeXFMT0lXamJnUk51SjQzekhURUlPbTNvMjMxdUpiZVdZQVE4TWRicjBvUG1qVFVFUFpLWmgzYVR3QkU5OXdOcF9hdFRnamNfWTB1Ul90V2FrQUp1Zkpkb0tEZVN2eS0tc25nQW4tdWNibk5fQ2xzR0lJYzB1Vi1CaEd0NS1BWU1CMmpka1hyQVp3cWJnV0RVbXB3TWpBaFZhaUg1NEc0TUNBaHMzUmhESE0wODVPNXQwZWtaanFWblB2ZTBoUlNrVnJaRzY1SE5iVTV6UjY5NWhGV1lJVFlGT3RNMHo5a2Z3Q0VtNF9oU1dNczNWX3c?oc=5"
+              "titulo": "Emergencia por lluvias: río Piura se desbordó e inundó calles y viviendas de Tambogrande [VIDEO]",
+              "fuente": "RPP Noticias",
+              "fecha_peru": "2026-12-26 10:00",
+              "url": "https://rpp.pe/peru/piura/rio-piura-se-desbordo-e-inundo-calles-y-viviendas-de-tambogrande-video-noticia-1724452"
             }
           ]
         }
@@ -173,36 +58,36 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.967,
-          -13.532
+          -75.205,
+          -12.065
         ]
       },
       "properties": {
-        "id": "newsgrp_c5b012a39016",
+        "id": "newsgrp_1eaa17d11d9a",
         "capa": "noticias",
         "categoria": "huaico_deslizamiento",
-        "titulo": "Cusco: intensa granizada provocó un gran deslizamiento de residuos sólidos en botadero municipal [VIDEO]",
-        "descripcion": "Reporte de RPP Noticias. Ubicacion aproximada: Cusco.",
-        "fuente": "RPP Noticias",
+        "titulo": "Nuevo huaico interrumpe carretera en San Ramón, Junín, y deja daños materiales un día después de Navidad",
+        "descripcion": "Reporte de El Comercio Perú. Ubicacion aproximada: Junin.",
+        "fuente": "El Comercio Perú",
         "confiabilidad": "por_verificar",
         "severidad": "media",
-        "fecha_utc": "2026-12-26T13:45:23Z",
-        "fecha_peru": "2026-12-26 08:45:23",
-        "url": "https://rpp.pe/peru/cusco/cusco-intensa-granizada-provoco-un-gran-deslizamiento-de-residuos-solidos-en-botadero-municipal-video-noticia-1724441",
+        "fecha_utc": "2026-12-26T16:57:02Z",
+        "fecha_peru": "2026-12-26 11:57:02",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQY0djVzd5X1Rjbl9Mb2JuMkZFbHlUR3JzRS14bUg5b1B4N2lEdnAxWktqQUhCSkkwelBjbGV3VHlCNi1sVjhMWDdyVm1idnQzNVRiMDRhQjR5LWVpbzcyWUdtcl9GNW90ZlN4bFNpTUlBN0tnUHBubmp4dzdodlAwc1hmZHY0cDRqWGlsTmhzNFZ2bEE4RThpem1PSnVQc0F6NzdBZ0Z1YTJQcTEtSG81QXlSSG9WdUtySU8ta3loMldrV1M2S0J6VXJYNnBPcGszWFJTZHhvLTlyek1XODFNUVAwX3Zhb2PSAfsBQVVfeXFMUFV3TElFQTJ6NnhZX1VGYm1uOGNTTW9JSjNzT2hmamF3ZTdTcjFRTUhGRE54Mk53QWpXTDd4cmJLR3drcWk1VDdFYXVoR05qTVItbEExa3UwcGNvOWtUenZ6dXctZDRVNV9ZREs4eDh5Z01lYklOXzZuWTk2VEZJcGdGNW1idUJTODlVR1RkNjJGNjMtVi15ZDhXMU5QdjduRHpkLWtIXzFLWGJzZC00QU5HNUszdmYwcU1tT2hBMjhJQW40LUs4UGc3eVh2dm5DeV9KcXFodjFEbFNMbzU1LWxIa2dpZE1Yd1N0OVpuRHVlTTZsNkw3eXhDTXc?oc=5",
         "ubicacion_aproximada": true,
         "metadata": {
-          "lugar_detectado": "Cusco",
+          "lugar_detectado": "Junin",
           "total_notas": 1,
           "total_medios": 1,
           "medios": [
-            "RPP Noticias"
+            "El Comercio Perú"
           ],
           "articulos": [
             {
-              "titulo": "Cusco: intensa granizada provocó un gran deslizamiento de residuos sólidos en botadero municipal [VIDEO]",
-              "fuente": "RPP Noticias",
-              "fecha_peru": "2026-12-26 08:45",
-              "url": "https://rpp.pe/peru/cusco/cusco-intensa-granizada-provoco-un-gran-deslizamiento-de-residuos-solidos-en-botadero-municipal-video-noticia-1724441"
+              "titulo": "Nuevo huaico interrumpe carretera en San Ramón, Junín, y deja daños materiales un día después de Navidad",
+              "fuente": "El Comercio Perú",
+              "fecha_peru": "2026-12-26 11:57",
+              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQY0djVzd5X1Rjbl9Mb2JuMkZFbHlUR3JzRS14bUg5b1B4N2lEdnAxWktqQUhCSkkwelBjbGV3VHlCNi1sVjhMWDdyVm1idnQzNVRiMDRhQjR5LWVpbzcyWUdtcl9GNW90ZlN4bFNpTUlBN0tnUHBubmp4dzdodlAwc1hmZHY0cDRqWGlsTmhzNFZ2bEE4RThpem1PSnVQc0F6NzdBZ0Z1YTJQcTEtSG81QXlSSG9WdUtySU8ta3loMldrV1M2S0J6VXJYNnBPcGszWFJTZHhvLTlyek1XODFNUVAwX3Zhb2PSAfsBQVVfeXFMUFV3TElFQTJ6NnhZX1VGYm1uOGNTTW9JSjNzT2hmamF3ZTdTcjFRTUhGRE54Mk53QWpXTDd4cmJLR3drcWk1VDdFYXVoR05qTVItbEExa3UwcGNvOWtUenZ6dXctZDRVNV9ZREs4eDh5Z01lYklOXzZuWTk2VEZJcGdGNW1idUJTODlVR1RkNjJGNjMtVi15ZDhXMU5QdjduRHpkLWtIXzFLWGJzZC00QU5HNUszdmYwcU1tT2hBMjhJQW40LUs4UGc3eVh2dm5DeV9KcXFodjFEbFNMbzU1LWxIa2dpZE1Yd1N0OVpuRHVlTTZsNkw3eXhDTXc?oc=5"
             }
           ]
         }
@@ -221,30 +106,35 @@
         "id": "newsgrp_fdcd0c048e6f",
         "capa": "noticias",
         "categoria": "huaico_deslizamiento",
-        "titulo": "Carretera Central: tránsito fue restablecido de forma parcial tras huaico que lo bloqueó en Huarochirí",
-        "descripcion": "16 notas agrupadas de 8 medio(s) en Huarochiri.",
-        "fuente": "El Comercio Perú (+15)",
+        "titulo": "MTC reabre un carril en Carretera Central tras huaico en Huarochirí",
+        "descripcion": "10 notas agrupadas de 7 medio(s) en Huarochiri.",
+        "fuente": "Gaceta Perú TV (+9)",
         "confiabilidad": "por_verificar",
         "severidad": "alta",
-        "fecha_utc": "2026-12-26T13:17:24Z",
-        "fecha_peru": "2026-12-26 08:17:24",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPX3B4bGpjLTRoWTV5S2tYZUQ2TGo3MXFFQ2FDd1cwMnVKUWY5UTVpbXFLVlRmWEFFZXRwdG1RNDNWLW5CUjNvRFA1RVZFRFlQMDd4SnlSbF9LT0huRFNOUk1oTXJ0dzZsS25RU2x2dEpCdUZTc1ZrcVowZ0MzUkY5cHJLVkxCUzllMTdRanFsakVuemZUWmJwSmxPWTA0ei00MlpPQzA0RmNoMFJxZEpZYnB2QmdtNVp2X0MzVGlWNHh1UGlXS0w5SnFINGFiXzNTQW9tMnJ6Nkp3cjZTTEc3U25ZWlk0NVMz0gH8AUFVX3lxTE5IRVJZZ1pTQXlpZWo3Q1FsMnBXUTloLUtBT2RFODFyRVQwWkZFeU9kcUgwaDdQeEdkQThqNG1MVTAzckJ5dzNQNzZZdDljWGJFTUVob05EdV91NkNFVVplbVAzOVRGNnZYeFdWajloRFh1bk50RDF1QkNYZ1dNdUhfRVh1R0IwSDJVWHo2Nk5nMFZaTFR0ckhFc2VfOEtVWElhbzU5Y3FvZ0VHTE1XdDM4d1UwRVFTTHhqdnlPVFc0SXcxTDVrbFd5VXdRc0NrOVVoNXMzaVhhdFVwdHVVYU5uX29YTkxjdVZYUkJjWThiVVZ5RHdHV0kwQ2FOZA?oc=5",
+        "fecha_utc": "2026-12-26T15:22:20Z",
+        "fecha_peru": "2026-12-26 10:22:20",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWW9vRlVZVjJvbWFZVXVjOUdNVXNjRFhEUVJxZTdfMkJmUElPdUdzM0I5cm5NLTBwNG51aklsTE1TOUswV3FaeXVEUkhvZkV0VFRucmhlZHVwbE9Nb0YwSGlaOGJEa1JSdUhibjRYMVc2RGVDVHFfaXk4OTRFNTZoal9hZ2hxazMyWlFsOEdTRktYdTdLOTZ5NkgxSVMydXU3MFR2VWFldw?oc=5",
         "ubicacion_aproximada": true,
         "metadata": {
           "lugar_detectado": "Huarochiri",
-          "total_notas": 16,
-          "total_medios": 8,
+          "total_notas": 10,
+          "total_medios": 7,
           "medios": [
-            "El Comercio Perú",
-            "Infobae",
             "Gaceta Perú TV",
+            "El Comercio Perú",
+            "Uruguay Al Día",
+            "Infobae",
             "RPP Noticias",
             "Perú Informa",
-            "Canal N",
-            "Facebook",
-            "Diario Expreso"
+            "Canal N"
           ],
           "articulos": [
+            {
+              "titulo": "MTC reabre un carril en Carretera Central tras huaico en Huarochirí",
+              "fuente": "Gaceta Perú TV",
+              "fecha_peru": "2026-12-26 10:22",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWW9vRlVZVjJvbWFZVXVjOUdNVXNjRFhEUVJxZTdfMkJmUElPdUdzM0I5cm5NLTBwNG51aklsTE1TOUswV3FaeXVEUkhvZkV0VFRucmhlZHVwbE9Nb0YwSGlaOGJEa1JSdUhibjRYMVc2RGVDVHFfaXk4OTRFNTZoal9hZ2hxazMyWlFsOEdTRktYdTdLOTZ5NkgxSVMydXU3MFR2VWFldw?oc=5"
+            },
             {
               "titulo": "Carretera Central: tránsito fue restablecido de forma parcial tras huaico que lo bloqueó en Huarochirí",
               "fuente": "El Comercio Perú",
@@ -252,16 +142,16 @@
               "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPX3B4bGpjLTRoWTV5S2tYZUQ2TGo3MXFFQ2FDd1cwMnVKUWY5UTVpbXFLVlRmWEFFZXRwdG1RNDNWLW5CUjNvRFA1RVZFRFlQMDd4SnlSbF9LT0huRFNOUk1oTXJ0dzZsS25RU2x2dEpCdUZTc1ZrcVowZ0MzUkY5cHJLVkxCUzllMTdRanFsakVuemZUWmJwSmxPWTA0ei00MlpPQzA0RmNoMFJxZEpZYnB2QmdtNVp2X0MzVGlWNHh1UGlXS0w5SnFINGFiXzNTQW9tMnJ6Nkp3cjZTTEc3U25ZWlk0NVMz0gH8AUFVX3lxTE5IRVJZZ1pTQXlpZWo3Q1FsMnBXUTloLUtBT2RFODFyRVQwWkZFeU9kcUgwaDdQeEdkQThqNG1MVTAzckJ5dzNQNzZZdDljWGJFTUVob05EdV91NkNFVVplbVAzOVRGNnZYeFdWajloRFh1bk50RDF1QkNYZ1dNdUhfRVh1R0IwSDJVWHo2Nk5nMFZaTFR0ckhFc2VfOEtVWElhbzU5Y3FvZ0VHTE1XdDM4d1UwRVFTTHhqdnlPVFc0SXcxTDVrbFd5VXdRc0NrOVVoNXMzaVhhdFVwdHVVYU5uX29YTkxjdVZYUkJjWThiVVZ5RHdHV0kwQ2FOZA?oc=5"
             },
             {
+              "titulo": "Reabren la Carretera Central en Huarochirí tras limpieza del huaico en San Mateo",
+              "fuente": "Uruguay Al Día",
+              "fecha_peru": "2026-12-25 23:53",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHQ2SldzT0piR09jNTFUa1FPQThoREN3S20tbFpxbHp3LWdxMzJNellXWHhpdVMyX25VY3k1TUZDdE13cTJDcG5NM0VCVk5PSXBIVTB0NFVRR3VsU2Z5b0p3cFcwUHV5ZjAxMFdQb2ZaUWhWaFhuZ0U4LU9URmJYQmlHS2I1YkVkR2Ffbm9ZQnFZNzV5WTlWdmFGMmFKLU5wemtJeTh5MktHWHN2WFE?oc=5"
+            },
+            {
               "titulo": "Huarochirí: Reanudan el tránsito en la Carretera Central tras retirar el huaico que bloqueó la vía y dejó a miles varados en Navidad",
               "fuente": "Infobae",
               "fecha_peru": "2026-12-25 23:27",
               "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeFF2cmhSeEJmTjMyM3pEaDA0R05PQmRwb3VGcTdrMkdMeGlLT1YwbFE4ZGRVR2hSNHNGODEtN05nTEdoOEduOGtXblhxakw0UDhOWmFRRGtvWWpZUXlubm1pUXdlakNFTWFPTk1ybzhEcC03Ykp0dGRlLTB1dW1RdDhKRjlBTjFuVzR6OTZkbmdESzhPUm1tUkNlMVdTd3pQUFRTZkxaZXRMOWFNMjBTdGI5WC14T0dSaGhjWlNTZ2NNNllFTFVWMXp3M2U1OExzM3JoR0NQTWXSAfMBQVVfeXFMTk92eXFYOG1FLWx2SUh3Sk44SWN3TXhCNXBfX1g3YzJ3SG55S3YxeXNmU2VrMl9qTmZiU0IyTmY1bmZSZVFuemt6REh1eVNzSEdpQV9MVXJyelhUcmliZlh4WVB4R1RwNFdHZGtKdDIzajFEZlBpRkY5RlNNdDRWQ013cU9IcUdURUhaaWVmRDE1ZWlvQzMzVzRrVkRuTmtRX093RHJOYTBWbnN4VlZIVEZ5ekliMGt4ZnFGOGdRQjdrOVhJa0JEaUxjZXctMnNpS1lzdkRidU9fN1ZFTFV3Nmg2aWk5SzdmR3VFRE1Da2VrZ004?oc=5"
-            },
-            {
-              "titulo": "MTC reabre un carril en Carretera Central tras huaico en Huarochirí",
-              "fuente": "Gaceta Perú TV",
-              "fecha_peru": "2026-12-25 22:46",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWW9vRlVZVjJvbWFZVXVjOUdNVXNjRFhEUVJxZTdfMkJmUElPdUdzM0I5cm5NLTBwNG51aklsTE1TOUswV3FaeXVEUkhvZkV0VFRucmhlZHVwbE9Nb0YwSGlaOGJEa1JSdUhibjRYMVc2RGVDVHFfaXk4OTRFNTZoal9hZ2hxazMyWlFsOEdTRktYdTdLOTZ5NkgxSVMydXU3MFR2VWFldw?oc=5"
             },
             {
               "titulo": "MTC rehabilita tránsito vehicular en la Carretera Central tras huaico en Huarochirí que bloqueó tramo de la vía",
@@ -298,48 +188,142 @@
               "fuente": "RPP Noticias",
               "fecha_peru": "2026-12-25 14:06",
               "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdzhOUTVNMjBJbG02dHJRa21ldWZaaDItbjFNOFJFUHlWQzJ3OXE0WWp5T2YzWUZZNTJoZnU1eEE0TDVCc0JtTy1FY1l5RmVVLVc2QVdrQTQ2bzh3djF3QnF6MW8tbjFRSVh6aDl0VWhNdTM4VExHc3JRTDhhNWstb2hqYzJ2R3ZIUzcyazBiSDlUbm9DVTJQWFlkWU04aXZtUDBRbEhESGxxc0pHazJrWnROMEJzTjFUWHdFQk1vMVpTUG52a2cycnoxVDYyWnBPd2czSE82SUo0Y0REUTRiVHlaZzJrSTBVN2hVM3JyUHI?oc=5"
-            },
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.021,
+          -15.84
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_b9ed08154447",
+        "capa": "noticias",
+        "categoria": "huaico_deslizamiento",
+        "titulo": "Puno en emergencia por el huaico de San Gabán: 74 muertos, 57 heridos y decenas de desaparecidos tras el deslizamiento en Thiuni",
+        "descripcion": "9 notas agrupadas de 9 medio(s) en Puno.",
+        "fuente": "Infobae (+8)",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-26T13:47:00Z",
+        "fecha_peru": "2026-12-26 08:47:00",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaWdGSlNUdEFfUDJRTmhNVFhZRE83Zy1UdlRYRnpUMFpuYzJxVzdtek0yU2NLRUhoZXo5NVhnVEV4U0hvSjFqRXlEekFFTmltc09HUm50Qzc1NURjaklLVWtEQm41eURFdDIwNm1BemdrcW40ZUdoUW8yVjhzR2tHSkdZMFg3eloxSUIxVEVNeHY2dmxZUVFKVmlzcHVtWnJHeEpNSWFfT0oxX2swcnQwN2w2SnBuS0FDWldUSFNzYmN4dGl1cER5NlFFTlQxUXh6eFc0NW1FWERzZmNBcU1BZ3paOXN4aHJpTkRVcHFROE_SAYsCQVVfeXFMUE5GMlJtdkYxTFBfck5TREZEOHJOQzZ1dFN1eGlEajZ3R3V2WVU4bzNtV3BvNFVQSW1McXZjU1NvdGxXZUVVbGVXcHB6MzlsT1ZmN042TzN4OXZDbDhPM2ZwUHVoMXU4NVdZTjhfS0dBX0s1ckhhZWZKQnVQTmJwRjlLQzVKeE9iQjBQbkczendYMEtpWDRuZHJveVE0R3dxOHR5YWxMSVlqTFNQakdxQ01TTVdLUlUyUWhaZlpySkJ2eHpkbG5SOVBnTHNXV0ZMbWFRaVpvRnM3anI4TGdsNnpjTHd3emxCSHlWQ0NzeW83YkNZaUNXVGFxMjd3S1plMzFGMEhad01VelFV?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Puno",
+          "total_notas": 9,
+          "total_medios": 9,
+          "medios": [
+            "Infobae",
+            "teleSUR",
+            "Tendencia de Noticias",
+            "Gaceta Perú TV",
+            "tvperu.gob.pe",
+            "El Comercio Perú",
+            "La Prensa Oriente",
+            "RPP Noticias",
+            "El Diario Ecuador"
+          ],
+          "articulos": [
             {
-              "titulo": "Dos grúas son arrastradas por aumento del caudal del río Rímac tras la caída de un huaico en Huarochirí",
-              "fuente": "El Comercio Perú",
-              "fecha_peru": "2026-12-25 13:19",
-              "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSnpUUGd2dUhaYnRvS1RJaVpuSEw0RmRMdGp1cmRKeGZiMDRaWlM1RDZ1eHVtd0VJelV1cXU3MXJfZ2RGbG55ZktTRHhCRjZaTURVODljb183VmgwTUVMTHUwUmloOTlkRHN4eFA1T0NYQ29zM3BDRlp0R0xsRWNjRU9nYllBSXQtNW1IbUU4azlZb3BiUnRpb0dQZUpvLWJfQTZ4MEpIbGxwN0dsUzdPMnM5RnM0cHlQdGI3V2JURGF1U2tFamg2YXRZYlgySEpBb3l1OFZqR01iMXVVSnlaQXF30gH2AUFVX3lxTE5MdmYxN2xHejRZZ3BUM1NuYTJiaWViWEwybWlHVE51WFVYNC1BcW12MkpCQ2Q1ZkI1Z3Q5TFRrLXlfV0VVcmRYUzdCZnpmZHlQcTJvU1dtWm9JV1M1dFBpaUNmUlNWcHlXRWJCZjVxbWVrWWFzM1M1MWtNSS1CNG5vbnphLTV4M0owUWJSRlBWUzhBNGpZQUZ6MVpScy1wWE00OGg1LUtRbDZZbTIteWo0TDBFcHJFNDBUd2JFN1Y0UUlpQTlRNXJuLV92bjVEdDQzbU1UMFBnYkgxUk9fa0VMUlRnZTA3VUg5ZzVDWnhhMndQUTVCQQ?oc=5"
-            },
-            {
-              "titulo": "Huarochirí: Huaico interrumpe tránsito en la Carretera Central",
-              "fuente": "Gaceta Perú TV",
-              "fecha_peru": "2026-12-25 12:08",
-              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbUZaWnhrYzFVN2RZQkRqQ29fWldQNHY3X0tkOGZfak1MT0Z4VDNyQVFqaUdrWTRua3oxdlhnMmoyLWZiSUVDRTlZd0Znc083V0FPUW15NzV5aWRTRmFEWkE4RFJUMnd2Ti02TmhVTlB1a0JkcjZFMDU1VjQzZHhYei1xUzI3dS1ZOWM1ME9GRzEyZ2MxN09aSERBWDBUQVk?oc=5"
-            },
-            {
-              "titulo": "🔵⚪️ La caída de un huaico en el distrito de San Mateo, provincia de Huarochirí, mantiene bloqueado el kilómetro 95 de la Carretera Central en plena Navidad. La emergencia ha dejado cientos de vehículos varados en ambos sentidos, afectando a pasajeros y transportistas.\n\nEl deslizamiento de lodo y piedras, sumado al incremento del caudal del río Rímac, dificulta el ingreso de maquinaria pesada y las labores de limpieza para restablecer la circulación en esta importante vía.\n\n📸 Foto: Difusión\n\n📲 Visita nuestra página web:\nhttps://www.expreso.com.pe/",
-              "fuente": "Facebook",
-              "fecha_peru": "2026-12-25 11:57",
-              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLWdxOGtDSVdCcGx6MHRKMkhkU2Y1QjRveUttcm5aVDlJeldNa2JlYkRPSGFZSDdlVTVPV1VNQ21PVmJoWHRXcjY2dklleHFFN1VTV2JqUjlIT1Uyb2YyaEdiZWR2YldVWjc2Y1F2a09heU4zRlhVa3NmWDJXZ0trald0VE9OTDV1Um91cTJYOE9OYXUwaHFwQTBqb1JVN1Uxa0d2eGE2T19Bck4xNDBhQ1ZGZXlHR2JhMWpNWHlaTWNmel9Hdi1GTDNxNDVOWk96WUg0U0xSdk1BV1BUQUl6Slc0ODczOS0ycXdv?oc=5"
-            },
-            {
-              "titulo": "Huaico en Huarochirí bloquea ambos carriles de la Carretera Central y deja pasajeros varados",
-              "fuente": "Canal N",
-              "fecha_peru": "2026-12-25 11:38",
-              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVjlVRVRlaWVyUzNqYWdwMnR3bjRUYVRma0htaW5BQXVYcGkxRnduZ3VVdldxZXhTZURzWVhKZGthTkZ4Zm9WbDhjNjZ2TENSR3FKZ3dORllVaW5wU1NKMGpVRGFlSGt0anUzRzR4NFkyNDB3ZERfbmg5TzFCNEJVcmtFWXpoQjA?oc=5"
-            },
-            {
-              "titulo": "Huaico bloquea ambos carriles de la Carretera Central en Huarochirí",
-              "fuente": "Diario Expreso",
-              "fecha_peru": "2026-12-25 11:23",
-              "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOM19fSjI4N1VJYlYxeUJOd2lucW1ScU1EWnhaUF9CUThMU1VjRmhkMjJScThpeFdCTFJwSVJnWlkwZi0xTHdZWm5mVFZXQm80ejNMclQ5dGtkNXRIZ0lsbUxDWkN2ZW5yWjU2eVlzQVdXTlM5aXlUc0FXbEdsYXVNVDZMUUtTcndWR1JsQ0lTVkJqblpUT2liVXZ2bG9lUXNfaUNCYWdXZ18yUmNPdVNfSmoyNjM5YUwyRy1nUFZsVDl4WDZYc1kydC1oLXRKQzQ0akFvai14YkdIT1lVamxPcldEVFE0UE9I?oc=5"
-            },
-            {
-              "titulo": "Un huaico en Huarochirí bloquea totalmente el tránsito en la Carretera Central tras jornada de intensas lluvias en la sierra",
-              "fuente": "El Comercio Perú",
-              "fecha_peru": "2026-12-25 11:11",
-              "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQQ2JMelExekhVVXhlNVpjVUhmNDBvcldEU2FSWkloTkdiNUR0WnNKbXFYZU9nS3pxVmpzcE5VZWx3NV9vdmJrLUJ2TE1XZ1RWMU50NlA1cGw3eHQ2b1hSaGRtdlQ3c1V3eDhmdnNjZUhpTXVodldwTTJ2eFRzS1Y2aFJ4eFpuaVU4Ymk5eGpzZ01TeDI2dWtRYzB6YTJOdi00aTVnS0RnSFlEbWxzT2VCTzdHaXc3RlRCT3JodVJNV3ZMZG54anB3TWpYc09vNHByWVE3MFQtWWxUMVBya3NSY0c5VF9CNDVxNHdzaldlV004NERQT1RZS0dobEFTSGdYbUhvZUlNZ9IBmwJBVV95cUxQbl9CcWN5WDVGVTNUWHYwUzIxRUxyTF9hUTU2ZTNMdGthV3hjNnZWWjFSWUdGTFpnaWNhelhvS0VkWkREWU1xenhjMmphTjRUcGNWTUR3cENXV0pNcTRqcEdNWWJhakRXcDBrSG1GSlNSbEhtVVpoQktxZjVNYkVRczdUemYxU1NtenhMT1hLbDNXd1FPVEpudXFqb1NPU0pMa3lTaFNXSFFtRkpZV2tqbUFsamtBTXk0Yjg1ZzR3MHlWUXBfU0JzVUJxcUI0MjQwU2VWMlB5ejZxeWdfWnBnbmRieXE4RnZqcUtBc0Z6dndtU0MyZGxCd21UaFJGYncyR3BhbENjMG52b2ZwMVNxbS04MWJ2N21XeVRz?oc=5"
-            },
-            {
-              "titulo": "Huaico bloquea la Carretera Central en San Mateo de Huarochirí: Más de 5 kilómetros de vehículos varados y miles de pasajeros pasan Navidad en la vía",
+              "titulo": "Puno en emergencia por el huaico de San Gabán: 74 muertos, 57 heridos y decenas de desaparecidos tras el deslizamiento en Thiuni",
               "fuente": "Infobae",
-              "fecha_peru": "2026-12-25 10:40",
-              "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPQjd0Ti1aLU82VVoxMXhDTHRFSG5SVnFtbHROV09ldU9VUXpZcF9LcVlac3N3YzJuNHcxZVdSektQcnZTclFES0xJYVRzLXBLOGo5RVc1RlRYZjY1c1FlWGM0Y2JZMzJ5a0ZqWGVzam9meGZ6eDVBUVRYbGNQR0p2Q2JOUWJVMlFPRzIwUlNWZHVCMndtUlNuOXdMcEFHLTJva2ZxakZXYnh4ZWJySkt1b2l3dmt0Skg3WkRhZ1BoVXJZQjBJWDZJUjR6VzBwTlR2VXplWVdLTGtCcFJDQjRwam5mc1JRWUFvazd4M0RKMWtRUEVuWlJPblVRU2FSTndtSUxoR0RCUlVvRXYyWi1ncWFEY3ViVTFP0gGzAkFVX3lxTE5wSEFVSVRNTnAxRFl2dVlRMjg2Z2dRd2hwWHUxRThDcW0yT0hWaFpRVXZib2RCNkxRdkxUQ2lWWDBpSUg5QnFQYUpLQzJRQ1VPaW96OFZFeWQwajU1bS15T1ZsWDNReVRDeS1jVXNZSG5UOXA5SVdLOEltLXlFeFlwWmVvcng5NkZBRks2ZmtaWFpzcVFZd21KTHdHcGFUX1pGYmRWUFNzOEE5MVRveklGYXJ2MFhOcjd5Z1lnT2Q2cGFkQWctX1FsY3pOeTRoTGgwY1BubDViSUh4ZnFzN2FHVlVIM0Y0Y1E1TG5icHV1d2dhY3ZxWE95TURPQTM2ODhTanJjU0FWTWN3dWNBNU9NUkJYOGgyUGZJaS1zOWdNbllUNi02RWs2WWdSNVU2X24yZ3c?oc=5"
+              "fecha_peru": "2026-12-26 08:47",
+              "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaWdGSlNUdEFfUDJRTmhNVFhZRE83Zy1UdlRYRnpUMFpuYzJxVzdtek0yU2NLRUhoZXo5NVhnVEV4U0hvSjFqRXlEekFFTmltc09HUm50Qzc1NURjaklLVWtEQm41eURFdDIwNm1BemdrcW40ZUdoUW8yVjhzR2tHSkdZMFg3eloxSUIxVEVNeHY2dmxZUVFKVmlzcHVtWnJHeEpNSWFfT0oxX2swcnQwN2w2SnBuS0FDWldUSFNzYmN4dGl1cER5NlFFTlQxUXh6eFc0NW1FWERzZmNBcU1BZ3paOXN4aHJpTkRVcHFROE_SAYsCQVVfeXFMUE5GMlJtdkYxTFBfck5TREZEOHJOQzZ1dFN1eGlEajZ3R3V2WVU4bzNtV3BvNFVQSW1McXZjU1NvdGxXZUVVbGVXcHB6MzlsT1ZmN042TzN4OXZDbDhPM2ZwUHVoMXU4NVdZTjhfS0dBX0s1ckhhZWZKQnVQTmJwRjlLQzVKeE9iQjBQbkczendYMEtpWDRuZHJveVE0R3dxOHR5YWxMSVlqTFNQakdxQ01TTVdLUlUyUWhaZlpySkJ2eHpkbG5SOVBnTHNXV0ZMbWFRaVpvRnM3anI4TGdsNnpjTHd3emxCSHlWQ0NzeW83YkNZaUNXVGFxMjd3S1plMzFGMEhad01VelFV?oc=5"
+            },
+            {
+              "titulo": "Emergencia por lluvias en Perú: deslizamiento deja 73 muertos en Puno",
+              "fuente": "teleSUR",
+              "fecha_peru": "2026-12-26 05:31",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRFVWbUEzSEJXN0otRXoya2w1d0VOYVpyeU05NXYxNlhHVHlZaWJfMVlvWjd3S2Radjg4R0RDQ1Fra0tpUDVnTzVORXBCeVd1MFR4Y0VaZ2g5YnVHT1hSbGlKX3JuRDM5dzhVekprSXkzLWxxbktZUHUtNTJrblZoSnZxekVfLUE?oc=5"
+            },
+            {
+              "titulo": "Alud en Perú: hay 73 muertos, 71 heridos y decenas de desaparecidos en Puno",
+              "fuente": "Tendencia de Noticias",
+              "fecha_peru": "2026-12-26 00:12",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd29KM1k0QW1iWFVWOGI4bGVRYnBNa1RXME8tRXE5YXhyR1NOLXBGc0w4MGRRUjFacURkbkN1YkdrMExFUThHMkF1RmZiemFUSjNlVlllNUdxQ0lKNF80elF6TDZ1TmUzWUpzLUFBblFaRjBEQnZrbFk4aUl5UDFWeFNVbnJDdkpab25RNVNLclNDaW52RU1veWE0aWNsY1BJbGh4cXFFd1V2dWZ3cjNRWGlnVEVVOU9SX004?oc=5"
+            },
+            {
+              "titulo": "Huaico en San Gabán eleva a 73 los muertos en Puno",
+              "fuente": "Gaceta Perú TV",
+              "fecha_peru": "2026-12-25 22:46",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdzRpdENuTUNiamlLRF9ZNXc3NVZ5SFY3V3lLVzRYRUQ3SFBtYXMybmZLNEljVWp3M05GWFp2N21fdnpjQlJabjVtaDhFSklWcGRCckRLLURrRTVrdFFmdFVTNXhDQUc5c2hhejBKWnpIUGRNdjdNdHQ3bXBCX0w1YXdTN1BPd1R1ai1qdUFxUkM?oc=5"
+            },
+            {
+              "titulo": "Puno: Ejército y FAP intensifican búsqueda de desaparecidos tras huaico en San Gabán",
+              "fuente": "tvperu.gob.pe",
+              "fecha_peru": "2026-12-25 17:17",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVUVGVDVvZkV2VHRoeGtvWUt0a2tzR0laNTk5QWZEdExtRnhxSGRpdUlqYW8tV1JaRzZqNlZUMVVYRGxCRzZMXzc3cE5fcjRIRFZWQkdIMXpTd0hfRGVoN2FSVXJPNFNGNTNBUnN1VXRjUTNhRDllWnhXRWMxZHBwZmpOcmhzLWd2V1hrX0Vmdk9HX1NJMFRiTUctaFFlMzBITFBhdWhVZmFvU2JhUDh4VlpEZm94dWJJNzhtNHRmeEM?oc=5"
+            },
+            {
+              "titulo": "Huaico en Puno deja 54 muertos: las versiones del MTC y los transportistas sobre la tragedia los enfrentan y dejan más dudas",
+              "fuente": "El Comercio Perú",
+              "fecha_peru": "2026-12-25 17:02",
+              "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMmFrSDFnRG5CZ1Z1bnRseTNhcWt1LWdYX29haUZKY2dCT05ma25kQzV3U1U0UlhZdU00akplVVBERzRfa1BqbEpOdjNKNTNaYXl1WjJReElBYzRVQ2xQTWJnaWhUMkh2S2tfd0VaUWZ0N2lOQmVvSVJsVkF3NGQ2M2xZVlVnOFhGQmF2Ty1YRFVuX1BzQWhjaHM0SEREYmdmS0w1REUxVW5LWmh3LWZRdFBsM0pkeUtTVjNTQWw3amZrVFUxZEhXUHl0UWY2SHhnQ0hPcENNNDJ2cTNfa0p5YzZaelQ4V0NydkVCSlp5VdIBgwJBVV95cUxOZFVXeHZ6M284ZzhtQlhfZ1d1bGZ5Z0ZIek5qR3E2ZDFIZ01SajJlSVhhMDhDaElES1hrbkRwdHNndkZYS29ySjg0bGRCcFN5OWhZRHFBUkNOWjh6Z3ExQmF1TU41TTBuZUVUcV90U3JNdGJqS1VVYVVIejNxbVhYQS0wdTB0NklVeURicmYzTElrMG1uUEJhQm1zSDczZUhMWG9DaDVwbC1sOW5GRkhsbHQxQjd4eTlmNWhFMlRjaXJFeVF3eTJfLVZRZlRxZEJBc1I4MU1QMzM0WkJudTBldmFpUWs3T3VGRE1CSkRoX29mNlZWQnlLX3dVb2NhOFh3VVpJ?oc=5"
+            },
+            {
+              "titulo": "Huaico en el sur de Perú deja 73 muertos y decenas de desaparecidos en la región de Puno",
+              "fuente": "La Prensa Oriente",
+              "fecha_peru": "2026-12-25 16:55",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbkRqSzlfRTJ4Rl9PN19YNGZsOTlxVVoxTjFzbWxfQURpLVlKUzkxU2NyblVBUXhVUlh2V1pHRzRSamFwb2ZwX1VqaVBhdU5XbzNNSGc0My1hdTBFa1ptSEM5dW9UTkgwbGhnS3Z1YzQwWC0xQnAxXzVFUTFsUjY0ZF9tb2E1UjZKSXZQbXZRSU5iQ2IyTEp6ZFJXWGpjN2JXdTJwVlh0TDJpVDIxcTRlT1Q4eFVOQ2NrRmhrT01Hb3R5QTRCQVlsV2xjTjl1X01pb0E?oc=5"
+            },
+            {
+              "titulo": "Tragedia en Puno: huaico en San Gabán deja hasta el momento 72 fallecidos, 57 heridos y 31 desaparecidos",
+              "fuente": "RPP Noticias",
+              "fecha_peru": "2026-12-25 16:07",
+              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMWpMdk16Y2cyRF92RlYtbG9JQlJFZEFDNjF6dU5KT3R1SW9RMW5SSVI5QmZZWnItOEVfYU15MkZRSWFyVmRTRWJqZTg2dDlTTGlZTXp5VUY5d3dibHpydndRMTZNM3o4cHRIWVFIZlJWWVQ4S3lGVDJMSHZpU29qNXBHQlNQU1lHX1NoY01DNnVoZ3BsSEgzQ1RMQlZ6cWtNMTYzcUdoaUxYYlBlbGx2RTV2NjdJUnc3SkFpZjZkd25ZRm50cENkVVJQUnVWNVRSQ3h5cm1PWTBCLVE5VVZ3Tmd0WQ?oc=5"
+            },
+            {
+              "titulo": "Aumentan a 73 los fallecidos por el deslizamiento de tierra en Puno, Perú",
+              "fuente": "El Diario Ecuador",
+              "fecha_peru": "2026-12-25 14:42",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdVFfUXoxb2UtX0ZSeUZ1NGlsMV9XLUd3Rm1RNlNBOEMtZlUzWWhnOXo5VFdoNmRvMVNhOUdTUGpUbDNmeV9RSnVNNzNTYVVwYmZJRk1BS0NkbldnMmpha0FoLWQxdDYwa1lGb0pPVFNUQlI1U3Rrc0RpcTZIU01xNVJuOUNmSG5hYzF6X1RzM01qbUo3ZGpaOTVnZEF6OGJJU3ZMS0ZYTzVlTzlwNE9kQ0NR?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.967,
+          -13.532
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_c5b012a39016",
+        "capa": "noticias",
+        "categoria": "huaico_deslizamiento",
+        "titulo": "Cusco: intensa granizada provocó un gran deslizamiento de residuos sólidos en botadero municipal [VIDEO]",
+        "descripcion": "Reporte de RPP Noticias. Ubicacion aproximada: Cusco.",
+        "fuente": "RPP Noticias",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-26T13:45:23Z",
+        "fecha_peru": "2026-12-26 08:45:23",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWmxmUUROUU9lSF9RNTkzUTY4SkNpdnE3aUtIM2ZiTDBHWk1VTERGd001TUg1RUxGR181T3J0NmdWdGFuZXJQOEVZYjBHSUFOd2M4VncyenR1MGpGMjF0NlZGa3NQZnF2dm5SRjNPLXFRb082RnBkSDZmTFlqMmFINHNSVGFLQ0Q3WkFQTXdQb3J0WGVaaU9WNDVpZ0VjdURSQ2xSNW1UVXR6NWJ1SFZoRjNrMzZZWGdaQU54a0JKZkh5c0JWM0JYckt1VEV1RXlMT2hiRnZ1WDJPZW8?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Cusco",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "RPP Noticias"
+          ],
+          "articulos": [
+            {
+              "titulo": "Cusco: intensa granizada provocó un gran deslizamiento de residuos sólidos en botadero municipal [VIDEO]",
+              "fuente": "RPP Noticias",
+              "fecha_peru": "2026-12-26 08:45",
+              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWmxmUUROUU9lSF9RNTkzUTY4SkNpdnE3aUtIM2ZiTDBHWk1VTERGd001TUg1RUxGR181T3J0NmdWdGFuZXJQOEVZYjBHSUFOd2M4VncyenR1MGpGMjF0NlZGa3NQZnF2dm5SRjNPLXFRb082RnBkSDZmTFlqMmFINHNSVGFLQ0Q3WkFQTXdQb3J0WGVaaU9WNDVpZ0VjdURSQ2xSNW1UVXR6NWJ1SFZoRjNrMzZZWGdaQU54a0JKZkh5c0JWM0JYckt1VEV1RXlMT2hiRnZ1WDJPZW8?oc=5"
             }
           ]
         }
@@ -417,6 +401,53 @@
         "metadata": {
           "alertlevel": "Green",
           "eventtype": "FL"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.537,
+          -16.409
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_f3e1c388efe9",
+        "capa": "noticias",
+        "categoria": "huaico_deslizamiento",
+        "titulo": "Arequipa: Huaico mantiene pasajeros varados en Panamericana Sur",
+        "descripcion": "2 notas agrupadas de 2 medio(s) en Arequipa.",
+        "fuente": "Gaceta Perú TV (+1)",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-26T03:46:42Z",
+        "fecha_peru": "2026-12-25 22:46:42",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWQzUkN1Y3YyT1J5VXNOc3dTUEtBZERwRVJqelVvY015RzRnU3c4WVJCbGhMUVdjLXBUM19CbkNEWVFwTGxXNXVEellsZTBQXy1YenRKLXR4Ty1XZ0NzdzNPR1Y4MlBsWFVoTW5jSHFZRnR2UVBRT2JGTWw4MWYtR0swdGtMYVpoQ0VOYVBvb1ppN0RISVI0M2RBb1pMSW1D?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Arequipa",
+          "total_notas": 2,
+          "total_medios": 2,
+          "medios": [
+            "Gaceta Perú TV",
+            "Infobae"
+          ],
+          "articulos": [
+            {
+              "titulo": "Arequipa: Huaico mantiene pasajeros varados en Panamericana Sur",
+              "fuente": "Gaceta Perú TV",
+              "fecha_peru": "2026-12-25 22:46",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWQzUkN1Y3YyT1J5VXNOc3dTUEtBZERwRVJqelVvY015RzRnU3c4WVJCbGhMUVdjLXBUM19CbkNEWVFwTGxXNXVEellsZTBQXy1YenRKLXR4Ty1XZ0NzdzNPR1Y4MlBsWFVoTW5jSHFZRnR2UVBRT2JGTWw4MWYtR0swdGtMYVpoQ0VOYVBvb1ppN0RISVI0M2RBb1pMSW1D?oc=5"
+            },
+            {
+              "titulo": "Huaico en Arequipa dañó 60 kilómetros de la Panamericana Sur: Autoridades preparan evacuaciones aéreas para afectados",
+              "fuente": "Infobae",
+              "fecha_peru": "2026-12-25 17:16",
+              "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNR2xpVzM0eVNSSWFCZ1FmNWNxSXk3WVN0VFV4SEpHNFRkUFdESElYaUk0M201ZjRFUWM5bFRoZFpoZXJTSVJvaVVQQzBRN1JXMDNEd0tTSGNHREpKQnpoT3ZlYkpsVURJWWE0MjBLMFh6WGw1RzR5UTVxSkFweHdEaDlIZW92Sm45UVI1VGpJa1FNT3F6NXMtQU9KREZwZzYxcTQ1REVXS0NIU1cxNXFPbzRPNGRmTW1IREVBbWlVVzVBVGNOaklhSVd2cTBVcTE3ZVdEUEVYX1Bwc25kd3FPQlkxOURCQnlsblk4OHZn0gGIAkFVX3lxTFAydGUyc0tEN1U2VG9hZWZsb1QwRWtodlh5ZjI2MmU5Y2o0bFVIUGh4R1FRNEpRNlhGcV9ENm5FQmJhZ2VsbEpremVoZXBZMngtZTVtUWZBcHBTa2RFWEtiN0x6a1Q3QllLZXU4MUhWcFl6cENVaUgzUVdPQWNTQXB6TUhyTi1FbnVrOHVuSzUwYS1fX09FRU5xcW9tc3R2YjlZTkprTklyajRKTS1MeDFSYWFMaVNOVlNWRVk4RVpqZHVFVFhER1dKVkprSTNoWTVPYmQ1bEtrU0NxU1FpTWNudmp5ZUhabGtESXA1eVFBRmgzb3N2RUFfTC1RVE9lNGViT0R5VzBLZA?oc=5"
+            }
+          ]
         }
       }
     },
@@ -625,81 +656,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.537,
-          -16.409
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_f3e1c388efe9",
-        "capa": "noticias",
-        "categoria": "huaico_deslizamiento",
-        "titulo": "Huaico en Arequipa dañó 60 kilómetros de la Panamericana Sur: Autoridades preparan evacuaciones aéreas para afectados",
-        "descripcion": "6 notas agrupadas de 6 medio(s) en Arequipa.",
-        "fuente": "Infobae (+5)",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-25T22:16:00Z",
-        "fecha_peru": "2026-12-25 17:16:00",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNR2xpVzM0eVNSSWFCZ1FmNWNxSXk3WVN0VFV4SEpHNFRkUFdESElYaUk0M201ZjRFUWM5bFRoZFpoZXJTSVJvaVVQQzBRN1JXMDNEd0tTSGNHREpKQnpoT3ZlYkpsVURJWWE0MjBLMFh6WGw1RzR5UTVxSkFweHdEaDlIZW92Sm45UVI1VGpJa1FNT3F6NXMtQU9KREZwZzYxcTQ1REVXS0NIU1cxNXFPbzRPNGRmTW1IREVBbWlVVzVBVGNOaklhSVd2cTBVcTE3ZVdEUEVYX1Bwc25kd3FPQlkxOURCQnlsblk4OHZn0gGIAkFVX3lxTFAydGUyc0tEN1U2VG9hZWZsb1QwRWtodlh5ZjI2MmU5Y2o0bFVIUGh4R1FRNEpRNlhGcV9ENm5FQmJhZ2VsbEpremVoZXBZMngtZTVtUWZBcHBTa2RFWEtiN0x6a1Q3QllLZXU4MUhWcFl6cENVaUgzUVdPQWNTQXB6TUhyTi1FbnVrOHVuSzUwYS1fX09FRU5xcW9tc3R2YjlZTkprTklyajRKTS1MeDFSYWFMaVNOVlNWRVk4RVpqZHVFVFhER1dKVkprSTNoWTVPYmQ1bEtrU0NxU1FpTWNudmp5ZUhabGtESXA1eVFBRmgzb3N2RUFfTC1RVE9lNGViT0R5VzBLZA?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Arequipa",
-          "total_notas": 6,
-          "total_medios": 6,
-          "medios": [
-            "Infobae",
-            "Gaceta Perú TV",
-            "RPP Noticias",
-            "Diario Expreso",
-            "tvperu.gob.pe",
-            "Exitosa Noticias"
-          ],
-          "articulos": [
-            {
-              "titulo": "Huaico en Arequipa dañó 60 kilómetros de la Panamericana Sur: Autoridades preparan evacuaciones aéreas para afectados",
-              "fuente": "Infobae",
-              "fecha_peru": "2026-12-25 17:16",
-              "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNR2xpVzM0eVNSSWFCZ1FmNWNxSXk3WVN0VFV4SEpHNFRkUFdESElYaUk0M201ZjRFUWM5bFRoZFpoZXJTSVJvaVVQQzBRN1JXMDNEd0tTSGNHREpKQnpoT3ZlYkpsVURJWWE0MjBLMFh6WGw1RzR5UTVxSkFweHdEaDlIZW92Sm45UVI1VGpJa1FNT3F6NXMtQU9KREZwZzYxcTQ1REVXS0NIU1cxNXFPbzRPNGRmTW1IREVBbWlVVzVBVGNOaklhSVd2cTBVcTE3ZVdEUEVYX1Bwc25kd3FPQlkxOURCQnlsblk4OHZn0gGIAkFVX3lxTFAydGUyc0tEN1U2VG9hZWZsb1QwRWtodlh5ZjI2MmU5Y2o0bFVIUGh4R1FRNEpRNlhGcV9ENm5FQmJhZ2VsbEpremVoZXBZMngtZTVtUWZBcHBTa2RFWEtiN0x6a1Q3QllLZXU4MUhWcFl6cENVaUgzUVdPQWNTQXB6TUhyTi1FbnVrOHVuSzUwYS1fX09FRU5xcW9tc3R2YjlZTkprTklyajRKTS1MeDFSYWFMaVNOVlNWRVk4RVpqZHVFVFhER1dKVkprSTNoWTVPYmQ1bEtrU0NxU1FpTWNudmp5ZUhabGtESXA1eVFBRmgzb3N2RUFfTC1RVE9lNGViT0R5VzBLZA?oc=5"
-            },
-            {
-              "titulo": "Arequipa: Huaico mantiene pasajeros varados en Panamericana Sur",
-              "fuente": "Gaceta Perú TV",
-              "fecha_peru": "2026-12-25 16:54",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWQzUkN1Y3YyT1J5VXNOc3dTUEtBZERwRVJqelVvY015RzRnU3c4WVJCbGhMUVdjLXBUM19CbkNEWVFwTGxXNXVEellsZTBQXy1YenRKLXR4Ty1XZ0NzdzNPR1Y4MlBsWFVoTW5jSHFZRnR2UVBRT2JGTWw4MWYtR0swdGtMYVpoQ0VOYVBvb1ppN0RISVI0M2RBb1pMSW1D?oc=5"
-            },
-            {
-              "titulo": "Arequipa: piden evacuar a pasajeros varados tras huaico en la carretera Panamericana Sur",
-              "fuente": "RPP Noticias",
-              "fecha_peru": "2026-12-25 11:11",
-              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLVdMRDVzTVlXaFFpXzNKdExNQVE5WjdfWUlXNU1ibkpkRXUzSmIyazhtZ2Y3N1VlZFJ4SklYRGV2T2tWd2J6RlpxMTRPZzJzS0Ftc2ZVN1dydUM1c09SU05TNU9HYUVXUHVHclVQUEZlcWI0MVRRYW5NLVR4QXFKRV8xdm5EWTJvdFVwOUFNa0dSRmFYRWtjM3VDYnZFUEVUcjJTaUtsNWp3STFtWmY3cXBLMTRMeWp6MDE0Y29lcnlpT2FVclZiY251bTFmcXh5VHc?oc=5"
-            },
-            {
-              "titulo": "Pasajeros recibieron Navidad en Panamericana Sur por huaico: así marcha situación en Arequipa",
-              "fuente": "Diario Expreso",
-              "fecha_peru": "2026-12-25 10:45",
-              "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPNFJZdmtLZ2hVU3RrRUp5WkxVdlBrZnNFM0Nrc3ZVZlU2dzJteW9RenNUbkdBc250UDB6eUpwZVluYzA4dGp6bm5hQUphLTNJUmhIZUQwMUpVZGVrb08yZHN1cVpweDliaHZYS2luMElTVGpTZzRSNTZzQ19RZjVNMHJvUlFCYkMtdm44RVU0MllFUW9JMWx6czhnODllWEF4MGQtWXNmZnhzbWlGNklNNWhHUnZhdG5Ybnd2cE5uckZtcnNGMzF2YUFmaE5Ub2hMVjlTV2VHeV9fdkN4bXZVaXZEZ0R3T3dOWnpmQk9aQWNBLS00c2tnM01TS0dzSlF3alBKd1J4eDEwTEQ0U1Z5ZTl5Q0l0V2V1Z3lXZlFQbV9LSmdwVkE?oc=5"
-            },
-            {
-              "titulo": "Arequipa: realizan trabajos de limpieza tras huaico en el tramo Atico-Ocoña",
-              "fuente": "tvperu.gob.pe",
-              "fecha_peru": "2026-12-25 10:35",
-              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR2FmOUI3NDdKaXJyb3IxOUtTMlBLZkhuS09IRGlYb0lVczd6QWNoNjhvYjR6TG05VW5kZDFEbjRHUEM5UnZiNkdvZWZ5ZlAtaG51ZFExX0dpbHRTZ2VFV2hNNnNpNTg4NlBlYjU5UDBPZzVqT1I2cnlrd3dmNUxaMkVQS0dPZmh4dUlpTzRwMEg4ZGhueUYtTzVCc1FFRVNYZHhNSjQzM21XMXdkRXByU3d4YjZUVVVlanJ0aw?oc=5"
-            },
-            {
-              "titulo": "Huaico bloquea la Panamericana Sur en el tramo Atico-Ocoña, Arequipa: pasajeros y conductores recibieron la Navidad a la deriva",
-              "fuente": "Exitosa Noticias",
-              "fecha_peru": "2026-12-25 09:23",
-              "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSzQxT3RPSUVKVExYNURUbVRSSkFfZDM1dXRrUVFxMlZTY0ZrMVNhLVhlUVk3eXlZVUMzaWFSQ05VYXUtTXZjaFhhcFd4eHdyZGE1cTdqUW1HYURhOU41d1Rvc1AtOGt5SzJQMUdaekROeHZHMF9NRlNTNkRucG9xNkwxN00yVGh2Q3JESEE0WGFYT2V1UzNudG1JaW81aTU0MmFTUDRVY19yRnBuNWJjaTdPYXdUS1p1anA1RUR1UEZMdk00U3Nza3dRckpCRTEwb3ZRS1VWZ2c0bHhlcURIR1p6ZEtSa2FTaWFvV1ZCOA?oc=5"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -78.69,
           -5.76
         ]
@@ -762,36 +718,6 @@
               "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPTURUejlCRi1fWVlwNlZOb1lpZmdPbkFhUHhIeUdqdmxWLXU2LTZjWTkwUDc1TjN5VFM3LTB2Vmhkc0UybGlIbHBiSXVzYURMbjIzclEwY0JfOTIwei1odEp0TDFWejhpVTlnbjZSMkZjTG9iUmZtOVlsRnk0MHp5QTJJWVFWV3RqM0ZWeG4zZGpUVUxCSmhxaV9qWm1ZQ1RrYXQ3WnpLUEJqR3RqTHNZWVYxUWpwRGRxZ2hPM09URjFLNnR3dk56bkRtWVZtdHExQVZWelJraDd3aWhNSHBZUDZjRndFVVQ4QWVhaUdRYV9yUTVhekN5NGU4UFd6X3B1eEk4MNIBnwJBVV95cUxQWXNLemJZNzFreVFFa25NV0RZYTNsQTN1SFF0NlJNbTFORVBJWUUyOXliamVhbGx5amFVdDNBREFjYjBEOGtOY0pOZnJnSEFfRVlqckNuX0Q0eldXNlA4em1pVEdLVEFIV0hwbHdVUWVHbG83ajhFcHZVWFloUjAtRlUyOHBiTnk3MlE4U2dQWWpiWFRfRzhDZFRUQU5CZG9vakhNRDdqQzFlblotUEktaTdvUWJOSDNYeTk2eWxTQkluWUpoQm1RMGtmZzBUaWlRekQ5eFZIZ21NT3AyeUt2SExVZzdTMnBFUlE1aldVdHdGN0NpdmszelEzUGZ3c1hTRWh1cmxLMGprcm5tUUhZa2Jyb0FYSTdjeUh1Q2ZhYw?oc=5"
             }
           ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -70.71,
-          -17.5
-        ]
-      },
-      "properties": {
-        "id": "igp_2026-0889",
-        "capa": "oficial",
-        "categoria": "sismo",
-        "titulo": "Sismo M3.5 - 14 km al NE de Locumba, Jorge Basadre - Tacna",
-        "descripcion": "Magnitud 3.5 | Profundidad 18 km | 14 km al NE de Locumba, Jorge Basadre - Tacna | Intensidad: II-III Locumba",
-        "fuente": "IGP (CENSIS)",
-        "confiabilidad": "alta",
-        "severidad": "baja",
-        "fecha_utc": "2026-12-25T15:55:59Z",
-        "fecha_peru": "2026-12-25 10:55:59",
-        "url": "https://www.igp.gob.pe/servicios/api-acelerometrica/ran/file/20260889_20261225_155559.pdf",
-        "ubicacion_aproximada": false,
-        "metadata": {
-          "codigo": "2026-0889",
-          "magnitud": 3.5,
-          "profundidad_km": 18,
-          "intensidad": "II-III Locumba"
         }
       }
     }
