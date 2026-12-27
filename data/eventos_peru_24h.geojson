@@ -1,12 +1,152 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "actualizado_utc": "2026-12-27T16:28:32Z",
-    "actualizado_peru": "2026-12-27 11:28:32",
+    "actualizado_utc": "2026-12-27T20:55:25Z",
+    "actualizado_peru": "2026-12-27 15:55:25",
     "ventana_horas": 24,
-    "total": 19
+    "total": 18
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.021,
+          -15.84
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_b9ed08154447",
+        "capa": "noticias",
+        "categoria": "huaico_deslizamiento",
+        "titulo": "Tragedia en Perú: ascienden a 79 los muertos por el alud en Puno y reabren la ruta Interoceánica con restricciones",
+        "descripcion": "4 notas agrupadas de 3 medio(s) en Puno.",
+        "fuente": "La 97.1 Radio Tucumán (+3)",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-27T20:41:00Z",
+        "fecha_peru": "2026-12-27 15:41:00",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNGVSN2ljRVVkYVB1ci1pdlVVVk5WSGg5cWEzLTNfWVFGMXBlNlp2dk15U3V0YkNzbHpCOFZWTkdqSUVLcFcyNUdjSDJFS1lnYks4UGlqc1ZqeF9qWk9vNGFvRUdjNGhsWHEyVm9sU1hlWUtLNlEwd3h1NC1rbnJOYVltbjhPUDhGWk9WMFl0OEU2b0daelgtVHNlUEhjS0U2OXdRR2VZVFplVXRpZ1JBMURVWVZMQTVuVzE1OXc4Zll0R1F3TjFRVkZkdTBpSERBVmoxMlFlbTI1SVdTbVE2WXplekVkSGc?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Puno",
+          "total_notas": 4,
+          "total_medios": 3,
+          "medios": [
+            "La 97.1 Radio Tucumán",
+            "Infobae",
+            "Facebook"
+          ],
+          "articulos": [
+            {
+              "titulo": "Tragedia en Perú: ascienden a 79 los muertos por el alud en Puno y reabren la ruta Interoceánica con restricciones",
+              "fuente": "La 97.1 Radio Tucumán",
+              "fecha_peru": "2026-12-27 15:41",
+              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNGVSN2ljRVVkYVB1ci1pdlVVVk5WSGg5cWEzLTNfWVFGMXBlNlp2dk15U3V0YkNzbHpCOFZWTkdqSUVLcFcyNUdjSDJFS1lnYks4UGlqc1ZqeF9qWk9vNGFvRUdjNGhsWHEyVm9sU1hlWUtLNlEwd3h1NC1rbnJOYVltbjhPUDhGWk9WMFl0OEU2b0daelgtVHNlUEhjS0U2OXdRR2VZVFplVXRpZ1JBMURVWVZMQTVuVzE1OXc4Zll0R1F3TjFRVkZkdTBpSERBVmoxMlFlbTI1SVdTbVE2WXplekVkSGc?oc=5"
+            },
+            {
+              "titulo": "Puno: Se elevan a 79 los muertos por huaico en San Gabán, mientras reabren parcialmente la Interoceánica",
+              "fuente": "Infobae",
+              "fecha_peru": "2026-12-27 14:50",
+              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMzJGbEVqS2ZpbXU0aU9CdUFwMmh3Mmo4aEhrVGFKM0N2NEs5bVQ0U1g2dWxkbmdNLUpORTFhR3FrT0JfNGktd01aVVlsUDBFUGROMFBsVXUwV0ZHUnRBVjJRb1k5Ql81Vlh3Y0JoU3I4UE9OaGZkWjhyM2JDX3BvckFKZzQ5Mi1BSTljN1hQNUNpRE42UVNrN0ZDN0ZzNm05a3ZfXy1ld1o4WDhCLUF1LUt0Ql8zb1Q2VHFjZDhYOFkycUkwMkRRY0d6OUFBZ3A0X204Y1VPLXdTN0HSAfYBQVVfeXFMTUFKcThqajR0aGFyRDRrZmt3WGJnWlR0TlVyTklxTEljcmhzTmY3enhnZzJjakFMSE1weHNfVWFIUkhwU29BbHhoSjdtNDMya19LT2xiVjYwQWpIV25EejQwb2VrWXlEcjRYU2Y1b1B2VzFtRTIwQkZ6QUREZUlOWjJROXFIU1g1MmM3bXVIRTQ4TGVkcmh4SlEyVVNxMWRlWWFveFo4a1o2NzVnd3ctcXFBQVQyWlU2ZHFYUnN5Rm15Y2RIY1Q0UWRGWU9Ma2lGV2V0NFJrYmJiZW12VVNnbmhicHdacndybFc0cVV3dUdxcVVrNDVB?oc=5"
+            },
+            {
+              "titulo": "🔴🔵 #ExitosaPerú🇵🇪🇵🇪 | A 79 se incrementó el número de víctimas mortales tras el huaico en San Gabán, en la región Puno. Además, alrededor de las 12:30 p.m. se logró habilitar el pase de vehículos en la carretera Interoceánica. Las autoridades han determinado habilitarla de 6:00 a.m. a 6:00 p.m.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe",
+              "fuente": "Facebook",
+              "fecha_peru": "2026-12-27 14:04",
+              "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZV9QTW1WcUFTQWFRX19VZGJJNExHZE5PTTJ2dnhnQW5vTm5TdFdfTWRqdHItc0tfM2pROTMxM0FxMkdfTndBWmtqNkZ2eG52SHg0d2dfendGbWx6dTRmcF9WMGhVNlFXOElvUGZCMUdWWVMtY3J0aUp5ZWRvdmpzb2haT2lzQUhkMHVjRzBLdHRNbUJEV2c2UVp3ZDRjOXFJU1JaMGUtbFBYWmN2eUlaSS1ZMFVsSHB6S2RNSGVBOFBFOXloQXh3WWN5NmtjVUdrVmVnQ3dTZ3Fuclh4VVJ5NzhKM1VTbVQ4ZmstQ3o0RDhpWXk3YTZz?oc=5"
+            },
+            {
+              "titulo": "Ecuador sufre un deslave que deja más de 17 muertos y recuerda la tragedia de Puno, donde un huaico que deja 74 fallecidos",
+              "fuente": "Infobae",
+              "fecha_peru": "2026-12-26 20:22",
+              "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSlFfQUVuczM1alRuUUVacC1udkk4OG1fRmotZ25ncUpvVG80REdZdGxDdDM4Yl9Hbzk3RG9hVEszRkpEeXJQTUVCZDRlYl9lbWNfMUtvU2d1bWtWNERnOHZQNUNTRHgyZlhiaUN3M2JQRXl0bm9CbG1uVXdrRnVGbWlyRUFPUFVuRVZBNHZhSjZyZE1FZWUydkZpT0E2Z3RPaHF2LXZIb3lBbzRMcVotUnVpSmZTMlFsUW81WFZKTHp3TVUwZGVkUWxxSFd6WllXZkpJei1tVFpSRDNOUGtBaEhzbDJHMGdiOUwxSlNvQUJOQTRw0gGPAkFVX3lxTE02c3J4LVZKS1hsTFJiX2V0VjdnZzJsaXVOWThHQjRlWk1TSXNqcFBYNjUwS3pjZTFHeDdpSl91Mkg5d19wNmIybUs4TWxaTHdQWjAzdkMyVXozV1hWcG50MlpHZVB5QkpaVzdVY3l5eVRlVjhMZ2Q0OXkyVFJIdHc0em0wTjhPZnFqOVhGd3NuSlpQT3owU2VaVkpjeUgzMzBQd09fU1Q2anV6TW5CZ0ZtZnJ3empNVml0c0ZUNEF0U3VHYURtdjFZOGZxRUJjZ2dFMTRFNkZ0eFRBNW1YQ0F2WU9hb0cwTVJYeG4yM3VLMGhUS1ZyZFBQWlBDQUwybmxpd1pCZVIxVDlMUmJjMTA?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.425,
+          -14.068
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_8dd6cdecbf6e",
+        "capa": "noticias",
+        "categoria": "huaico_deslizamiento",
+        "titulo": "🔴🔵🚨 #LOÚLTIMO | Según información recopilada por Exitosa, la cifra de víctimas mortales del huaico ocurrido en el distrito de San Gabán, provincia de Carabaya, en Puno, continúa en aumento. Este domingo 27 de diciembre, se informó que el número de fallecidos se elevó a 79.\n\n🌐Más información en: https://www.exitosanoticias.pe",
+        "descripcion": "Reporte de Facebook. Ubicacion aproximada: Carabaya.",
+        "fuente": "Facebook",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-27T19:01:30Z",
+        "fecha_peru": "2026-12-27 14:01:30",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQelNPbmFfSGllQlJKOUd5YkwydzAzdWd3MjJFWHlPNkhGX19PdTJLSEViUnp0U2xnaHlhdmVuQXRzME5WU3BtakYxMF92a2ctRHRyZ3B6djM1QWZYemJsdXpuMjBaak5vbHdqWHdpQVVWU2Jad3owcjBBaUl0WkhpRFQ1YVNiTVl0cENvRmk5eVIzQUZjVGRpSzF2QVZFTGxpN2tGZ2FFRFJDLXJwT0preU8xTEk1Vmp4ZWdyYmxyOVZLNWZQaTVBVTlRam9RS3psX2hDMDc4N0RiX2NhU1Y0MUE4b25nUlVCT214R0F1TVoycVM5NmZsWWpB?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Carabaya",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "Facebook"
+          ],
+          "articulos": [
+            {
+              "titulo": "🔴🔵🚨 #LOÚLTIMO | Según información recopilada por Exitosa, la cifra de víctimas mortales del huaico ocurrido en el distrito de San Gabán, provincia de Carabaya, en Puno, continúa en aumento. Este domingo 27 de diciembre, se informó que el número de fallecidos se elevó a 79.\n\n🌐Más información en: https://www.exitosanoticias.pe",
+              "fuente": "Facebook",
+              "fecha_peru": "2026-12-27 14:01",
+              "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQelNPbmFfSGllQlJKOUd5YkwydzAzdWd3MjJFWHlPNkhGX19PdTJLSEViUnp0U2xnaHlhdmVuQXRzME5WU3BtakYxMF92a2ctRHRyZ3B6djM1QWZYemJsdXpuMjBaak5vbHdqWHdpQVVWU2Jad3owcjBBaUl0WkhpRFQ1YVNiTVl0cENvRmk5eVIzQUZjVGRpSzF2QVZFTGxpN2tGZ2FFRFJDLXJwT0preU8xTEk1Vmp4ZWdyYmxyOVZLNWZQaTVBVTlRam9RS3psX2hDMDc4N0RiX2NhU1Y0MUE4b25nUlVCT214R0F1TVoycVM5NmZsWWpB?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.976,
+          -12.786
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_e97ff3c707aa",
+        "capa": "noticias",
+        "categoria": "huaico_deslizamiento",
+        "titulo": "Exitosa Noticias. . 🔴🔵 #ExitosaPerú🇵🇪🇵🇪 | Han pasado días de la tragedia ocurrida en Ascensión tras el deslizamiento del cerro Aparinacu, en el centro poblado de Quinta Boliviana, en Huancavelica, que dejó como saldo 25 fallecidos. Posteriormente al rescate de las víctimas, la presidenta Keiko Fujimori llegó a la zona acompañada de los ministros de Vivienda, Mauricio Arnillas, y de Desarrollo e Inclusión Social, Martha Moyano. La mandataria lamentó lo sucedido y aseguró que las 87 familias afectadas recibirán bonos.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe",
+        "descripcion": "Reporte de Facebook. Ubicacion aproximada: Huancavelica.",
+        "fuente": "Facebook",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-27T18:56:20Z",
+        "fecha_peru": "2026-12-27 13:56:20",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZ18wZmx4ZG1LQWREbGpzUHI2RWRCRndZdFVZUVQ4aC02OFlQT3E0aWtucmVOOGJ6OGZVSkZrUEdIbFBkZF83VFJwQUNPRHJaSnlXMURhXzhRN1FxNVpyYWotQktyaUhqNWpVNDdnZjdNMTV4SUVxaXdmZDFySWNrczZxN3pIbXVzUlZhaEh1cVlfOHUzSG8yY2Q2VEdmMloway01Q1AwMFZYeTVhNXpNTHp0NzItMjRTVFhrT1Bqc2x5eFZVU0d4QWZyeFZvYzQ5VTR4OGxZMXZFVU0tR1NoaWZ1dmt1NVZSU2ZEVXAxcWVaU1U?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Huancavelica",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "Facebook"
+          ],
+          "articulos": [
+            {
+              "titulo": "Exitosa Noticias. . 🔴🔵 #ExitosaPerú🇵🇪🇵🇪 | Han pasado días de la tragedia ocurrida en Ascensión tras el deslizamiento del cerro Aparinacu, en el centro poblado de Quinta Boliviana, en Huancavelica, que dejó como saldo 25 fallecidos. Posteriormente al rescate de las víctimas, la presidenta Keiko Fujimori llegó a la zona acompañada de los ministros de Vivienda, Mauricio Arnillas, y de Desarrollo e Inclusión Social, Martha Moyano. La mandataria lamentó lo sucedido y aseguró que las 87 familias afectadas recibirán bonos.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe",
+              "fuente": "Facebook",
+              "fecha_peru": "2026-12-27 13:56",
+              "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZ18wZmx4ZG1LQWREbGpzUHI2RWRCRndZdFVZUVQ4aC02OFlQT3E0aWtucmVOOGJ6OGZVSkZrUEdIbFBkZF83VFJwQUNPRHJaSnlXMURhXzhRN1FxNVpyYWotQktyaUhqNWpVNDdnZjdNMTV4SUVxaXdmZDFySWNrczZxN3pIbXVzUlZhaEh1cVlfOHUzSG8yY2Q2VEdmMloway01Q1AwMFZYeTVhNXpNTHp0NzItMjRTVFhrT1Bqc2x5eFZVU0d4QWZyeFZvYzQ5VTR4OGxZMXZFVU0tR1NoaWZ1dmt1NVZSU2ZEVXAxcWVaU1U?oc=5"
+            }
+          ]
+        }
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -25,13 +165,144 @@
         "fuente": "GDACS",
         "confiabilidad": "alta",
         "severidad": "baja",
-        "fecha_utc": "2026-12-27T15:32:05Z",
-        "fecha_peru": "2026-12-27 10:32:05",
+        "fecha_utc": "2026-12-27T18:32:05Z",
+        "fecha_peru": "2026-12-27 13:32:05",
         "url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
         "ubicacion_aproximada": false,
         "metadata": {
           "alertlevel": "Green",
           "eventtype": "FL"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.043,
+          -12.046
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_2e97affcad9c",
+        "capa": "noticias",
+        "categoria": "sismo",
+        "titulo": "Terremoto moderado mag. 4.0 - Northern Peru, Sunday 27 Dec 2026 a las 13:25 (Hora Lima)",
+        "descripcion": "3 notas agrupadas de 3 medio(s) en Lima.",
+        "fuente": "Volcano Discovery (+2)",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-27T18:25:51Z",
+        "fecha_peru": "2026-12-27 13:25:51",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYVlBUzVsWldDV09zUGQwMnlWX0NlQk5iY01oeVJab2ZjU25jODkzVWtScE9SVkgwcmQ4Tnh2NEZ6Q2J0LUFDR3NSNmMwaGFScWdMRTJPQkhwaDJrWVkzb0pCbVlWTEZCSXNqTzNITldJS2t3bTNxdFFxWldodUlnT0tUUDM4U19oQ0Ftdjl6TGNpbzJfeE9VT2ZoLU5xNjFNWXAwTWVJc2JYQQ?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Lima",
+          "total_notas": 3,
+          "total_medios": 3,
+          "medios": [
+            "Volcano Discovery",
+            "Facebook",
+            "RPP Noticias"
+          ],
+          "articulos": [
+            {
+              "titulo": "Terremoto moderado mag. 4.0 - Northern Peru, Sunday 27 Dec 2026 a las 13:25 (Hora Lima)",
+              "fuente": "Volcano Discovery",
+              "fecha_peru": "2026-12-27 13:25",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYVlBUzVsWldDV09zUGQwMnlWX0NlQk5iY01oeVJab2ZjU25jODkzVWtScE9SVkgwcmQ4Tnh2NEZ6Q2J0LUFDR3NSNmMwaGFScWdMRTJPQkhwaDJrWVkzb0pCbVlWTEZCSXNqTzNITldJS2t3bTNxdFFxWldodUlnT0tUUDM4U19oQ0Ftdjl6TGNpbzJfeE9VT2ZoLU5xNjFNWXAwTWVJc2JYQQ?oc=5"
+            },
+            {
+              "titulo": "🔴🔵TEMBLOR se registra en Lima, HOY, domingo 27 de diciembre: conoce la magnitud y epicentro, según el IGP🚨⬇",
+              "fuente": "Facebook",
+              "fecha_peru": "2026-12-27 11:56",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUEZBaE5HNVRrS2k3UGVOUVpRTlRTZmRhOGh0OTlGVVptUmV3Yl8zTmY0MzRqRFJpX3NKbnkyUFU4djhGZDlORG13dHduZE15dWNTYm5PaFlwLXJoaW5YemJIWjY1THprUHNvUlpnbjYxTzMwcVBERUZRVGN4UXJpc2Yzcks5ZHhQY21JV3ZldWh5d2VPV3FaZUhoSHVrNXB2aVVIbGkxa0Izc003QTFFLUY5UnhldW5ZU1lOVDZiX2ljcElfSjNNMDNHU2pQNEI3bWkxdEJpTllPZTlMdEE?oc=5"
+            },
+            {
+              "titulo": "Un sismo de magnitud 3.6 remeció Lima esta mañana",
+              "fuente": "RPP Noticias",
+              "fecha_peru": "2026-12-27 07:14",
+              "url": "https://rpp.pe/lima/actualidad/un-sismo-de-magnitud-36-remecio-lima-esta-manana-noticia-1724547"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.71,
+          -4.54
+        ]
+      },
+      "properties": {
+        "id": "igp_2026-0895",
+        "capa": "oficial",
+        "categoria": "sismo",
+        "titulo": "Sismo M4 - 19 km al E de Santa María de Nieva, Condorcanqui - Amazonas",
+        "descripcion": "Magnitud 4 | Profundidad 20 km | 19 km al E de Santa María de Nieva, Condorcanqui - Amazonas | Intensidad: II Santa María de Nieva",
+        "fuente": "IGP (CENSIS)",
+        "confiabilidad": "alta",
+        "severidad": "baja",
+        "fecha_utc": "2026-12-27T18:25:47Z",
+        "fecha_peru": "2026-12-27 13:25:47",
+        "url": "https://www.igp.gob.pe/servicios/api-acelerometrica/ran/file/20260895_20261227_182547.pdf",
+        "ubicacion_aproximada": false,
+        "metadata": {
+          "codigo": "2026-0895",
+          "magnitud": 4.0,
+          "profundidad_km": 20,
+          "intensidad": "II Santa María de Nieva"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.029,
+          -8.112
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_dc70ce61265d",
+        "capa": "noticias",
+        "categoria": "huaico_deslizamiento",
+        "titulo": "“Todo hemos perdido”:  varias familias afectadas tras activación de la quebrada El Oso en el distrito de Chicama",
+        "descripcion": "2 notas agrupadas de 2 medio(s) en La Libertad.",
+        "fuente": "RPP Noticias (+1)",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-27T16:37:04Z",
+        "fecha_peru": "2026-12-27 11:37:04",
+        "url": "https://rpp.pe/peru/la-libertad/todo-hemos-perdido-varias-familias-afectadas-tras-activacion-de-la-quebrada-el-oso-en-la-libertad-noticia-1724568",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "La Libertad",
+          "total_notas": 2,
+          "total_medios": 2,
+          "medios": [
+            "RPP Noticias",
+            "Perú 21"
+          ],
+          "articulos": [
+            {
+              "titulo": "“Todo hemos perdido”:  varias familias afectadas tras activación de la quebrada El Oso en el distrito de Chicama",
+              "fuente": "RPP Noticias",
+              "fecha_peru": "2026-12-27 11:37",
+              "url": "https://rpp.pe/peru/la-libertad/todo-hemos-perdido-varias-familias-afectadas-tras-activacion-de-la-quebrada-el-oso-en-la-libertad-noticia-1724568"
+            },
+            {
+              "titulo": "Emergencia en La Libertad: Desborde de quebrada El Oso inunda Chicama y Chiclín",
+              "fuente": "Perú 21",
+              "fecha_peru": "2026-12-27 08:38",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc2k4dExDRzB5LTFXTjhSMk03RnV6bFN0UGg1eVI1bFNkODludV90SkJudGdHSnlzNktWS1A4NGhOV0VsMGJsVnpRMndLRjdsSlFqQ0ZKckwzOGFOS3RKQ3RtYmxBU21RejIyWVF6OFpwamdiOHFvSEplbVdNUFdSY0M0QllfQ0ZFalVYaXVZZ0xlUERObTd5bHJJVGduTHF2?oc=5"
+            }
+          ]
         }
       }
     },
@@ -49,8 +320,8 @@
         "capa": "noticias",
         "categoria": "inundacion",
         "titulo": "El desborde del río Piura afectó a 120 familias y anegó al menos 40 viviendas en Tambogrande",
-        "descripcion": "3 notas agrupadas de 3 medio(s) en Piura.",
-        "fuente": "Infobae (+2)",
+        "descripcion": "Reporte de Infobae. Ubicacion aproximada: Piura.",
+        "fuente": "Infobae",
         "confiabilidad": "por_verificar",
         "severidad": "media",
         "fecha_utc": "2026-12-27T14:48:00Z",
@@ -59,12 +330,10 @@
         "ubicacion_aproximada": true,
         "metadata": {
           "lugar_detectado": "Piura",
-          "total_notas": 3,
-          "total_medios": 3,
+          "total_notas": 1,
+          "total_medios": 1,
           "medios": [
-            "Infobae",
-            "RPP Noticias",
-            "Diario Expreso"
+            "Infobae"
           ],
           "articulos": [
             {
@@ -72,18 +341,6 @@
               "fuente": "Infobae",
               "fecha_peru": "2026-12-27 09:48",
               "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMnNGVzdXaFlpcE5ZdkRkRWl5UktQbnpaZW9tVngydDc0MElPdzBZNE5YVFJUcUQ1My1RQl9CQVRyTEdmdm4wZmFDektSbUFTbmtLRXdaVU81dFNuWlNqSktUeGJScmhfd3VvMllQcmttdFFsb1ZtNmFGMllTVTVFdGF5RTFtSGtqSEdnelI5SVIxMGxvc3hULXhmNUhjRHBRell1NkhyWDdCTmgyMy1ndTRUeU8yZks0SHUxX25DaWdsUEtFcEVFZm1KQVlUQdIB6AFBVV95cUxOdW9tWi1BMDlXMndqS0poUFRJN21TcWRWdGtCMHl0UF9vbFhxUnlyLU9UaXNWbjZETWF5SmtsTFVtV3BhTHlPZk05SVphOEVQME5vWUlsQm5TTS1NZEI4LUMyWi1zNnpxWWt2Q25PSDh5elhNOE9XUlhPUzNVN1JWeDhxWUdVS0dmN0lCQjN6VlZZVjJ6UTh2ajd4MnppRGZ3SE9DeTJfSFBxX3pXMzB2VUVQaHFvQlF3S3JNYVp2NEtHNGxzN0pjbDdqUGFxV0dlQjhPZHkwaUNKSEhDZE4zbHRfNUpLOVVK?oc=5"
-            },
-            {
-              "titulo": "Senamhi prevé que el río Piura alcanzará esta noche un caudal máximo de 1700 m³/s",
-              "fuente": "RPP Noticias",
-              "fecha_peru": "2026-12-26 17:22",
-              "url": "https://rpp.pe/peru/actualidad/senamhi-preve-que-el-rio-piura-alcanzara-un-caudal-maximo-de-1700-m3-s-noticia-1724493"
-            },
-            {
-              "titulo": "Piura: desborde del río inunda viviendas en Tambogrande y obliga a vecinos a pasar la noche en la calle",
-              "fuente": "Diario Expreso",
-              "fecha_peru": "2026-12-26 12:04",
-              "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNRXpfYVhiSDdrR1dnYy1oSDF6N3Z6X1lTN0lmM3Vwa2tRcVVjNmM3MGVNZUFaWUkxVVlVbXFuN1VyZVQ0VURwNWFqckkxTFN6NTUzWlp3a1lhbW5PcnVhNS10MnNtd2VpdWtNSjNnbzJ6NWVoYWNVa3RrNWtEcnlPUVgzTDlFeV9aWUhjcklQNkY2WW9HZXhUeGk4ZU1BQ2xqcWxEUFZjX1JEVjMzeC1mZ3NGS0lMMTlVOG9BalViOXR5YWtESFA1NDRJQXZCajEwd2Jsc19vNXE4dHZpUnoyWXVMa3laTzlUMXpCSEEwQjA0TXMwRkxOdGVDa2V3ZTNNclJMc3hPaGRYakxfeFhHbXFOY2h1ZWVmUENXbVVaVGd5ZVhzNXc?oc=5"
             }
           ]
         }
@@ -103,8 +360,8 @@
         "capa": "noticias",
         "categoria": "huaico_deslizamiento",
         "titulo": "\"Acabo de vivir EL PEOR DÍA DE MI VIDA\": El dramático relato de un sobreviviente al huaico en Arequipa",
-        "descripcion": "3 notas agrupadas de 2 medio(s) en Arequipa.",
-        "fuente": "Perú 21 (+2)",
+        "descripcion": "2 notas agrupadas de 2 medio(s) en Arequipa.",
+        "fuente": "Perú 21 (+1)",
         "confiabilidad": "por_verificar",
         "severidad": "media",
         "fecha_utc": "2026-12-27T14:18:13Z",
@@ -113,7 +370,7 @@
         "ubicacion_aproximada": true,
         "metadata": {
           "lugar_detectado": "Arequipa",
-          "total_notas": 3,
+          "total_notas": 2,
           "total_medios": 2,
           "medios": [
             "Perú 21",
@@ -131,92 +388,6 @@
               "fuente": "Latina Noticias",
               "fecha_peru": "2026-12-26 16:43",
               "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ3FQUEJkTEdSRjZiSXRDTnMwbVc4SURqVndQZWFlSjFjTTdBSXZSWmZMdF9NOTMyVHdnV3VxUmhoTFhqYWJPR2oxaW5PTS1GNEFVRW14OTZkU0IteXZSaTRXbnptTU9nM1RZLUNKeVY2bGs1eUdVVnA1Yk9ObHpjSFRCYUN2OUxCQmlTRnQ5RVZHWGVrXzRhWkl0OUVuU040Mmp3ZmZBaWVlRmxncG84ZDZ2MDhKUzN3NWZOMEFHcmIzMnp6dWdPYnZPSC1vSjQ?oc=5"
-            },
-            {
-              "titulo": "Arequipa: suspenden traslado de pasajeros varados por huaico en la Panamericana Sur debido a mal tiempo | VIDEO",
-              "fuente": "Latina Noticias",
-              "fecha_peru": "2026-12-26 12:59",
-              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOU2RrSXVCYWotVFg3Uml0X3ZrcGpwaG9kV1hwNU5yU1J0WmNkLUVzRkVkZHFaSmg4T0c5WWpnR1VYdzlONXV1UkctZXF0NXN6VzNseVpBYzYxeDVINmEyV1pvbWgzeXh2YzUtcExUMGpxcVRVeUdaZDZVVTliLWJocW5EZEtiNmRpYWNtdWdTU1BsZVpuOTJ6MXphTXZseFM2TjBGTDdtMlZNcjhsdkRycDdpVS03UVJRV1lzRk1xcmlMUjRsck9nT05B?oc=5"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -79.029,
-          -8.112
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_dc70ce61265d",
-        "capa": "noticias",
-        "categoria": "huaico_deslizamiento",
-        "titulo": "Emergencia en La Libertad: Desborde de quebrada El Oso inunda Chicama y Chiclín",
-        "descripcion": "Reporte de Perú 21. Ubicacion aproximada: La Libertad.",
-        "fuente": "Perú 21",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-27T13:38:26Z",
-        "fecha_peru": "2026-12-27 08:38:26",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc2k4dExDRzB5LTFXTjhSMk03RnV6bFN0UGg1eVI1bFNkODludV90SkJudGdHSnlzNktWS1A4NGhOV0VsMGJsVnpRMndLRjdsSlFqQ0ZKckwzOGFOS3RKQ3RtYmxBU21RejIyWVF6OFpwamdiOHFvSEplbVdNUFdSY0M0QllfQ0ZFalVYaXVZZ0xlUERObTd5bHJJVGduTHF2?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "La Libertad",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "Perú 21"
-          ],
-          "articulos": [
-            {
-              "titulo": "Emergencia en La Libertad: Desborde de quebrada El Oso inunda Chicama y Chiclín",
-              "fuente": "Perú 21",
-              "fecha_peru": "2026-12-27 08:38",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc2k4dExDRzB5LTFXTjhSMk03RnV6bFN0UGg1eVI1bFNkODludV90SkJudGdHSnlzNktWS1A4NGhOV0VsMGJsVnpRMndLRjdsSlFqQ0ZKckwzOGFOS3RKQ3RtYmxBU21RejIyWVF6OFpwamdiOHFvSEplbVdNUFdSY0M0QllfQ0ZFalVYaXVZZ0xlUERObTd5bHJJVGduTHF2?oc=5"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -77.043,
-          -12.046
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_2e97affcad9c",
-        "capa": "noticias",
-        "categoria": "sismo",
-        "titulo": "Un sismo de magnitud 3.6 remeció Lima esta mañana",
-        "descripcion": "Reporte de RPP Noticias. Ubicacion aproximada: Lima.",
-        "fuente": "RPP Noticias",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-27T12:14:47Z",
-        "fecha_peru": "2026-12-27 07:14:47",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQnRMVjVEc1BXQW9qVE95bG9ya05qT21sMUQwTzJhT0s3ZUlpb1U5d3YwbW1qOTZ2ZTIySnFKYmJaaENwX3g3eTNzYWR0endNWUFJN2N5ZHBwNThwcG1ENHJPQjIydHZtUUlIcXp4LWhteVJoazl1Q3lza1c0cjNtbmwzZ2dxMVRoUl9STk51R2ZvTmcwTXF2Y2tXbw?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Lima",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "RPP Noticias"
-          ],
-          "articulos": [
-            {
-              "titulo": "Un sismo de magnitud 3.6 remeció Lima esta mañana",
-              "fuente": "RPP Noticias",
-              "fecha_peru": "2026-12-27 07:14",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQnRMVjVEc1BXQW9qVE95bG9ya05qT21sMUQwTzJhT0s3ZUlpb1U5d3YwbW1qOTZ2ZTIySnFKYmJaaENwX3g3eTNzYWR0endNWUFJN2N5ZHBwNThwcG1ENHJPQjIydHZtUUlIcXp4LWhteVJoazl1Q3lza1c0cjNtbmwzZ2dxMVRoUl9STk51R2ZvTmcwTXF2Y2tXbw?oc=5"
             }
           ]
         }
@@ -285,43 +456,36 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -70.021,
-          -15.84
+          -70.246,
+          -18.006
         ]
       },
       "properties": {
-        "id": "newsgrp_b9ed08154447",
+        "id": "newsgrp_73007cc7d929",
         "capa": "noticias",
         "categoria": "huaico_deslizamiento",
-        "titulo": "Ecuador sufre un deslave que deja más de 17 muertos y recuerda la tragedia de Puno, donde un huaico que deja 74 fallecidos",
-        "descripcion": "2 notas agrupadas de 2 medio(s) en Puno.",
-        "fuente": "Infobae (+1)",
+        "titulo": "🔴🔵 #LaHoraDelVolante🚦🚦 | En Tacna, lluvias activan quebrada y provocan desborde en el anexo de Calientes del distrito de Pachía.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe",
+        "descripcion": "Reporte de Facebook. Ubicacion aproximada: Tacna.",
+        "fuente": "Facebook",
         "confiabilidad": "por_verificar",
         "severidad": "media",
-        "fecha_utc": "2026-12-27T01:22:00Z",
-        "fecha_peru": "2026-12-26 20:22:00",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSlFfQUVuczM1alRuUUVacC1udkk4OG1fRmotZ25ncUpvVG80REdZdGxDdDM4Yl9Hbzk3RG9hVEszRkpEeXJQTUVCZDRlYl9lbWNfMUtvU2d1bWtWNERnOHZQNUNTRHgyZlhiaUN3M2JQRXl0bm9CbG1uVXdrRnVGbWlyRUFPUFVuRVZBNHZhSjZyZE1FZWUydkZpT0E2Z3RPaHF2LXZIb3lBbzRMcVotUnVpSmZTMlFsUW81WFZKTHp3TVUwZGVkUWxxSFd6WllXZkpJei1tVFpSRDNOUGtBaEhzbDJHMGdiOUwxSlNvQUJOQTRw0gGPAkFVX3lxTE02c3J4LVZKS1hsTFJiX2V0VjdnZzJsaXVOWThHQjRlWk1TSXNqcFBYNjUwS3pjZTFHeDdpSl91Mkg5d19wNmIybUs4TWxaTHdQWjAzdkMyVXozV1hWcG50MlpHZVB5QkpaVzdVY3l5eVRlVjhMZ2Q0OXkyVFJIdHc0em0wTjhPZnFqOVhGd3NuSlpQT3owU2VaVkpjeUgzMzBQd09fU1Q2anV6TW5CZ0ZtZnJ3empNVml0c0ZUNEF0U3VHYURtdjFZOGZxRUJjZ2dFMTRFNkZ0eFRBNW1YQ0F2WU9hb0cwTVJYeG4yM3VLMGhUS1ZyZFBQWlBDQUwybmxpd1pCZVIxVDlMUmJjMTA?oc=5",
+        "fecha_utc": "2026-12-27T02:43:30Z",
+        "fecha_peru": "2026-12-26 21:43:30",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdDNnWFFJNjB1T19OaktpcjBpZ0VmcmdhMnI0YUw2clV2YzREbVY1cUEwMlJURGlMdGJGa0lBdTV1d3E3T3A1WF9TTkRBVGM3c25wdWJucUJyVUtxcUhIUDF3dG9kTExPNS1aTFhJZGZ4bHJ4WHltMmNqWlBXNlRmbWVaRElibnBxN01iY1drWkNZZUp5Z3BNbDhBS2JLNFZwckpWWFJMLVY4YTkwYVRHcE5iSVhoSUt0cVNQQjNRQmVtNExaR2VVVjNuUy1mQl9ZNWoyOGJPOTBWanlOOGdR?oc=5",
         "ubicacion_aproximada": true,
         "metadata": {
-          "lugar_detectado": "Puno",
-          "total_notas": 2,
-          "total_medios": 2,
+          "lugar_detectado": "Tacna",
+          "total_notas": 1,
+          "total_medios": 1,
           "medios": [
-            "Infobae",
-            "Diario Expreso"
+            "Facebook"
           ],
           "articulos": [
             {
-              "titulo": "Ecuador sufre un deslave que deja más de 17 muertos y recuerda la tragedia de Puno, donde un huaico que deja 74 fallecidos",
-              "fuente": "Infobae",
-              "fecha_peru": "2026-12-26 20:22",
-              "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSlFfQUVuczM1alRuUUVacC1udkk4OG1fRmotZ25ncUpvVG80REdZdGxDdDM4Yl9Hbzk3RG9hVEszRkpEeXJQTUVCZDRlYl9lbWNfMUtvU2d1bWtWNERnOHZQNUNTRHgyZlhiaUN3M2JQRXl0bm9CbG1uVXdrRnVGbWlyRUFPUFVuRVZBNHZhSjZyZE1FZWUydkZpT0E2Z3RPaHF2LXZIb3lBbzRMcVotUnVpSmZTMlFsUW81WFZKTHp3TVUwZGVkUWxxSFd6WllXZkpJei1tVFpSRDNOUGtBaEhzbDJHMGdiOUwxSlNvQUJOQTRw0gGPAkFVX3lxTE02c3J4LVZKS1hsTFJiX2V0VjdnZzJsaXVOWThHQjRlWk1TSXNqcFBYNjUwS3pjZTFHeDdpSl91Mkg5d19wNmIybUs4TWxaTHdQWjAzdkMyVXozV1hWcG50MlpHZVB5QkpaVzdVY3l5eVRlVjhMZ2Q0OXkyVFJIdHc0em0wTjhPZnFqOVhGd3NuSlpQT3owU2VaVkpjeUgzMzBQd09fU1Q2anV6TW5CZ0ZtZnJ3empNVml0c0ZUNEF0U3VHYURtdjFZOGZxRUJjZ2dFMTRFNkZ0eFRBNW1YQ0F2WU9hb0cwTVJYeG4yM3VLMGhUS1ZyZFBQWlBDQUwybmxpd1pCZVIxVDlMUmJjMTA?oc=5"
-            },
-            {
-              "titulo": "Angello Tangherlini responde a críticas por huaico en Puno: \"Han tratado de aprovechar la desgracia de manera política\"",
-              "fuente": "Diario Expreso",
-              "fecha_peru": "2026-12-26 11:56",
-              "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQbkQ4dENBNW5KLUo4QlJldnQtU282YzFlUVJRTDhJS2RJZjROTkhLZVowVXN3YmtJY1R4VG9MUmJmeWtxN1BkRjdhUF9tUkZpSG5Wd3c1ZC1YcXQtbWh6aERSbm1mWHhLcG1PbXF2LUNJRnQ1RDVnd1FidEoxaE1PQld2WXd6ampEU3FNZ1ozOEZGWG1oSWxNTjg1U2JOTUpiNTVRY0xGZ2FQU2llWWxxWWZsYTFOS3Q4TTNpcjdBVjNsRXlBSnktd1VkUVFYQnRHWXI2U1hVSHlXSXhUX1ZfRjdteklEc0tCQW1wNUc4V01Wa3o0TnM1bzMyVTBNYzBwX2p6NzllTkFaRUoxVDZqVXVDT3VMSURlNGNvX3gxVQ?oc=5"
+              "titulo": "🔴🔵 #LaHoraDelVolante🚦🚦 | En Tacna, lluvias activan quebrada y provocan desborde en el anexo de Calientes del distrito de Pachía.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe",
+              "fuente": "Facebook",
+              "fecha_peru": "2026-12-26 21:43",
+              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdDNnWFFJNjB1T19OaktpcjBpZ0VmcmdhMnI0YUw2clV2YzREbVY1cUEwMlJURGlMdGJGa0lBdTV1d3E3T3A1WF9TTkRBVGM3c25wdWJucUJyVUtxcUhIUDF3dG9kTExPNS1aTFhJZGZ4bHJ4WHltMmNqWlBXNlRmbWVaRElibnBxN01iY1drWkNZZUp5Z3BNbDhBS2JLNFZwckpWWFJMLVY4YTkwYVRHcE5iSVhoSUt0cVNQQjNRQmVtNExaR2VVVjNuUy1mQl9ZNWoyOGJPOTBWanlOOGdR?oc=5"
             }
           ]
         }
@@ -341,8 +505,8 @@
         "capa": "noticias",
         "categoria": "huaico_deslizamiento",
         "titulo": "Huaico en Ilo interrumpe la Costanera Norte y deja cerca de 100 personas aisladas",
-        "descripcion": "Reporte de Exitosa Noticias. Ubicacion aproximada: Ilo.",
-        "fuente": "Exitosa Noticias",
+        "descripcion": "2 notas agrupadas de 2 medio(s) en Ilo.",
+        "fuente": "Exitosa Noticias (+1)",
         "confiabilidad": "por_verificar",
         "severidad": "media",
         "fecha_utc": "2026-12-27T01:05:00Z",
@@ -351,10 +515,11 @@
         "ubicacion_aproximada": true,
         "metadata": {
           "lugar_detectado": "Ilo",
-          "total_notas": 1,
-          "total_medios": 1,
+          "total_notas": 2,
+          "total_medios": 2,
           "medios": [
-            "Exitosa Noticias"
+            "Exitosa Noticias",
+            "Facebook"
           ],
           "articulos": [
             {
@@ -362,6 +527,12 @@
               "fuente": "Exitosa Noticias",
               "fecha_peru": "2026-12-26 20:05",
               "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVDJCZjUtcHd0SzgtNmxtT0RZTmhjR3RmWWV2amhhb2N6Vmk1aTlJaFhQZmNsX2NJM0JSczVWOE92N0d6Q2stOWJVcnlWbndrNzF2MFB2VGROY3ZWbEgydE55bXRUVFpBSU5tTklPbXFfNFI1UW5aZDFoTkZWUW5ZdHZkTEhfc1RqaGRWbU9JYWdzelplUnlJR2ZKTDF1MzExMmVrUUNfcnVIUENZcF9HYi1LUW5JR01hMk1INXZjbw?oc=5"
+            },
+            {
+              "titulo": "🔴🔵#ElInformativoDeExitosa📺📺 | Un huaico interrumpió el tránsito en la carretera Costanera, en Ilo, Moquegua, tras la activación de la quebrada La Gallina. La emergencia dejó vehículos y pasajeros varados en medio de las intensas lluvias.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe",
+              "fuente": "Facebook",
+              "fecha_peru": "2026-12-26 16:58",
+              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMGNUVnRJM3pIY3lrWmFET2FOaDBqUl83VzRJSnpIeXN0NVY3NW1oTDVEeU9UOWxfeUdFcUJQNjY4d2lwUnh6alFCZ2FnM05GOUlPUDA2WmVfeHZkbDUzUHU5OFRzVU52NGpRNlh2cFc2cUpkMkRYMUZWSklrcmJGM2J4dEFHUmttX21fUVFaOGdRZzRCN3NkWnhOU2x6cGhfOUp5VkJ5X3AtOEZfckVYb0VQdXFoWkVkdU9hUllFcHZMRnVoa0VTSHJjTFNsZTNvaVJ2WGV5ckpfQ1pURHltTTBMQ0Y5WThWZWgyNw?oc=5"
             }
           ]
         }
@@ -459,46 +630,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -80.451,
-          -3.567
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_a5c6eb6cd40d",
-        "capa": "noticias",
-        "categoria": "inundacion",
-        "titulo": "Emergencia en Tumbes: lluvias intensas inundan decenas de viviendas y ocasionan severos daños viales",
-        "descripcion": "Reporte de RPP Noticias. Ubicacion aproximada: Tumbes.",
-        "fuente": "RPP Noticias",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-26T23:20:21Z",
-        "fecha_peru": "2026-12-26 18:20:21",
-        "url": "https://rpp.pe/peru/actualidad/emergencia-en-tumbes-lluvias-intensas-inundan-decenas-de-viviendas-y-ocasionan-severos-danos-viales-noticia-1724523",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Tumbes",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "RPP Noticias"
-          ],
-          "articulos": [
-            {
-              "titulo": "Emergencia en Tumbes: lluvias intensas inundan decenas de viviendas y ocasionan severos daños viales",
-              "fuente": "RPP Noticias",
-              "fecha_peru": "2026-12-26 18:20",
-              "url": "https://rpp.pe/peru/actualidad/emergencia-en-tumbes-lluvias-intensas-inundan-decenas-de-viviendas-y-ocasionan-severos-danos-viales-noticia-1724523"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -75.73,
           -15.06
         ]
@@ -559,93 +690,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.967,
-          -13.532
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_c5b012a39016",
-        "capa": "noticias",
-        "categoria": "huaico_deslizamiento",
-        "titulo": "Cusco: OEFA intensifica supervisión en botadero municipal tras deslizamiento de 16 000 metros cúbicos de residuos",
-        "descripcion": "2 notas agrupadas de 2 medio(s) en Cusco.",
-        "fuente": "RPP Noticias (+1)",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-26T22:38:55Z",
-        "fecha_peru": "2026-12-26 17:38:55",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNS0Y3aEMxbUhYWnJsYWxGOFlQU0FJNDVnbHNYX01nQzVXNzI2R3RWaEFhSzd4VW5HQjc3UjV0T1VSbjZ3b2JDeWRqYUQ1eUliZGRfN05IXzBLb2lhR0p2a3gwODdaNWRFSGpaUWZuNnN4ekI5QkkwX0piT0pVdVJNY0RJTnZIQW44bmhGeFd1N1FuQXBNS2tZcUxReEJITVNCVW5qQ2FlRFBrUEw4WHpIcUhwWk03c2VqckdXSUUxN2R5RE9lZmItZVhBNi1FTWlHQUFTZHFUZ0JtbUlrbU0xVndzZURadTN1Unc?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Cusco",
-          "total_notas": 2,
-          "total_medios": 2,
-          "medios": [
-            "RPP Noticias",
-            "Federación de Periodistas del Perú"
-          ],
-          "articulos": [
-            {
-              "titulo": "Cusco: OEFA intensifica supervisión en botadero municipal tras deslizamiento de 16 000 metros cúbicos de residuos",
-              "fuente": "RPP Noticias",
-              "fecha_peru": "2026-12-26 17:38",
-              "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNS0Y3aEMxbUhYWnJsYWxGOFlQU0FJNDVnbHNYX01nQzVXNzI2R3RWaEFhSzd4VW5HQjc3UjV0T1VSbjZ3b2JDeWRqYUQ1eUliZGRfN05IXzBLb2lhR0p2a3gwODdaNWRFSGpaUWZuNnN4ekI5QkkwX0piT0pVdVJNY0RJTnZIQW44bmhGeFd1N1FuQXBNS2tZcUxReEJITVNCVW5qQ2FlRFBrUEw4WHpIcUhwWk03c2VqckdXSUUxN2R5RE9lZmItZVhBNi1FTWlHQUFTZHFUZ0JtbUlrbU0xVndzZURadTN1Unc?oc=5"
-            },
-            {
-              "titulo": "Huaico de basura en Cusco e inundaciones en norte peruano",
-              "fuente": "Federación de Periodistas del Perú",
-              "fecha_peru": "2026-12-26 13:08",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN1RQRkhqTnpWRkZZLVRSS2h1aDdDWXBreHFDYkdCZkhILTQ1Mi1tXzBpVXpzUnA4SVQ3VWNKNEZkU1hjSUhuc25McTk0MDVvX2Y0SmZsY1BGTjVzNTM4akEyVFg0aFB4Qmg1OW5SQ3NEbE85Xy10UmI0UHYwWXptODFoOA?oc=5"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -75.728,
-          -14.068
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_5a73cc1ba13c",
-        "capa": "noticias",
-        "categoria": "sismo",
-        "titulo": "Un sismo de magnitud 4.3 remeció la región Ica esta tarde",
-        "descripcion": "Reporte de RPP Noticias. Ubicacion aproximada: Ica.",
-        "fuente": "RPP Noticias",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-26T21:45:20Z",
-        "fecha_peru": "2026-12-26 16:45:20",
-        "url": "https://rpp.pe/peru/ica/ica-sismo-de-magnitud-43-remecio-la-region-esta-tarde-noticia-1724512",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Ica",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "RPP Noticias"
-          ],
-          "articulos": [
-            {
-              "titulo": "Un sismo de magnitud 4.3 remeció la región Ica esta tarde",
-              "fuente": "RPP Noticias",
-              "fecha_peru": "2026-12-26 16:45",
-              "url": "https://rpp.pe/peru/ica/ica-sismo-de-magnitud-43-remecio-la-region-esta-tarde-noticia-1724512"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -75.73,
           -15.08
         ]
@@ -668,86 +712,6 @@
           "magnitud": 4.3,
           "profundidad_km": 27,
           "intensidad": "II San Juan de Marcona"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -72.711,
-          -16.623
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_b09c43611348",
-        "capa": "noticias",
-        "categoria": "huaico_deslizamiento",
-        "titulo": "Huaico en Arequipa: 700 personas continúan varadas por derrumbes en Camaná y Caravelí",
-        "descripcion": "Reporte de Infobae. Ubicacion aproximada: Camana.",
-        "fuente": "Infobae",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-26T20:46:00Z",
-        "fecha_peru": "2026-12-26 15:46:00",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa1dKVWZhd25Qanpkb3VRdWxfczI2d3g2bmxZUzJSOHdwUHZrRnpYbE05aFJoTHpzMDQyd01hMV90MUR2UElxMVZibk5mQ054ZWFJTEpMMEpFZ1B3T1pNNEl4S2RUUmhEdTZkYTdZWVZfWGlPRWF5NDh0a0RGRDlCUWtwZXlJT2FUSExtWmcydWVjbE9HaE1xWnNuOEdZY2VQd2N6bUQxZmRBbXVoOGNHc1p4S0EtTmcweTFXaFJDelVfUkHSAd4BQVVfeXFMT0RHQkxqbVFKOFA4Z0JlR19WenlhLU1sdkdWb2VlSnVVVXdUbG1DR2o1VWF3VXI0TjJjLXpCVXpHMmRhWVI4c0pqTUhtSHl1RUw1VzlCSDRtblJDM2xfaTFpSmk3aGF1bW9MbU5ycVRaT19YZDcwaHdSM0JTOHdmOVFGWlRiMXgySWppUWN4VGNFU3EtWFpTT0NnbzRwVGgzSFFjcS1LWm1nSDVxWGlUcGlFVXg2dkRZZU84YmVaR2RkVVpsOWdxUEgtVHBUcHJLVjhzTGYyZ0l6cEhab2RB?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Camana",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "Infobae"
-          ],
-          "articulos": [
-            {
-              "titulo": "Huaico en Arequipa: 700 personas continúan varadas por derrumbes en Camaná y Caravelí",
-              "fuente": "Infobae",
-              "fecha_peru": "2026-12-26 15:46",
-              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa1dKVWZhd25Qanpkb3VRdWxfczI2d3g2bmxZUzJSOHdwUHZrRnpYbE05aFJoTHpzMDQyd01hMV90MUR2UElxMVZibk5mQ054ZWFJTEpMMEpFZ1B3T1pNNEl4S2RUUmhEdTZkYTdZWVZfWGlPRWF5NDh0a0RGRDlCUWtwZXlJT2FUSExtWmcydWVjbE9HaE1xWnNuOEdZY2VQd2N6bUQxZmRBbXVoOGNHc1p4S0EtTmcweTFXaFJDelVfUkHSAd4BQVVfeXFMT0RHQkxqbVFKOFA4Z0JlR19WenlhLU1sdkdWb2VlSnVVVXdUbG1DR2o1VWF3VXI0TjJjLXpCVXpHMmRhWVI4c0pqTUhtSHl1RUw1VzlCSDRtblJDM2xfaTFpSmk3aGF1bW9MbU5ycVRaT19YZDcwaHdSM0JTOHdmOVFGWlRiMXgySWppUWN4VGNFU3EtWFpTT0NnbzRwVGgzSFFjcS1LWm1nSDVxWGlUcGlFVXg2dkRZZU84YmVaR2RkVVpsOWdxUEgtVHBUcHJLVjhzTGYyZ0l6cEhab2RB?oc=5"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -75.205,
-          -12.065
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_1eaa17d11d9a",
-        "capa": "noticias",
-        "categoria": "huaico_deslizamiento",
-        "titulo": "Nuevo huaico interrumpe carretera en San Ramón, Junín, y deja daños materiales un día después de Navidad",
-        "descripcion": "Reporte de El Comercio Perú. Ubicacion aproximada: Junin.",
-        "fuente": "El Comercio Perú",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-26T16:57:02Z",
-        "fecha_peru": "2026-12-26 11:57:02",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQY0djVzd5X1Rjbl9Mb2JuMkZFbHlUR3JzRS14bUg5b1B4N2lEdnAxWktqQUhCSkkwelBjbGV3VHlCNi1sVjhMWDdyVm1idnQzNVRiMDRhQjR5LWVpbzcyWUdtcl9GNW90ZlN4bFNpTUlBN0tnUHBubmp4dzdodlAwc1hmZHY0cDRqWGlsTmhzNFZ2bEE4RThpem1PSnVQc0F6NzdBZ0Z1YTJQcTEtSG81QXlSSG9WdUtySU8ta3loMldrV1M2S0J6VXJYNnBPcGszWFJTZHhvLTlyek1XODFNUVAwX3Zhb2PSAfsBQVVfeXFMUFV3TElFQTJ6NnhZX1VGYm1uOGNTTW9JSjNzT2hmamF3ZTdTcjFRTUhGRE54Mk53QWpXTDd4cmJLR3drcWk1VDdFYXVoR05qTVItbEExa3UwcGNvOWtUenZ6dXctZDRVNV9ZREs4eDh5Z01lYklOXzZuWTk2VEZJcGdGNW1idUJTODlVR1RkNjJGNjMtVi15ZDhXMU5QdjduRHpkLWtIXzFLWGJzZC00QU5HNUszdmYwcU1tT2hBMjhJQW40LUs4UGc3eVh2dm5DeV9KcXFodjFEbFNMbzU1LWxIa2dpZE1Yd1N0OVpuRHVlTTZsNkw3eXhDTXc?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Junin",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "El Comercio Perú"
-          ],
-          "articulos": [
-            {
-              "titulo": "Nuevo huaico interrumpe carretera en San Ramón, Junín, y deja daños materiales un día después de Navidad",
-              "fuente": "El Comercio Perú",
-              "fecha_peru": "2026-12-26 11:57",
-              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQY0djVzd5X1Rjbl9Mb2JuMkZFbHlUR3JzRS14bUg5b1B4N2lEdnAxWktqQUhCSkkwelBjbGV3VHlCNi1sVjhMWDdyVm1idnQzNVRiMDRhQjR5LWVpbzcyWUdtcl9GNW90ZlN4bFNpTUlBN0tnUHBubmp4dzdodlAwc1hmZHY0cDRqWGlsTmhzNFZ2bEE4RThpem1PSnVQc0F6NzdBZ0Z1YTJQcTEtSG81QXlSSG9WdUtySU8ta3loMldrV1M2S0J6VXJYNnBPcGszWFJTZHhvLTlyek1XODFNUVAwX3Zhb2PSAfsBQVVfeXFMUFV3TElFQTJ6NnhZX1VGYm1uOGNTTW9JSjNzT2hmamF3ZTdTcjFRTUhGRE54Mk53QWpXTDd4cmJLR3drcWk1VDdFYXVoR05qTVItbEExa3UwcGNvOWtUenZ6dXctZDRVNV9ZREs4eDh5Z01lYklOXzZuWTk2VEZJcGdGNW1idUJTODlVR1RkNjJGNjMtVi15ZDhXMU5QdjduRHpkLWtIXzFLWGJzZC00QU5HNUszdmYwcU1tT2hBMjhJQW40LUs4UGc3eVh2dm5DeV9KcXFodjFEbFNMbzU1LWxIa2dpZE1Yd1N0OVpuRHVlTTZsNkw3eXhDTXc?oc=5"
-            }
-          ]
         }
       }
     }
