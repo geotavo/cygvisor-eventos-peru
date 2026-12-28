@@ -1,12 +1,168 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "actualizado_utc": "2026-12-27T20:55:25Z",
-    "actualizado_peru": "2026-12-27 15:55:25",
+    "actualizado_utc": "2026-12-28T00:36:21Z",
+    "actualizado_peru": "2026-12-27 19:36:21",
     "ventana_horas": 24,
-    "total": 18
+    "total": 16
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.5726,
+          -7.6357
+        ]
+      },
+      "properties": {
+        "id": "gdacs_FL_1104259",
+        "capa": "oficial",
+        "categoria": "inundacion",
+        "titulo": "Flood in Peru",
+        "descripcion": "Flood in Peru",
+        "fuente": "GDACS",
+        "confiabilidad": "alta",
+        "severidad": "baja",
+        "fecha_utc": "2026-12-27T23:24:34Z",
+        "fecha_peru": "2026-12-27 18:24:34",
+        "url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
+        "ubicacion_aproximada": false,
+        "metadata": {
+          "alertlevel": "Green",
+          "eventtype": "FL"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.043,
+          -12.046
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_2e97affcad9c",
+        "capa": "noticias",
+        "categoria": "sismo",
+        "titulo": "🔴🔵TEMBLOR se registra en Lima, HOY, domingo 27 de diciembre: conoce la magnitud y epicentro, según el IGP🚨⬇",
+        "descripcion": "4 notas agrupadas de 3 medio(s) en Lima.",
+        "fuente": "Facebook (+3)",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-27T22:48:02Z",
+        "fecha_peru": "2026-12-27 17:48:02",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUEZBaE5HNVRrS2k3UGVOUVpRTlRTZmRhOGh0OTlGVVptUmV3Yl8zTmY0MzRqRFJpX3NKbnkyUFU4djhGZDlORG13dHduZE15dWNTYm5PaFlwLXJoaW5YemJIWjY1THprUHNvUlpnbjYxTzMwcVBERUZRVGN4UXJpc2Yzcks5ZHhQY21JV3ZldWh5d2VPV3FaZUhoSHVrNXB2aVVIbGkxa0Izc003QTFFLUY5UnhldW5ZU1lOVDZiX2ljcElfSjNNMDNHU2pQNEI3bWkxdEJpTllPZTlMdEE?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Lima",
+          "total_notas": 4,
+          "total_medios": 3,
+          "medios": [
+            "Facebook",
+            "Volcano Discovery",
+            "RPP Noticias"
+          ],
+          "articulos": [
+            {
+              "titulo": "🔴🔵TEMBLOR se registra en Lima, HOY, domingo 27 de diciembre: conoce la magnitud y epicentro, según el IGP🚨⬇",
+              "fuente": "Facebook",
+              "fecha_peru": "2026-12-27 17:48",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUEZBaE5HNVRrS2k3UGVOUVpRTlRTZmRhOGh0OTlGVVptUmV3Yl8zTmY0MzRqRFJpX3NKbnkyUFU4djhGZDlORG13dHduZE15dWNTYm5PaFlwLXJoaW5YemJIWjY1THprUHNvUlpnbjYxTzMwcVBERUZRVGN4UXJpc2Yzcks5ZHhQY21JV3ZldWh5d2VPV3FaZUhoSHVrNXB2aVVIbGkxa0Izc003QTFFLUY5UnhldW5ZU1lOVDZiX2ljcElfSjNNMDNHU2pQNEI3bWkxdEJpTllPZTlMdEE?oc=5"
+            },
+            {
+              "titulo": "Terremoto moderado mag. 4.0 - Northern Peru, Sunday 27 Dec 2026 a las 13:25 (Hora Lima)",
+              "fuente": "Volcano Discovery",
+              "fecha_peru": "2026-12-27 13:25",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYVlBUzVsWldDV09zUGQwMnlWX0NlQk5iY01oeVJab2ZjU25jODkzVWtScE9SVkgwcmQ4Tnh2NEZ6Q2J0LUFDR3NSNmMwaGFScWdMRTJPQkhwaDJrWVkzb0pCbVlWTEZCSXNqTzNITldJS2t3bTNxdFFxWldodUlnT0tUUDM4U19oQ0Ftdjl6TGNpbzJfeE9VT2ZoLU5xNjFNWXAwTWVJc2JYQQ?oc=5"
+            },
+            {
+              "titulo": "Un sismo de magnitud 3.6 remeció Lima esta mañana",
+              "fuente": "RPP Noticias",
+              "fecha_peru": "2026-12-27 07:14",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQnRMVjVEc1BXQW9qVE95bG9ya05qT21sMUQwTzJhT0s3ZUlpb1U5d3YwbW1qOTZ2ZTIySnFKYmJaaENwX3g3eTNzYWR0endNWUFJN2N5ZHBwNThwcG1ENHJPQjIydHZtUUlIcXp4LWhteVJoazl1Q3lza1c0cjNtbmwzZ2dxMVRoUl9STk51R2ZvTmcwTXF2Y2tXbw?oc=5"
+            },
+            {
+              "titulo": "Terremoto moderado mag. 4.4 - Parinacota, Arica y Parinacota, Chile, Sunday 27 Dec 2026 a las 05:23 (Hora Lima)",
+              "fuente": "Volcano Discovery",
+              "fecha_peru": "2026-12-27 05:28",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcEo1NkotRFpVdEJfNUtYRFJJcGpidmx3NVRTZTlERW9LNDlqVEdRUDNPZWM5VTB5dUx1V0RPbWRhX0RYNkNqT3Z6MGdYVUsyZHYzRFZkU3hzaGZMOFhUSDNybV8yVjNVOXNyX3R2bzZleHlsTmNHYWRESkd1NEp2dUdoQ3h0MmtuN3lZMnVOYUdubDdiWk1PVzF6Q2NrTnBMTmQ5RV9tWkVHQQ?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.7,
+          -11.943
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_b4b3e233419a",
+        "capa": "noticias",
+        "categoria": "huaico_deslizamiento",
+        "titulo": "Chosica: Intensas lluvias provocan activación de quebradas y huaico en la zona de Nicolás de Piérola | VIDEOS",
+        "descripcion": "5 notas agrupadas de 5 medio(s) en Chosica.",
+        "fuente": "El Comercio Perú (+4)",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-27T22:21:45Z",
+        "fecha_peru": "2026-12-27 17:21:45",
+        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQc0tlV185d0JUbmxZRlBDRTJIa3hPam5QeHJVSG16WGY0WFVURWhMRFR1Z0gxZXI1UmZfN2dOZEh3bzdCYzNmOE9iYkFrZVRVVVIzZ0w4dG5NZ0NMR3BVdllucnc4dzJwbDloS0s4TC1ybTZSblQxdmtTaTB3RkJaTF9COWJDRDBfUklUT0VXLUtRXzhJRFUwUUdFT05DbXg2bUh5em1FSDAwZHBfSTJXQktZX29OT2xSMzg4SXpVTmhQZzJzQV9ERWMtLVRNd0N4d09pNXlHTVM5QzRONVE4QU5fLWtNUlhHNEZ5Q1JYWEhoaEg5TGdLekZQeThKUDdfczlpVl930gGaAkFVX3lxTE4yaEcydTJKaXBrcTZxYzBFQlNMbHRnVDJUaU05M1R6RXQ1YTRhTmp4YVlXNlhvVDd5YlMxbjdTanF2MGs4d1VoZ2VmbXZITXZ2UHoyLUNLVHZHM2JPb091LWJESVo0MXdZSU0teG5KQ1ZDSXc0NHNZOHNNWnQwUEV3dEVXZWRndFhmYlBsYzBJcWhvVEpBbVhhYnh2VDBqUWYyTGZnWXVwRHZmV0tnR2ttdlk1aVBoX2ZtTEc0MWF4U01CVExWa1BReEppX3dWWS1JNEpnQlZLYTZqMkxXQ0Nnb0FvalFZTHFpQkZLbnRHelllMUpkVlZNMjZONHppVmhzUGRQVElCeXM3OTkyRHdGUzgwMTdKaDIxQQ?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Chosica",
+          "total_notas": 5,
+          "total_medios": 5,
+          "medios": [
+            "El Comercio Perú",
+            "Exitosa Noticias",
+            "La República",
+            "Infobae",
+            "Perú 21"
+          ],
+          "articulos": [
+            {
+              "titulo": "Chosica: Intensas lluvias provocan activación de quebradas y huaico en la zona de Nicolás de Piérola | VIDEOS",
+              "fuente": "El Comercio Perú",
+              "fecha_peru": "2026-12-27 17:21",
+              "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQc0tlV185d0JUbmxZRlBDRTJIa3hPam5QeHJVSG16WGY0WFVURWhMRFR1Z0gxZXI1UmZfN2dOZEh3bzdCYzNmOE9iYkFrZVRVVVIzZ0w4dG5NZ0NMR3BVdllucnc4dzJwbDloS0s4TC1ybTZSblQxdmtTaTB3RkJaTF9COWJDRDBfUklUT0VXLUtRXzhJRFUwUUdFT05DbXg2bUh5em1FSDAwZHBfSTJXQktZX29OT2xSMzg4SXpVTmhQZzJzQV9ERWMtLVRNd0N4d09pNXlHTVM5QzRONVE4QU5fLWtNUlhHNEZ5Q1JYWEhoaEg5TGdLekZQeThKUDdfczlpVl930gGaAkFVX3lxTE4yaEcydTJKaXBrcTZxYzBFQlNMbHRnVDJUaU05M1R6RXQ1YTRhTmp4YVlXNlhvVDd5YlMxbjdTanF2MGs4d1VoZ2VmbXZITXZ2UHoyLUNLVHZHM2JPb091LWJESVo0MXdZSU0teG5KQ1ZDSXc0NHNZOHNNWnQwUEV3dEVXZWRndFhmYlBsYzBJcWhvVEpBbVhhYnh2VDBqUWYyTGZnWXVwRHZmV0tnR2ttdlk1aVBoX2ZtTEc0MWF4U01CVExWa1BReEppX3dWWS1JNEpnQlZLYTZqMkxXQ0Nnb0FvalFZTHFpQkZLbnRHelllMUpkVlZNMjZONHppVmhzUGRQVElCeXM3OTkyRHdGUzgwMTdKaDIxQQ?oc=5"
+            },
+            {
+              "titulo": "Lluvias activan quebradas y provocan nuevo huaico en Lurigancho-Chosica: Senamhi alerta extensión en Lima Este",
+              "fuente": "Exitosa Noticias",
+              "fecha_peru": "2026-12-27 17:09",
+              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcjVITGpWVlRBU0pnRTRGSDYyZlFtNmJsRDRNRHFLWUotekQ3RWR4Z0JwTnlrRmhQRk14U1JhWGstNVBRZ1NVWVhfV0pHbFlrR0VYYUhrekN1S0oxdFlqXzhQcFlScnJ4S2VEU3RzOWU4TThuNGtRRTY5VmVhUG03Q2lCRXQ4ZkVBa095dXpmV2NVSGVFdk5KQUZwTnhKUW96Qm9oTTdveW1GeGlFSk9wSkdzZlA3ZGh4cTlfY2dydFVJWmp5elFFU2ZJdHB0dEdKbXkyVjZpQXNmT2s5c2Z3dGx0VkVUdw?oc=5"
+            },
+            {
+              "titulo": "Huaico en Chosica: lluvias activan quebradas Tarazona y Pedregal y alertan a vecinos",
+              "fuente": "La República",
+              "fecha_peru": "2026-12-27 17:02",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRzJORXdHZG5IVlFIMmlJTWxCTm0xdUtjNkM3WUw3MFFxVkE1cEVqQzJWNGtaVUtDX1U1YUR5WWhDNkJGdTVuWm5wVzJ0NmR1aGYzbkVqT25rdFVkTHpBWDZaVTA5SUZWcVZuOFNhbVFOVjhqLUNNaE1pSEhuV0xKRlFacmc5ZjN1ZzIzb1VfaUItTzc5aVRPYXZyQkUyZXJrV3FzZDMzQUc4N1p5dzFtLW9ZSlpaMXpTRDdONzJadHRBSXpWS2YtU0dtN1l6MTTSAdQBQVVfeXFMTXdfZW9ZTEx1MVRoRlJacjVjNmdVRU9NLTcyZEVjXzdsMWhxZlZ3SHpQU0pHS3dJdktXSWxOeUdmek9UNWRES2d5b0MwNFlvUzhTbmI3RzVGbTVsWVZYQktKVV9BaGdLYVotUXc1SmNUT0djRkEzU21YeE90Qk5qUVhldXBxUWtSMmF3WENzWDk4M3NkUWN6WHBpUW5pdFpESDFqQmJGSEpyU3RyQUFvOHRiSjFISC1VYWlzamFDMDFKY0F5alZvTXpJQ2c1Z3d4ZUJqd1Y?oc=5"
+            },
+            {
+              "titulo": "Lluvias generan descenso de huaico y activan quebradas en Chosica: Senamhi advierte que las precipitaciones se extenderán en Lima",
+              "fuente": "Infobae",
+              "fecha_peru": "2026-12-27 16:39",
+              "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX3NORTV1YkVlYTJLbDNLLVJIMjUzVzlLcWRLS0NhQndLZ3B6UHhSbVJDZzlJM0E1bVpSTHk1a1hQRFN3RGVPYXBWZUFUSGtjd3VYOW5kLUhYTTZ3NXZGRFN1WG9QRUNlcVIyMU9oM1UzRDJLUXlkRzhrc1BBNFUzZ3lValJueV9nTENVZ2NEWG1hOWpHTUNUMlRRa3BlS0xUZ2lzNEtCWkFXTkxsMmcwWERTUFlfaUc5ZGpiUzhEalhVbm1YZGtYUUpOVjUxWFptSHM5WGVxZHp5Vl9aSzFkX29XVHdXcWh2X0NmN2U2VWd4czVVRGRmbnRWTDZLZ9IBmAJBVV95cUxOVkhxWFhlVjFzbkRWSHVOLVA5NlhrQ1hUZlB3WXo3MU00XzJpZ0h5UEh5b3Nfa0c5enBoczdNZG5aaGlmekU4SjFjbHBhZFV1OWpkMGZWaXNyc050cHMtcms1dnUtLWd2LXRaNWtHVzJQQl9UdzROTGhBMWZuYVZKVVdrczNhRDZVQXctdXRmMTVEWHFuRTRoSVVGTVdsb1IydmZhVWJrdGhHRjZWSHZsb21kV3U4dFoyRTR4LUg2Z3JiMENEWjROVG1ibUpuWWJyRXRlM3lJZ2lrTkhIMnIzcWFTZTlLN3hMY1NvTHExWWU5MTJyQUNWbVRtSnVLNnBVSENnLTFRYUE3bDhxa2RsNkJuZ0hTbzRF?oc=5"
+            },
+            {
+              "titulo": "ALARMA : Cae huaico en Chosica [VIDEO]",
+              "fuente": "Perú 21",
+              "fecha_peru": "2026-12-27 16:38",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80SmYzc284TF9WNGVXNTZIaERlTjBEZnIxNjR0cDYzSUVlRi1oaDdjVTYxVng4c243a3BES3dTMW01ODNRdnRiclpxa0I3alFNRkRZaHZiSTBDZ0VIS0pOTE5EOTBSakpHcXc?oc=5"
+            }
+          ]
+        }
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -20,30 +176,37 @@
         "id": "newsgrp_b9ed08154447",
         "capa": "noticias",
         "categoria": "huaico_deslizamiento",
-        "titulo": "Tragedia en Perú: ascienden a 79 los muertos por el alud en Puno y reabren la ruta Interoceánica con restricciones",
-        "descripcion": "4 notas agrupadas de 3 medio(s) en Puno.",
-        "fuente": "La 97.1 Radio Tucumán (+3)",
+        "titulo": "Huaico en Puno deja 79 fallecidos: familias damnificadas piden reubicación y denuncian falta de prevención en San Gabán",
+        "descripcion": "5 notas agrupadas de 4 medio(s) en Puno.",
+        "fuente": "La República (+4)",
         "confiabilidad": "por_verificar",
         "severidad": "media",
-        "fecha_utc": "2026-12-27T20:41:00Z",
-        "fecha_peru": "2026-12-27 15:41:00",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNGVSN2ljRVVkYVB1ci1pdlVVVk5WSGg5cWEzLTNfWVFGMXBlNlp2dk15U3V0YkNzbHpCOFZWTkdqSUVLcFcyNUdjSDJFS1lnYks4UGlqc1ZqeF9qWk9vNGFvRUdjNGhsWHEyVm9sU1hlWUtLNlEwd3h1NC1rbnJOYVltbjhPUDhGWk9WMFl0OEU2b0daelgtVHNlUEhjS0U2OXdRR2VZVFplVXRpZ1JBMURVWVZMQTVuVzE1OXc4Zll0R1F3TjFRVkZkdTBpSERBVmoxMlFlbTI1SVdTbVE2WXplekVkSGc?oc=5",
+        "fecha_utc": "2026-12-27T22:17:34Z",
+        "fecha_peru": "2026-12-27 17:17:34",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQUs1M0xPeTBWUXFkcnNhSGVOVGZ3NUgzMWdseVl0TlBJLW5ESjBSMFhoNjU3dDlaY1dOMWgycnlrR0Q3enIzTy1Zd0ZyNkI0bzByeXdET1VvV2h0SW80UkNkSnQyQ3JWR0FrdlNXQ2tXS3czb1NOZkZkTG5UNll6SnktcVdPU2Vlb29fTnJNWFQ4Y24wRFRDSlRRVUE4c3JjZVVWeXZURms2Y3JEYzRDUDk4eTZxTXN3M0JPM0pjU0NmUDhvSC1mMmdTRVdNSkhEMzVvZ1kzUFlwUERDakd1Y2daMHBmd2pFcjJCczVXT2lJcjNoZFhKcnFHZGpCUdIBgwJBVV95cUxNNUNFOWo4Ukc4cjdGQi0zTWUzc3N4dno0Y0dmSC11ZlFsbFBUWm56SFB4TzVoNFVHQlh1Y2F5bWUzblJZVDdZdmtHaDBxdVRNdU5seWlpWmdHY2ExaXBYRnVhZW41NmRFNVVHUV8zWjJKUWoweTcxRUhuTkZjVjNHSG1wRnJIOC1SVDVIV000dGk4R21WbGRHY1ZNdUVzbHBvQ3BGOU93M3c1TnQ5QnNXMGEtM2FvTTBYNzVKdVVZZjYxX2tsOENjUzNEUFBFdDV3ajM4RmM2ZEpmZjZ1RFpScC1sZ2oyRjNheHBTek9QendtSFVkMDRDVVdQLVY2cXFVdkNn?oc=5",
         "ubicacion_aproximada": true,
         "metadata": {
           "lugar_detectado": "Puno",
-          "total_notas": 4,
-          "total_medios": 3,
+          "total_notas": 5,
+          "total_medios": 4,
           "medios": [
-            "La 97.1 Radio Tucumán",
+            "La República",
+            "Diario Correo",
             "Infobae",
             "Facebook"
           ],
           "articulos": [
             {
-              "titulo": "Tragedia en Perú: ascienden a 79 los muertos por el alud en Puno y reabren la ruta Interoceánica con restricciones",
-              "fuente": "La 97.1 Radio Tucumán",
-              "fecha_peru": "2026-12-27 15:41",
-              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNGVSN2ljRVVkYVB1ci1pdlVVVk5WSGg5cWEzLTNfWVFGMXBlNlp2dk15U3V0YkNzbHpCOFZWTkdqSUVLcFcyNUdjSDJFS1lnYks4UGlqc1ZqeF9qWk9vNGFvRUdjNGhsWHEyVm9sU1hlWUtLNlEwd3h1NC1rbnJOYVltbjhPUDhGWk9WMFl0OEU2b0daelgtVHNlUEhjS0U2OXdRR2VZVFplVXRpZ1JBMURVWVZMQTVuVzE1OXc4Zll0R1F3TjFRVkZkdTBpSERBVmoxMlFlbTI1SVdTbVE2WXplekVkSGc?oc=5"
+              "titulo": "Huaico en Puno deja 79 fallecidos: familias damnificadas piden reubicación y denuncian falta de prevención en San Gabán",
+              "fuente": "La República",
+              "fecha_peru": "2026-12-27 17:17",
+              "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQUs1M0xPeTBWUXFkcnNhSGVOVGZ3NUgzMWdseVl0TlBJLW5ESjBSMFhoNjU3dDlaY1dOMWgycnlrR0Q3enIzTy1Zd0ZyNkI0bzByeXdET1VvV2h0SW80UkNkSnQyQ3JWR0FrdlNXQ2tXS3czb1NOZkZkTG5UNll6SnktcVdPU2Vlb29fTnJNWFQ4Y24wRFRDSlRRVUE4c3JjZVVWeXZURms2Y3JEYzRDUDk4eTZxTXN3M0JPM0pjU0NmUDhvSC1mMmdTRVdNSkhEMzVvZ1kzUFlwUERDakd1Y2daMHBmd2pFcjJCczVXT2lJcjNoZFhKcnFHZGpCUdIBgwJBVV95cUxNNUNFOWo4Ukc4cjdGQi0zTWUzc3N4dno0Y0dmSC11ZlFsbFBUWm56SFB4TzVoNFVHQlh1Y2F5bWUzblJZVDdZdmtHaDBxdVRNdU5seWlpWmdHY2ExaXBYRnVhZW41NmRFNVVHUV8zWjJKUWoweTcxRUhuTkZjVjNHSG1wRnJIOC1SVDVIV000dGk4R21WbGRHY1ZNdUVzbHBvQ3BGOU93M3c1TnQ5QnNXMGEtM2FvTTBYNzVKdVVZZjYxX2tsOENjUzNEUFBFdDV3ajM4RmM2ZEpmZjZ1RFpScC1sZ2oyRjNheHBTek9QendtSFVkMDRDVVdQLVY2cXFVdkNn?oc=5"
+            },
+            {
+              "titulo": "Puno: Reabren el tránsito en el sector de Tihuni tras cinco días de bloqueo por huaico",
+              "fuente": "Diario Correo",
+              "fecha_peru": "2026-12-27 17:15",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjQyQnhuRFZmeGY1YzU4V0lEVXlHQ20xQVVzZzc5R3N1SFRDdWs2Wk5FLTc0ZU5faWRGZDhCdGNZVXhvanI1VkMtRkU0WjNJYmMyMG9TVlJSbDJKWFVMT2l5NVd0bDN1QlpEWXdXZFozRlV0T0NwZnRtcDExX0F4bUhMX0JVZDF0NGVCaE9mdjlFV2dILW54b2U0Y21fanRTLTNDZEk4cmN3ZUM3eEp2VlhPRVlKTVNMQUE1b1MweDBwbWNxVEdIRGlUZ9IB3wFBVV95cUxNdk5rVlV0LVpyYTRBcFZBNjJfY3Q5QU4tUVJTczMxazkzZktuWC1IWFBZTXYwQ0hxVGgybWpkTG1QY1diV2F2YUx5QW12dzNUTWVCYTlwYWZ6NzhQZ2VNMHhjalM5MER0MWpzS05oaEttUndwTHhsLW5ncTNYN29LdjlQYXZYam55OGhQZWtNa1loNVFiUmpGTlJqWE44SHZxczIyZi1JNjJsS0VHS19jNmltTFJpQXdSOW5fZ0JFOXgyS20zdktzYk1zdjFaZ0xTdWtWYTBRWUtYak8zQ1RZ?oc=5"
             },
             {
               "titulo": "Puno: Se elevan a 79 los muertos por huaico en San Gabán, mientras reabren parcialmente la Interoceánica",
@@ -62,6 +225,86 @@
               "fuente": "Infobae",
               "fecha_peru": "2026-12-26 20:22",
               "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSlFfQUVuczM1alRuUUVacC1udkk4OG1fRmotZ25ncUpvVG80REdZdGxDdDM4Yl9Hbzk3RG9hVEszRkpEeXJQTUVCZDRlYl9lbWNfMUtvU2d1bWtWNERnOHZQNUNTRHgyZlhiaUN3M2JQRXl0bm9CbG1uVXdrRnVGbWlyRUFPUFVuRVZBNHZhSjZyZE1FZWUydkZpT0E2Z3RPaHF2LXZIb3lBbzRMcVotUnVpSmZTMlFsUW81WFZKTHp3TVUwZGVkUWxxSFd6WllXZkpJei1tVFpSRDNOUGtBaEhzbDJHMGdiOUwxSlNvQUJOQTRw0gGPAkFVX3lxTE02c3J4LVZKS1hsTFJiX2V0VjdnZzJsaXVOWThHQjRlWk1TSXNqcFBYNjUwS3pjZTFHeDdpSl91Mkg5d19wNmIybUs4TWxaTHdQWjAzdkMyVXozV1hWcG50MlpHZVB5QkpaVzdVY3l5eVRlVjhMZ2Q0OXkyVFJIdHc0em0wTjhPZnFqOVhGd3NuSlpQT3owU2VaVkpjeUgzMzBQd09fU1Q2anV6TW5CZ0ZtZnJ3empNVml0c0ZUNEF0U3VHYURtdjFZOGZxRUJjZ2dFMTRFNkZ0eFRBNW1YQ0F2WU9hb0cwTVJYeG4yM3VLMGhUS1ZyZFBQWlBDQUwybmxpd1pCZVIxVDlMUmJjMTA?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.768,
+          -11.976
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_e7532aae1066",
+        "capa": "noticias",
+        "categoria": "huaico_deslizamiento",
+        "titulo": "🔴🔵🚨 #LOÚLTIMO |  La tarde de este domingo lluvias intensas activaron quebradas y provocaron un nuevo huaico en Lurigancho-Chosica. Esta misma situación también viene sucediendo en Chaclacayo.\n\n🌐Más información en: https://www.exitosanoticias.pe",
+        "descripcion": "Reporte de Facebook. Ubicacion aproximada: Chaclacayo.",
+        "fuente": "Facebook",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-27T22:07:42Z",
+        "fecha_peru": "2026-12-27 17:07:42",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeUdFMFR2cHJMTWlleFg2ZkNwUlFJVEJvUjNaQUtoWFZtMW5zWXY5VF94N1JOMVpsb1U4Y1FROWJiaFduMlIxLTFzNFNZQ0JOZDZudC1NeGpzcWFWTzZpamlXYlJBNWdsQnhNYWlJa1BrX25pTTBFRXV0QkhDQ3NmRm8zY3l0LXNndTBCRmhKNFE1dTh2WW9lMVp2N1NJTElBZzBvbUVIdUZSYWxCNWhwcHRKellsUEo5WEpibnM0SkdJc3lEc1NJYUJtcENmSnJkSVBYTXZjQXZBWnNsUUFiWHJrT24?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Chaclacayo",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "Facebook"
+          ],
+          "articulos": [
+            {
+              "titulo": "🔴🔵🚨 #LOÚLTIMO |  La tarde de este domingo lluvias intensas activaron quebradas y provocaron un nuevo huaico en Lurigancho-Chosica. Esta misma situación también viene sucediendo en Chaclacayo.\n\n🌐Más información en: https://www.exitosanoticias.pe",
+              "fuente": "Facebook",
+              "fecha_peru": "2026-12-27 17:07",
+              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeUdFMFR2cHJMTWlleFg2ZkNwUlFJVEJvUjNaQUtoWFZtMW5zWXY5VF94N1JOMVpsb1U4Y1FROWJiaFduMlIxLTFzNFNZQ0JOZDZudC1NeGpzcWFWTzZpamlXYlJBNWdsQnhNYWlJa1BrX25pTTBFRXV0QkhDQ3NmRm8zY3l0LXNndTBCRmhKNFE1dTh2WW9lMVp2N1NJTElBZzBvbUVIdUZSYWxCNWhwcHRKellsUEo5WEpibnM0SkdJc3lEc1NJYUJtcENmSnJkSVBYTXZjQXZBWnNsUUFiWHJrT24?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.869,
+          -6.231
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_3af16edc440a",
+        "capa": "noticias",
+        "categoria": "sismo",
+        "titulo": "IGP registró un sismo de magnitud 4 en Condorcanqui, Amazonas, la tarde de este domingo 27 de diciembre",
+        "descripcion": "Reporte de Infobae. Ubicacion aproximada: Amazonas.",
+        "fuente": "Infobae",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-27T20:46:00Z",
+        "fecha_peru": "2026-12-27 15:46:00",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMkQ1d1NLbGFnLUhtR1paTFNTOHVrZHJ6T3lMMGxnM0JoN2prdmVIY2tuNFNtaUt2bGNvRThVVXY5S2t0U0ZkaWVILXZpTVFNalRjQ1RXaU1mRHNXd2F2VEhTaWRVNUFZUVhPUXFXcmRUV0FsYk83MUNlaXdUQlFZcDVnVVJGeElfcUF1M3lGbVd6Vi0wT0ZfaVRldlUwZC1aeDZMTHktRdIBwgFBVV95cUxNV2FaNVNQbU5DQnVmYTdRQl9NLWpoS2xKUkxnUDZMRldKa1JIRzhQSHliWnlyQzc5VzJLODhoeEM1c3dWUERBV2R0ZjlfeUloWUxFTVZxQTloSENXbGJrcWhoY2dzTHViakJPMWJzbWdxUVE4MENUN0lyR3dYWVdnekxGMEdnVVhsdGU3VWZLZVk0X3VLQ2gxUDRFOE1JbVlKeUlHMXBZbVVyQ3p0R2VEaXkyYkxnLWcxbkQ3V1ZLT2Fwdw?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Amazonas",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "Infobae"
+          ],
+          "articulos": [
+            {
+              "titulo": "IGP registró un sismo de magnitud 4 en Condorcanqui, Amazonas, la tarde de este domingo 27 de diciembre",
+              "fuente": "Infobae",
+              "fecha_peru": "2026-12-27 15:46",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMkQ1d1NLbGFnLUhtR1paTFNTOHVrZHJ6T3lMMGxnM0JoN2prdmVIY2tuNFNtaUt2bGNvRThVVXY5S2t0U0ZkaWVILXZpTVFNalRjQ1RXaU1mRHNXd2F2VEhTaWRVNUFZUVhPUXFXcmRUV0FsYk83MUNlaXdUQlFZcDVnVVJGeElfcUF1M3lGbVd6Vi0wT0ZfaVRldlUwZC1aeDZMTHktRdIBwgFBVV95cUxNV2FaNVNQbU5DQnVmYTdRQl9NLWpoS2xKUkxnUDZMRldKa1JIRzhQSHliWnlyQzc5VzJLODhoeEM1c3dWUERBV2R0ZjlfeUloWUxFTVZxQTloSENXbGJrcWhoY2dzTHViakJPMWJzbWdxUVE4MENUN0lyR3dYWVdnekxGMEdnVVhsdGU3VWZLZVk0X3VLQ2gxUDRFOE1JbVlKeUlHMXBZbVVyQ3p0R2VEaXkyYkxnLWcxbkQ3V1ZLT2Fwdw?oc=5"
             }
           ]
         }
@@ -152,88 +395,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -78.5726,
-          -7.6357
-        ]
-      },
-      "properties": {
-        "id": "gdacs_FL_1104259",
-        "capa": "oficial",
-        "categoria": "inundacion",
-        "titulo": "Flood in Peru",
-        "descripcion": "Flood in Peru",
-        "fuente": "GDACS",
-        "confiabilidad": "alta",
-        "severidad": "baja",
-        "fecha_utc": "2026-12-27T18:32:05Z",
-        "fecha_peru": "2026-12-27 13:32:05",
-        "url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
-        "ubicacion_aproximada": false,
-        "metadata": {
-          "alertlevel": "Green",
-          "eventtype": "FL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -77.043,
-          -12.046
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_2e97affcad9c",
-        "capa": "noticias",
-        "categoria": "sismo",
-        "titulo": "Terremoto moderado mag. 4.0 - Northern Peru, Sunday 27 Dec 2026 a las 13:25 (Hora Lima)",
-        "descripcion": "3 notas agrupadas de 3 medio(s) en Lima.",
-        "fuente": "Volcano Discovery (+2)",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-27T18:25:51Z",
-        "fecha_peru": "2026-12-27 13:25:51",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYVlBUzVsWldDV09zUGQwMnlWX0NlQk5iY01oeVJab2ZjU25jODkzVWtScE9SVkgwcmQ4Tnh2NEZ6Q2J0LUFDR3NSNmMwaGFScWdMRTJPQkhwaDJrWVkzb0pCbVlWTEZCSXNqTzNITldJS2t3bTNxdFFxWldodUlnT0tUUDM4U19oQ0Ftdjl6TGNpbzJfeE9VT2ZoLU5xNjFNWXAwTWVJc2JYQQ?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Lima",
-          "total_notas": 3,
-          "total_medios": 3,
-          "medios": [
-            "Volcano Discovery",
-            "Facebook",
-            "RPP Noticias"
-          ],
-          "articulos": [
-            {
-              "titulo": "Terremoto moderado mag. 4.0 - Northern Peru, Sunday 27 Dec 2026 a las 13:25 (Hora Lima)",
-              "fuente": "Volcano Discovery",
-              "fecha_peru": "2026-12-27 13:25",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYVlBUzVsWldDV09zUGQwMnlWX0NlQk5iY01oeVJab2ZjU25jODkzVWtScE9SVkgwcmQ4Tnh2NEZ6Q2J0LUFDR3NSNmMwaGFScWdMRTJPQkhwaDJrWVkzb0pCbVlWTEZCSXNqTzNITldJS2t3bTNxdFFxWldodUlnT0tUUDM4U19oQ0Ftdjl6TGNpbzJfeE9VT2ZoLU5xNjFNWXAwTWVJc2JYQQ?oc=5"
-            },
-            {
-              "titulo": "🔴🔵TEMBLOR se registra en Lima, HOY, domingo 27 de diciembre: conoce la magnitud y epicentro, según el IGP🚨⬇",
-              "fuente": "Facebook",
-              "fecha_peru": "2026-12-27 11:56",
-              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUEZBaE5HNVRrS2k3UGVOUVpRTlRTZmRhOGh0OTlGVVptUmV3Yl8zTmY0MzRqRFJpX3NKbnkyUFU4djhGZDlORG13dHduZE15dWNTYm5PaFlwLXJoaW5YemJIWjY1THprUHNvUlpnbjYxTzMwcVBERUZRVGN4UXJpc2Yzcks5ZHhQY21JV3ZldWh5d2VPV3FaZUhoSHVrNXB2aVVIbGkxa0Izc003QTFFLUY5UnhldW5ZU1lOVDZiX2ljcElfSjNNMDNHU2pQNEI3bWkxdEJpTllPZTlMdEE?oc=5"
-            },
-            {
-              "titulo": "Un sismo de magnitud 3.6 remeció Lima esta mañana",
-              "fuente": "RPP Noticias",
-              "fecha_peru": "2026-12-27 07:14",
-              "url": "https://rpp.pe/lima/actualidad/un-sismo-de-magnitud-36-remecio-lima-esta-manana-noticia-1724547"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -77.71,
           -4.54
         ]
@@ -311,46 +472,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -80.632,
-          -5.194
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_fe79249e451f",
-        "capa": "noticias",
-        "categoria": "inundacion",
-        "titulo": "El desborde del río Piura afectó a 120 familias y anegó al menos 40 viviendas en Tambogrande",
-        "descripcion": "Reporte de Infobae. Ubicacion aproximada: Piura.",
-        "fuente": "Infobae",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-27T14:48:00Z",
-        "fecha_peru": "2026-12-27 09:48:00",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMnNGVzdXaFlpcE5ZdkRkRWl5UktQbnpaZW9tVngydDc0MElPdzBZNE5YVFJUcUQ1My1RQl9CQVRyTEdmdm4wZmFDektSbUFTbmtLRXdaVU81dFNuWlNqSktUeGJScmhfd3VvMllQcmttdFFsb1ZtNmFGMllTVTVFdGF5RTFtSGtqSEdnelI5SVIxMGxvc3hULXhmNUhjRHBRell1NkhyWDdCTmgyMy1ndTRUeU8yZks0SHUxX25DaWdsUEtFcEVFZm1KQVlUQdIB6AFBVV95cUxOdW9tWi1BMDlXMndqS0poUFRJN21TcWRWdGtCMHl0UF9vbFhxUnlyLU9UaXNWbjZETWF5SmtsTFVtV3BhTHlPZk05SVphOEVQME5vWUlsQm5TTS1NZEI4LUMyWi1zNnpxWWt2Q25PSDh5elhNOE9XUlhPUzNVN1JWeDhxWUdVS0dmN0lCQjN6VlZZVjJ6UTh2ajd4MnppRGZ3SE9DeTJfSFBxX3pXMzB2VUVQaHFvQlF3S3JNYVp2NEtHNGxzN0pjbDdqUGFxV0dlQjhPZHkwaUNKSEhDZE4zbHRfNUpLOVVK?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Piura",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "Infobae"
-          ],
-          "articulos": [
-            {
-              "titulo": "El desborde del río Piura afectó a 120 familias y anegó al menos 40 viviendas en Tambogrande",
-              "fuente": "Infobae",
-              "fecha_peru": "2026-12-27 09:48",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMnNGVzdXaFlpcE5ZdkRkRWl5UktQbnpaZW9tVngydDc0MElPdzBZNE5YVFJUcUQ1My1RQl9CQVRyTEdmdm4wZmFDektSbUFTbmtLRXdaVU81dFNuWlNqSktUeGJScmhfd3VvMllQcmttdFFsb1ZtNmFGMllTVTVFdGF5RTFtSGtqSEdnelI5SVIxMGxvc3hULXhmNUhjRHBRell1NkhyWDdCTmgyMy1ndTRUeU8yZks0SHUxX25DaWdsUEtFcEVFZm1KQVlUQdIB6AFBVV95cUxOdW9tWi1BMDlXMndqS0poUFRJN21TcWRWdGtCMHl0UF9vbFhxUnlyLU9UaXNWbjZETWF5SmtsTFVtV3BhTHlPZk05SVphOEVQME5vWUlsQm5TTS1NZEI4LUMyWi1zNnpxWWt2Q25PSDh5elhNOE9XUlhPUzNVN1JWeDhxWUdVS0dmN0lCQjN6VlZZVjJ6UTh2ajd4MnppRGZ3SE9DeTJfSFBxX3pXMzB2VUVQaHFvQlF3S3JNYVp2NEtHNGxzN0pjbDdqUGFxV0dlQjhPZHkwaUNKSEhDZE4zbHRfNUpLOVVK?oc=5"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -71.537,
           -16.409
         ]
@@ -360,8 +481,8 @@
         "capa": "noticias",
         "categoria": "huaico_deslizamiento",
         "titulo": "\"Acabo de vivir EL PEOR DÍA DE MI VIDA\": El dramático relato de un sobreviviente al huaico en Arequipa",
-        "descripcion": "2 notas agrupadas de 2 medio(s) en Arequipa.",
-        "fuente": "Perú 21 (+1)",
+        "descripcion": "Reporte de Perú 21. Ubicacion aproximada: Arequipa.",
+        "fuente": "Perú 21",
         "confiabilidad": "por_verificar",
         "severidad": "media",
         "fecha_utc": "2026-12-27T14:18:13Z",
@@ -370,11 +491,10 @@
         "ubicacion_aproximada": true,
         "metadata": {
           "lugar_detectado": "Arequipa",
-          "total_notas": 2,
-          "total_medios": 2,
+          "total_notas": 1,
+          "total_medios": 1,
           "medios": [
-            "Perú 21",
-            "Latina Noticias"
+            "Perú 21"
           ],
           "articulos": [
             {
@@ -382,12 +502,6 @@
               "fuente": "Perú 21",
               "fecha_peru": "2026-12-27 09:18",
               "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdlFiT29vSkZKbkxqdFhXdEZ6YUduTzlZSUpSbGNSbW5iMlJib1NjRnY2cjNha3ZzdzFhMkhhV201LTg4bVpYbUF4azZJdVRveHl2SW1kR3UtTlRhaTJmV19rQjdRZXV3ZFNLZWxjOEN6ZHNQUFhaY3k0dXp4SXQzdF9WaTN1b0NtRnZQN0Fzb1NFSHlwX2h3?oc=5"
-            },
-            {
-              "titulo": "Arequipa: cientos de vehículos siguen varados en la Panamericana Sur por huaico en Ocoña | VIDEO",
-              "fuente": "Latina Noticias",
-              "fecha_peru": "2026-12-26 16:43",
-              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ3FQUEJkTEdSRjZiSXRDTnMwbVc4SURqVndQZWFlSjFjTTdBSXZSWmZMdF9NOTMyVHdnV3VxUmhoTFhqYWJPR2oxaW5PTS1GNEFVRW14OTZkU0IteXZSaTRXbnptTU9nM1RZLUNKeVY2bGs1eUdVVnA1Yk9ObHpjSFRCYUN2OUxCQmlTRnQ5RVZHWGVrXzRhWkl0OUVuU040Mmp3ZmZBaWVlRmxncG84ZDZ2MDhKUzN3NWZOMEFHcmIzMnp6dWdPYnZPSC1vSjQ?oc=5"
             }
           ]
         }
@@ -496,6 +610,46 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -75.728,
+          -14.068
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_5a73cc1ba13c",
+        "capa": "noticias",
+        "categoria": "sismo",
+        "titulo": "Nuevo sismo sacude el Perú: temblor de magnitud 4.1 se sintió en Ica",
+        "descripcion": "Reporte de Infobae. Ubicacion aproximada: Ica.",
+        "fuente": "Infobae",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-27T01:11:00Z",
+        "fecha_peru": "2026-12-26 20:11:00",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbFdFTVNTMWdWUi11aDFaUi0xWGJ2eHRqWmdYMUdEZkRaNzdVS3hnTi1pZ0xDcktVdkJZeWVyQVNRVDB3RzA0NWx4c2xaSmNDX2NBMjFQcDhTcmxMcExkdm8tYjR2ZHZ2aVFHbHFiZFJVNzYwbkZYVWd3VnZ3RWIxYzFLNE1aYVJ4UnhwX1lYNEY3YzF0OFkxWdIBswFBVV95cUxPWk1PYmdUQy01bElfb2JEZFhmVTlJVjZHNk9aaDNvbzYwbDVIOXFvYWZWMmNHS1RrcURsdjlxQTFIV2JwMnhyS1poMmF4QVk4dzZrX09nWkNUTGxqeVpMMlgtY0VNUUwxbWV2QVpuTkktZGN4M1FaaDRkRVo4Mkc3ZTR0dGtVelZ1ZjBlbWRCQXUwSlJ0dGZUZzJpd1hIRmpKSjZyRkRvSG1xcUJNekFsSE9DTQ?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Ica",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "Infobae"
+          ],
+          "articulos": [
+            {
+              "titulo": "Nuevo sismo sacude el Perú: temblor de magnitud 4.1 se sintió en Ica",
+              "fuente": "Infobae",
+              "fecha_peru": "2026-12-26 20:11",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbFdFTVNTMWdWUi11aDFaUi0xWGJ2eHRqWmdYMUdEZkRaNzdVS3hnTi1pZ0xDcktVdkJZeWVyQVNRVDB3RzA0NWx4c2xaSmNDX2NBMjFQcDhTcmxMcExkdm8tYjR2ZHZ2aVFHbHFiZFJVNzYwbkZYVWd3VnZ3RWIxYzFLNE1aYVJ4UnhwX1lYNEY3YzF0OFkxWdIBswFBVV95cUxPWk1PYmdUQy01bElfb2JEZFhmVTlJVjZHNk9aaDNvbzYwbDVIOXFvYWZWMmNHS1RrcURsdjlxQTFIV2JwMnhyS1poMmF4QVk4dzZrX09nWkNUTGxqeVpMMlgtY0VNUUwxbWV2QVpuTkktZGN4M1FaaDRkRVo4Mkc3ZTR0dGtVelZ1ZjBlbWRCQXUwSlJ0dGZUZzJpd1hIRmpKSjZyRkRvSG1xcUJNekFsSE9DTQ?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -71.337,
           -17.639
         ]
@@ -505,8 +659,8 @@
         "capa": "noticias",
         "categoria": "huaico_deslizamiento",
         "titulo": "Huaico en Ilo interrumpe la Costanera Norte y deja cerca de 100 personas aisladas",
-        "descripcion": "2 notas agrupadas de 2 medio(s) en Ilo.",
-        "fuente": "Exitosa Noticias (+1)",
+        "descripcion": "Reporte de Exitosa Noticias. Ubicacion aproximada: Ilo.",
+        "fuente": "Exitosa Noticias",
         "confiabilidad": "por_verificar",
         "severidad": "media",
         "fecha_utc": "2026-12-27T01:05:00Z",
@@ -515,11 +669,10 @@
         "ubicacion_aproximada": true,
         "metadata": {
           "lugar_detectado": "Ilo",
-          "total_notas": 2,
-          "total_medios": 2,
+          "total_notas": 1,
+          "total_medios": 1,
           "medios": [
-            "Exitosa Noticias",
-            "Facebook"
+            "Exitosa Noticias"
           ],
           "articulos": [
             {
@@ -527,191 +680,8 @@
               "fuente": "Exitosa Noticias",
               "fecha_peru": "2026-12-26 20:05",
               "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVDJCZjUtcHd0SzgtNmxtT0RZTmhjR3RmWWV2amhhb2N6Vmk1aTlJaFhQZmNsX2NJM0JSczVWOE92N0d6Q2stOWJVcnlWbndrNzF2MFB2VGROY3ZWbEgydE55bXRUVFpBSU5tTklPbXFfNFI1UW5aZDFoTkZWUW5ZdHZkTEhfc1RqaGRWbU9JYWdzelplUnlJR2ZKTDF1MzExMmVrUUNfcnVIUENZcF9HYi1LUW5JR01hMk1INXZjbw?oc=5"
-            },
-            {
-              "titulo": "🔴🔵#ElInformativoDeExitosa📺📺 | Un huaico interrumpió el tránsito en la carretera Costanera, en Ilo, Moquegua, tras la activación de la quebrada La Gallina. La emergencia dejó vehículos y pasajeros varados en medio de las intensas lluvias.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe",
-              "fuente": "Facebook",
-              "fecha_peru": "2026-12-26 16:58",
-              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMGNUVnRJM3pIY3lrWmFET2FOaDBqUl83VzRJSnpIeXN0NVY3NW1oTDVEeU9UOWxfeUdFcUJQNjY4d2lwUnh6alFCZ2FnM05GOUlPUDA2WmVfeHZkbDUzUHU5OFRzVU52NGpRNlh2cFc2cUpkMkRYMUZWSklrcmJGM2J4dEFHUmttX21fUVFaOGdRZzRCN3NkWnhOU2x6cGhfOUp5VkJ5X3AtOEZfckVYb0VQdXFoWkVkdU9hUllFcHZMRnVoa0VTSHJjTFNsZTNvaVJ2WGV5ckpfQ1pURHltTTBMQ0Y5WThWZWgyNw?oc=5"
             }
           ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -70.935,
-          -17.198
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_1700cb7a3e69",
-        "capa": "noticias",
-        "categoria": "huaico_deslizamiento",
-        "titulo": "Moquegua: activación de la quebrada restringe el tránsito en el kilómetro 224 de la vía Costanera en Pacocha",
-        "descripcion": "Reporte de RPP Noticias. Ubicacion aproximada: Moquegua.",
-        "fuente": "RPP Noticias",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-27T01:00:25Z",
-        "fecha_peru": "2026-12-26 20:00:25",
-        "url": "https://rpp.pe/peru/actualidad/moquegua-activacion-de-la-quebrada-restringe-el-transito-en-el-kilometro-224-de-la-via-costanera-en-pacocha-noticia-1724530",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Moquegua",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "RPP Noticias"
-          ],
-          "articulos": [
-            {
-              "titulo": "Moquegua: activación de la quebrada restringe el tránsito en el kilómetro 224 de la vía Costanera en Pacocha",
-              "fuente": "RPP Noticias",
-              "fecha_peru": "2026-12-26 20:00",
-              "url": "https://rpp.pe/peru/actualidad/moquegua-activacion-de-la-quebrada-restringe-el-transito-en-el-kilometro-224-de-la-via-costanera-en-pacocha-noticia-1724530"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -76.233,
-          -12.138
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_fdcd0c048e6f",
-        "capa": "noticias",
-        "categoria": "huaico_deslizamiento",
-        "titulo": "Huarochirí: Vuelven los buses a la sierra tras huaico",
-        "descripcion": "2 notas agrupadas de 2 medio(s) en Huarochiri.",
-        "fuente": "Gaceta Perú TV (+1)",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-26T23:56:02Z",
-        "fecha_peru": "2026-12-26 18:56:02",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSDVTaUZrbmVRUDItMVAybnQ5RjZ6Tkg1MU56ekw0d2ZhV1kwT21WdlYtZ2x4WkdzVlItc2lOQzc0cnNGY2Vhdnh2b3VIVDJKcmZ4VWhYbGpVRG5uUWhOcV9JeWtXdDFLdmljeXpTaGh3dlNRQm9QYU9lWDVETWNQYjdZRC02azg1SmhoQklpSjhHM0k?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Huarochiri",
-          "total_notas": 2,
-          "total_medios": 2,
-          "medios": [
-            "Gaceta Perú TV",
-            "www.apnoticias.pe"
-          ],
-          "articulos": [
-            {
-              "titulo": "Huarochirí: Vuelven los buses a la sierra tras huaico",
-              "fuente": "Gaceta Perú TV",
-              "fecha_peru": "2026-12-26 18:56",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSDVTaUZrbmVRUDItMVAybnQ5RjZ6Tkg1MU56ekw0d2ZhV1kwT21WdlYtZ2x4WkdzVlItc2lOQzc0cnNGY2Vhdnh2b3VIVDJKcmZ4VWhYbGpVRG5uUWhOcV9JeWtXdDFLdmljeXpTaGh3dlNRQm9QYU9lWDVETWNQYjdZRC02azg1SmhoQklpSjhHM0k?oc=5"
-            },
-            {
-              "titulo": "Restablecen parcialmente el tránsito en la Carretera Central tras huaico en Huarochirí | El Comercio",
-              "fuente": "www.apnoticias.pe",
-              "fecha_peru": "2026-12-26 17:42",
-              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS01pb0NMNG9JSmgwNFFFVzhkczBObVo0b05MejVubEg5Wl9pY3NGWHEwOHhZdllNR3NHMTR1TGlma1dLREVIeko1OFhpa1VIRklSblJldlRpZjF5Q0xnQm5rS1lSTUJmQXlfWTc2RDZvSndiQ196bWxwMDZxZy1jSmdXM1dpRzVabU43R0VTbUhqUWw2eG1CU1ZqdHhzV01UYnVvUG9mNENxVXhKWWZxU0JBeTAyZHN2OXltdmFKRWtPT1RHaDRvaGtJNVhka2x6VUlB?oc=5"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -75.73,
-          -15.06
-        ]
-      },
-      "properties": {
-        "id": "igp_2026-0893",
-        "capa": "oficial",
-        "categoria": "sismo",
-        "titulo": "Sismo M4.1 - 69 km al NO de San Juan de Marcona, Nasca - Ica",
-        "descripcion": "Magnitud 4.1 | Profundidad 32 km | 69 km al NO de San Juan de Marcona, Nasca - Ica | Intensidad: II San Juan de Marcona",
-        "fuente": "IGP (CENSIS)",
-        "confiabilidad": "alta",
-        "severidad": "baja",
-        "fecha_utc": "2026-12-26T23:08:19Z",
-        "fecha_peru": "2026-12-26 18:08:19",
-        "url": "https://www.igp.gob.pe/servicios/api-acelerometrica/ran/file/20260893_20261226_230819.pdf",
-        "ubicacion_aproximada": false,
-        "metadata": {
-          "codigo": "2026-0893",
-          "magnitud": 4.1,
-          "profundidad_km": 32,
-          "intensidad": "II San Juan de Marcona"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -80.76,
-          -6.21
-        ]
-      },
-      "properties": {
-        "id": "igp_2026-0892",
-        "capa": "oficial",
-        "categoria": "sismo",
-        "titulo": "Sismo M4 - 73 km al S de Sechura, Sechura - Piura",
-        "descripcion": "Magnitud 4 | Profundidad 20 km | 73 km al S de Sechura, Sechura - Piura",
-        "fuente": "IGP (CENSIS)",
-        "confiabilidad": "alta",
-        "severidad": "baja",
-        "fecha_utc": "2026-12-26T22:46:08Z",
-        "fecha_peru": "2026-12-26 17:46:08",
-        "url": "https://www.igp.gob.pe/servicios/api-acelerometrica/ran/file/20260892_20261226_224608.pdf",
-        "ubicacion_aproximada": false,
-        "metadata": {
-          "codigo": "2026-0892",
-          "magnitud": 4.0,
-          "profundidad_km": 20,
-          "intensidad": ""
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -75.73,
-          -15.08
-        ]
-      },
-      "properties": {
-        "id": "igp_2026-0891",
-        "capa": "oficial",
-        "categoria": "sismo",
-        "titulo": "Sismo M4.3 - 68 km al NO de San Juan de Marcona, Nasca - Ica",
-        "descripcion": "Magnitud 4.3 | Profundidad 27 km | 68 km al NO de San Juan de Marcona, Nasca - Ica | Intensidad: II San Juan de Marcona",
-        "fuente": "IGP (CENSIS)",
-        "confiabilidad": "alta",
-        "severidad": "baja",
-        "fecha_utc": "2026-12-26T21:43:55Z",
-        "fecha_peru": "2026-12-26 16:43:55",
-        "url": "https://www.igp.gob.pe/servicios/api-acelerometrica/ran/file/20260891_20261226_214355.pdf",
-        "ubicacion_aproximada": false,
-        "metadata": {
-          "codigo": "2026-0891",
-          "magnitud": 4.3,
-          "profundidad_km": 27,
-          "intensidad": "II San Juan de Marcona"
         }
       }
     }
