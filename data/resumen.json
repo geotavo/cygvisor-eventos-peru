@@ -1,16 +1,16 @@
 {
-  "actualizado_utc": "2026-12-30T11:33:55Z",
-  "actualizado_peru": "2026-12-30 06:33:55",
+  "actualizado_utc": "2026-12-30T19:03:02Z",
+  "actualizado_peru": "2026-12-30 14:03:02",
   "ventana_horas": 24,
-  "total": 18,
+  "total": 16,
   "por_capa": {
-    "noticias": 15,
+    "noticias": 13,
     "oficial": 3
   },
   "por_categoria": {
-    "huaico_deslizamiento": 4,
-    "sismo": 6,
-    "inundacion": 8
+    "huaico_deslizamiento": 7,
+    "inundacion": 5,
+    "sismo": 4
   },
   "fuentes": {
     "IGP": {
@@ -35,7 +35,7 @@
     },
     "RSS_NOTICIAS": {
       "estado": "ok",
-      "eventos": 15
+      "eventos": 13
     }
   }
 }
