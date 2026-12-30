@@ -1,12 +1,330 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "actualizado_utc": "2026-12-30T03:38:30Z",
-    "actualizado_peru": "2026-12-29 22:38:30",
+    "actualizado_utc": "2026-12-30T11:33:55Z",
+    "actualizado_peru": "2026-12-30 06:33:55",
     "ventana_horas": 24,
-    "total": 15
+    "total": 18
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.537,
+          -16.409
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_f3e1c388efe9",
+        "capa": "noticias",
+        "categoria": "huaico_deslizamiento",
+        "titulo": "Influencer queda atrapado por huaico en Arequipa y camina 32 kilómetros para continuar su viaje por Perú",
+        "descripcion": "4 notas agrupadas de 3 medio(s) en Arequipa.",
+        "fuente": "www.apnoticias.pe (+3)",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-30T11:24:07Z",
+        "fecha_peru": "2026-12-30 06:24:07",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSlpuUThkU1F1dDJiX2pYMldfMjNOY3lEVTFOdWRwckJMWTUzSExnQWFVbDVBbTF2NWI4bEROaVQ5dVdhSlYtY0FzRVdxZndYR1JWRnZ4TkRxcWhWam1qUlZBc1B1ZXc3SjdOOE94OWZwX2dDaFJocERCUWJ5STNyejBKa2haMEFhQ2FrbmJYUGptTXU2T29BNTIzNGo2QXJmNHE4bUFhMWw5Nno1QTdMU2hWV2ZYRVI0a3lVN0VmejJSYTlEZVdaR1BaUFpBdjlpbU5URA?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Arequipa",
+          "total_notas": 4,
+          "total_medios": 3,
+          "medios": [
+            "www.apnoticias.pe",
+            "Diario Expreso",
+            "La República"
+          ],
+          "articulos": [
+            {
+              "titulo": "Influencer queda atrapado por huaico en Arequipa y camina 32 kilómetros para continuar su viaje por Perú",
+              "fuente": "www.apnoticias.pe",
+              "fecha_peru": "2026-12-30 06:24",
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSlpuUThkU1F1dDJiX2pYMldfMjNOY3lEVTFOdWRwckJMWTUzSExnQWFVbDVBbTF2NWI4bEROaVQ5dVdhSlYtY0FzRVdxZndYR1JWRnZ4TkRxcWhWam1qUlZBc1B1ZXc3SjdOOE94OWZwX2dDaFJocERCUWJ5STNyejBKa2haMEFhQ2FrbmJYUGptTXU2T29BNTIzNGo2QXJmNHE4bUFhMWw5Nno1QTdMU2hWV2ZYRVI0a3lVN0VmejJSYTlEZVdaR1BaUFpBdjlpbU5URA?oc=5"
+            },
+            {
+              "titulo": "Huaico derrumba puente en Piura y carretera en Arequipa: Así responde el MTC",
+              "fuente": "www.apnoticias.pe",
+              "fecha_peru": "2026-12-30 00:29",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMXJ4bTFoaXFmcURRb1JRTlEyU3ozT2ZjTFVsRkM5MEpLb1lmWWJZY0lWdVgwSV9RUVFIMUliNVBlTlRiZ3RJREFpT25BMzVTOTJndEFPd0pKYi1NMHk2QXF2d0YzZGNDMHNKUHhXRXV4ZmRYRWdYU0QwdlpiLVV4REw5eHl2anJkQmRVUVFycGNCR0MydVY5NUNTMVExbjVXWnM3azVWTG5kMXIyMkotNEtDZEY?oc=5"
+            },
+            {
+              "titulo": "Arequipa: restablecen tránsito en la Panamericana Sur tras huaico que bloqueó la carretera",
+              "fuente": "Diario Expreso",
+              "fecha_peru": "2026-12-29 21:38",
+              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObDdZQ2FJTF9TSEp5dnE3Qm1qWHIxbTRhY0RFMzQ4dFBKRGhiQ3R0djI0WWg0ZC1xeWZzdkROVU5MbHVMcHpweG51Yzc4aVJaYkNJdWFSUmIxaU1adVVTRFlra1BEZ0ZCLUdHanpGejFNd2pDUnE5enBMQkhSVW9qcVgzYkVZd2N0NWplUXJTc3RnRlh6cUNoQkFiWTNuR28tWGVEY05namd2LWRleFZkMnBWZnZDNDNaX2RpcV90N3hxazNkaGVYczMzNGN0R28tTU5ZbGFyQ0dMdGhFTDdLM3k0OA?oc=5"
+            },
+            {
+              "titulo": "Rescatan en helicóptero a madre boliviana y sus dos hijos tras quedar atrapados por huaico en Arequipa",
+              "fuente": "La República",
+              "fecha_peru": "2026-12-29 09:02",
+              "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQV2huMHlOUTBfNEtMbTBfU1ZpSUJvZENLSTNlbGhVZDU3UWRIYmFCUExhZVBKNWxqd3Zzcmh4UnNHYTN1dmhnNUxHaEJjdHo3VVlaQS1KU2pZVHgxaWxMQ1kxdEZFYVU0NUwyZktDeGpuNWtmRWlHcnFCN0Q1eVJHT3dSdVdZaDJYcm1aczgwQ2xXaXRCSXlsNUFlZkk1YWFUVHdGR2ZxQkFucURiVE8ySWRCZXI3Nmd1cnEzU0dUWE41NjhBMHQ0eDNrNGZRd0dDMjJ2ajdrRXVjU2ptYmJzYS1qTUxqSmU20gHuAUFVX3lxTFBOSkU3WnlTeWZQeTFqV0paMmFnSHpXa2tGUGVxOU5IRDZvSUdET3dteDRmNzFGUlNBdzNaLXMxUUxqZlFvQ0RIN2xvTXpHcndkSlZxY3F0NmhEMWVPWDJabnpZRldueWZJMy14NkFVUGJQNXZDaWptSGtGTDZydjFwU3JBZVBrQTJjV0hDTU5NU0dwY0gxQWQwY2NJSF9ZblpRcW9QWTJSdmNpa1FwNGdPLUtSNXZuY2RLbWZWNDNSYU5yMWRUdmJUc3oxXzdESGpGdmx5MG5XYmJ3elcwSnVwX1VDZF8yd1JQaVo5WGc?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.223,
+          -13.158
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_d22350ddf0f4",
+        "capa": "noticias",
+        "categoria": "sismo",
+        "titulo": "Un sismo de magnitud 4.0 remeció la región Ayacucho esta madrugada",
+        "descripcion": "Reporte de RPP Noticias. Ubicacion aproximada: Ayacucho.",
+        "fuente": "RPP Noticias",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-30T10:05:30Z",
+        "fecha_peru": "2026-12-30 05:05:30",
+        "url": "https://rpp.pe/peru/ayacucho/ayacucho-sismo-de-magnitud-40-remecio-la-region-esta-madrugada-noticia-1724939",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Ayacucho",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "RPP Noticias"
+          ],
+          "articulos": [
+            {
+              "titulo": "Un sismo de magnitud 4.0 remeció la región Ayacucho esta madrugada",
+              "fuente": "RPP Noticias",
+              "fecha_peru": "2026-12-30 05:05",
+              "url": "https://rpp.pe/peru/ayacucho/ayacucho-sismo-de-magnitud-40-remecio-la-region-esta-madrugada-noticia-1724939"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.5726,
+          -7.6357
+        ]
+      },
+      "properties": {
+        "id": "gdacs_FL_1104259",
+        "capa": "oficial",
+        "categoria": "inundacion",
+        "titulo": "Flood in Peru",
+        "descripcion": "Flood in Peru",
+        "fuente": "GDACS",
+        "confiabilidad": "alta",
+        "severidad": "baja",
+        "fecha_utc": "2026-12-30T09:36:56Z",
+        "fecha_peru": "2026-12-30 04:36:56",
+        "url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
+        "ubicacion_aproximada": false,
+        "metadata": {
+          "alertlevel": "Green",
+          "eventtype": "FL"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.939,
+          -14.835
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_e8db716c6038",
+        "capa": "noticias",
+        "categoria": "sismo",
+        "titulo": "Terremoto moderado mag. 4.0 (inconfirmado) - Departamento de Ayacucho, 93 km al norte de Provincia de Nazca, Perú, Wednesday 30 Dec 2026 a las 07:24 (Tiempo Universal)",
+        "descripcion": "Reporte de Volcano Discovery. Ubicacion aproximada: Nazca.",
+        "fuente": "Volcano Discovery",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-30T07:27:52Z",
+        "fecha_peru": "2026-12-30 02:27:52",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNVJvWjBHYUNlUXRCelVGaHROY05Ybm5WWmVmZDM3NzVmVERtNWNzUEhJUGlLN2FSZXlnd0d4UThCenQtc0dSQk45bU9oZ1dYX0xVVXNSZFNCQ1R6SGxNZFl2dEVlbDRFREE3UUYtNm42WUVCY1JVNzV6Z0ZzRnZGeTVXYmE3RkpDLTg1c29ZandGRGNETDZXVGNmWWNWYzBPQUdXUVFEUTc?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Nazca",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "Volcano Discovery"
+          ],
+          "articulos": [
+            {
+              "titulo": "Terremoto moderado mag. 4.0 (inconfirmado) - Departamento de Ayacucho, 93 km al norte de Provincia de Nazca, Perú, Wednesday 30 Dec 2026 a las 07:24 (Tiempo Universal)",
+              "fuente": "Volcano Discovery",
+              "fecha_peru": "2026-12-30 02:27",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNVJvWjBHYUNlUXRCelVGaHROY05Ybm5WWmVmZDM3NzVmVERtNWNzUEhJUGlLN2FSZXlnd0d4UThCenQtc0dSQk45bU9oZ1dYX0xVVXNSZFNCQ1R6SGxNZFl2dEVlbDRFREE3UUYtNm42WUVCY1JVNzV6Z0ZzRnZGeTVXYmE3RkpDLTg1c29ZandGRGNETDZXVGNmWWNWYzBPQUdXUVFEUTc?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.63,
+          -14.05
+        ]
+      },
+      "properties": {
+        "id": "igp_2026-0899",
+        "capa": "oficial",
+        "categoria": "sismo",
+        "titulo": "Sismo M4 - 35 km al SO de Sancos, Huanca Sancos - Ayacucho",
+        "descripcion": "Magnitud 4 | Profundidad 104 km | 35 km al SO de Sancos, Huanca Sancos - Ayacucho",
+        "fuente": "IGP (CENSIS)",
+        "confiabilidad": "alta",
+        "severidad": "baja",
+        "fecha_utc": "2026-12-30T07:24:36Z",
+        "fecha_peru": "2026-12-30 02:24:36",
+        "url": "https://www.igp.gob.pe/servicios/api-acelerometrica/ran/file/20260899_20261230_072436.pdf",
+        "ubicacion_aproximada": false,
+        "metadata": {
+          "codigo": "2026-0899",
+          "magnitud": 4.0,
+          "profundidad_km": 104,
+          "intensidad": ""
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.7,
+          -11.943
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_b4b3e233419a",
+        "capa": "noticias",
+        "categoria": "huaico_deslizamiento",
+        "titulo": "Vecinos de Chosica sin agua y en riesgo por huaico: \"Si llueve más de dos horas, deben evacuar\"",
+        "descripcion": "Reporte de www.apnoticias.pe. Ubicacion aproximada: Chosica.",
+        "fuente": "www.apnoticias.pe",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-30T05:27:57Z",
+        "fecha_peru": "2026-12-30 00:27:57",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcllKUXY1RUx1bThjNEtJMUstU1lySExnSFRUSExrZU5BNW9ybXZkaDVBU2pidTRuVFNZM0NVS1djQlVCYlBMMm9OMkxTZmxidGlWQmtYdUFidTN5M283TnU5N3hzSFZLYnpuUkFFWXpocUtUV0NPN2lvMVo5SFM1cW80clF4UzhhNlI2QUw0bi05ZVBKSEIyUjhOWEktWnNKb3VTd1J6NzQtUmdJWGVNcFVuSnQwNlRtN0R4ajh5QmdKcGc3T0NHU01n?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Chosica",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "www.apnoticias.pe"
+          ],
+          "articulos": [
+            {
+              "titulo": "Vecinos de Chosica sin agua y en riesgo por huaico: \"Si llueve más de dos horas, deben evacuar\"",
+              "fuente": "www.apnoticias.pe",
+              "fecha_peru": "2026-12-30 00:27",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcllKUXY1RUx1bThjNEtJMUstU1lySExnSFRUSExrZU5BNW9ybXZkaDVBU2pidTRuVFNZM0NVS1djQlVCYlBMMm9OMkxTZmxidGlWQmtYdUFidTN5M283TnU5N3hzSFZLYnpuUkFFWXpocUtUV0NPN2lvMVo5SFM1cW80clF4UzhhNlI2QUw0bi05ZVBKSEIyUjhOWEktWnNKb3VTd1J6NzQtUmdJWGVNcFVuSnQwNlRtN0R4ajh5QmdKcGc3T0NHU01n?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.632,
+          -5.194
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_fbf27fa4eb75",
+        "capa": "noticias",
+        "categoria": "sismo",
+        "titulo": "Lisboa – Piura: Del desastre a la reconstrucción. Lecciones",
+        "descripcion": "Reporte de RPP Noticias. Ubicacion aproximada: Piura.",
+        "fuente": "RPP Noticias",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-30T04:02:27Z",
+        "fecha_peru": "2026-12-29 23:02:27",
+        "url": "https://rpp.pe/columnistas/ricardoleninalfredofallacarrillo/lisboa-piura-del-desastre-a-la-reconstruccion-lecciones-noticia-1724929",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Piura",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "RPP Noticias"
+          ],
+          "articulos": [
+            {
+              "titulo": "Lisboa – Piura: Del desastre a la reconstrucción. Lecciones",
+              "fuente": "RPP Noticias",
+              "fecha_peru": "2026-12-29 23:02",
+              "url": "https://rpp.pe/columnistas/ricardoleninalfredofallacarrillo/lisboa-piura-del-desastre-a-la-reconstruccion-lecciones-noticia-1724929"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.256,
+          -10.683
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_e333084108b7",
+        "capa": "noticias",
+        "categoria": "inundacion",
+        "titulo": "Pasco: desborde de los ríos Pichis y Mayro inunda viviendas, comercios en tres distritos",
+        "descripcion": "Reporte de Agencia Andina. Ubicacion aproximada: Pasco.",
+        "fuente": "Agencia Andina",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-30T03:15:55Z",
+        "fecha_peru": "2026-12-29 22:15:55",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSlNRWXJodE1jRG1KWkk0d2xBTjl2SFFXbmtnS1psRF9WOUlkZldjZnYyaXR5UTJuVVhaZG9nczl6c1JJZmVMZFNxMVhXN180dXpId1ZqSV9RX095djZoQjdLSkZmTEpRT25BU0pZd1NzLXdxMEVXOUlSWU5feFQ4WHFIN1lOclBXMkdPOGZPdk00a2ZIRXU5Z08wY1RKUHV1VEtFTXZrZlU4ZXNyelFxaXpBQ0c3Rm53TjBPVDlfR0ZwcjBrYmc?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Pasco",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "Agencia Andina"
+          ],
+          "articulos": [
+            {
+              "titulo": "Pasco: desborde de los ríos Pichis y Mayro inunda viviendas, comercios en tres distritos",
+              "fuente": "Agencia Andina",
+              "fecha_peru": "2026-12-29 22:15",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSlNRWXJodE1jRG1KWkk0d2xBTjl2SFFXbmtnS1psRF9WOUlkZldjZnYyaXR5UTJuVVhaZG9nczl6c1JJZmVMZFNxMVhXN180dXpId1ZqSV9RX095djZoQjdLSkZmTEpRT25BU0pZd1NzLXdxMEVXOUlSWU5feFQ4WHFIN1lOclBXMkdPOGZPdk00a2ZIRXU5Z08wY1RKUHV1VEtFTXZrZlU4ZXNyelFxaXpBQ0c3Rm53TjBPVDlfR0ZwcjBrYmc?oc=5"
+            }
+          ]
+        }
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -21,17 +339,17 @@
         "capa": "noticias",
         "categoria": "huaico_deslizamiento",
         "titulo": "🔴🔵 #ElInformativoDeExitosa📺📺 | Realizan una misa de ocho días en memoria de las más de 80 víctimas mortales que dejó el trágico huaico en el distrito de San Gabán, en la región Puno.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe",
-        "descripcion": "3 notas agrupadas de 2 medio(s) en Puno.",
-        "fuente": "Facebook (+2)",
+        "descripcion": "4 notas agrupadas de 2 medio(s) en Puno.",
+        "fuente": "Facebook (+3)",
         "confiabilidad": "por_verificar",
         "severidad": "media",
         "fecha_utc": "2026-12-30T03:00:16Z",
         "fecha_peru": "2026-12-29 22:00:16",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQWNTTlNOY0R1d0JxdkpJWklVbTJEaFZuUHBvcFRITzduMVB2TGxERVFnbnpsUkRuNm01QlRjQ2pGRFhFOFQ1WHk3ckgwNGF2N1FFWG56RkRSeG56MzNacFdMdVkwMGo0TFBlYzlFSE1qMzlfaFI4a2hiSVg3S0NSd3F2QzlWc0VuWlpvcXpuc0JURG5FSENibmVQMFZPclBodEdhRk42ME02NkJtSG1POFBabWdhVUpNZ2dCa2xCb1hBbkZIUlNoWmdRSEQ0TlhDZVNubnBqUEt5ejI3R0xnTlRMY3FvemlJN293?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQd2Eya1NBeEZha2YtSXdZckpnZzRMX2Vidm5DVEc0UG53WnNPQTVzc0Roa0NOVzBaLVBzeVQ2SGNSMk53WjdwQTZ4ZDFJZi0zZUVrU3RTZC10bzFqRDFQdVJnbk9MRlF1bHJXT2xQdGFTMGd0eXcwSk55UlFJWlMzVUZaN2VsSGhrdHgtdUVjc0YzeUFGNnlhamExOFFKNWcwOWp2aEhuYzNpQlo4U1FHYXFYMTdCQUJiZXNXd09ub2tENS1pN2hJdGtvc3JPWV9tMjRVS1drNmwzOEM5OUNLWEFpSklKR2VaSml3?oc=5",
         "ubicacion_aproximada": true,
         "metadata": {
           "lugar_detectado": "Puno",
-          "total_notas": 3,
+          "total_notas": 4,
           "total_medios": 2,
           "medios": [
             "Facebook",
@@ -42,7 +360,13 @@
               "titulo": "🔴🔵 #ElInformativoDeExitosa📺📺 | Realizan una misa de ocho días en memoria de las más de 80 víctimas mortales que dejó el trágico huaico en el distrito de San Gabán, en la región Puno.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe",
               "fuente": "Facebook",
               "fecha_peru": "2026-12-29 22:00",
-              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQWNTTlNOY0R1d0JxdkpJWklVbTJEaFZuUHBvcFRITzduMVB2TGxERVFnbnpsUkRuNm01QlRjQ2pGRFhFOFQ1WHk3ckgwNGF2N1FFWG56RkRSeG56MzNacFdMdVkwMGo0TFBlYzlFSE1qMzlfaFI4a2hiSVg3S0NSd3F2QzlWc0VuWlpvcXpuc0JURG5FSENibmVQMFZPclBodEdhRk42ME02NkJtSG1POFBabWdhVUpNZ2dCa2xCb1hBbkZIUlNoWmdRSEQ0TlhDZVNubnBqUEt5ejI3R0xnTlRMY3FvemlJN293?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQd2Eya1NBeEZha2YtSXdZckpnZzRMX2Vidm5DVEc0UG53WnNPQTVzc0Roa0NOVzBaLVBzeVQ2SGNSMk53WjdwQTZ4ZDFJZi0zZUVrU3RTZC10bzFqRDFQdVJnbk9MRlF1bHJXT2xQdGFTMGd0eXcwSk55UlFJWlMzVUZaN2VsSGhrdHgtdUVjc0YzeUFGNnlhamExOFFKNWcwOWp2aEhuYzNpQlo4U1FHYXFYMTdCQUJiZXNXd09ub2tENS1pN2hJdGtvc3JPWV9tMjRVS1drNmwzOEM5OUNLWEFpSklKR2VaSml3?oc=5"
+            },
+            {
+              "titulo": "SE OLVIDARON DE ELLOS | Han pasado ocho días desde la tragedia en San Gabán, cuyo deslizamiento ha dejado cerca de 80 muertos. Los cuerpos aún son recuperados y todavía hay desaparecidos. Autoridades locales denunciaron que miembros del Ejército y los rescatistas enviados por el Gobierno demoraron en realizar su trabajo debido a la falta de logística, pese a encontrarse en la zona y ante la mirada de los pobladores a diferencia de los propios comuneros quienes continúan hasta hoy con las jornadas de búsqueda y rescate. \n#loultimonoticiasperu #keikofujimori #fujimori #fujimorismo #fuerzapopular  #fy #foryou   #sangaban #lluvias #fenomenodelniño #afectadoslluvias #lluviastorrenciales #lluviashoy #huaico #puno",
+              "fuente": "Facebook",
+              "fecha_peru": "2026-12-29 19:14",
+              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUlJNZDVfenRHeUZWYjJSQ0F0MURLV0dra2hUamM2ZXo0Z2MwckJwMUFMN3E0YW5XemM5V0NHVGt2ZC1TcHJXbGRHcEZqdzVwWjV0VWIyS05lcjFtYk5XTE9qS181aTl3MFpjd1VQSWFoV1BkdHZocDdiM1p4ZjhxQlNWUjlHa2tSNU9Ha09JSWtvMXdxZjEzX3UyTC1qVlN1MzZON3hWZy0ydWxCVG5NcC1kWWNWYzB1bG9Na1FWcDZfQzV6ZE1qMjV4VFVfSEVTZ2JqdVVKSVU4WXJGOUdXVzVfTQ?oc=5"
             },
             {
               "titulo": "El Búho.pe. . SE OLVIDARON DE ELLOS | Han pasado ocho días desde la tragedia en San Gabán, cuyo deslizamiento ha dejado cerca de 80 muertos. Los cuerpos aún son recuperados y todavía hay desaparecidos. Autoridades locales denunciaron que miembros del Ejército y los rescatistas enviados por el Gobierno demoraron en realizar su trabajo debido a la falta de logística, pese a encontrarse en la zona y ante la mirada de los pobladores a diferencia de los propios comuneros quienes continúan hasta hoy con las jornadas de búsqueda y rescate. \n#loultimonoticiasperu #keikofujimori #fujimori #fujimorismo #fuerzapopular  #fy #foryou   #sangaban #lluvias #fenomenodelniño #afectadoslluvias #lluviastorrenciales #lluviashoy #huaico #puno",
@@ -55,53 +379,6 @@
               "fuente": "La República",
               "fecha_peru": "2026-12-29 10:05",
               "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPd2FyaXlvVnVVREhqall0VDVlRl9vQkR2OHFwdXRtUWRzUVBSS3FPVWMtNHVlRERqVzZMd010UV9YcGs1bS1tc1VidEptMW15S3pfazZEVlZFWkVJajdyODlacFdnbHlteHhqa0xvQ1c3Ylk5amJjTDY1VFkyUjZwalVzZk85eHpiV0JxQ3NsVmJZUW9EbDRWTGlzbmw3Y3JhcFkyTkxtckdiY1V3ZjJpUGxKMnNrSjM3OUNDQktzVnBRa3lDcjExRHVJV0t1Qm9Pb0JMUU44dDZhX2ZwRzBYVl9sOWgwWFc4MThaVUk0Q2hOOXZIdFZQbXFEclc4cnhqREJmUG1vdEFhemRQ0gGSAkFVX3lxTE1xWm04LUkyOGRWSGtaN1dVOGFjSUpjbEhBUWJ3aXcxRHJDRGVZZU1LM3htM3RPNk9EdlhHVzdyQkxKb2R5UjVCUTZiTVZyZ2tPVFp2VkI4MXlDUXBySDF5ejJKZV80UjlNYlBQbXVkaGtUOXJaTk5HYW5LeHBERF9JMURXS2NTblQ5QjJzRWxVSjZNX01vTF9nNlh6bWtqN1g2V0lNZHAyTUd6eWluT1haeHFoN0JoOTNFeDloSnJQXzh4bkFSZWF5ZElZOUVvUUhucGdSSUk2aEE1ekYxX0ZoN0lwNWF4NE1hRFhNVWhjMXRyVFR3Yk5hcjZaMHo5YjF5dkZMVC1Bc3JuUm1NMHR4VFE?oc=5"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -71.537,
-          -16.409
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_f3e1c388efe9",
-        "capa": "noticias",
-        "categoria": "huaico_deslizamiento",
-        "titulo": "Arequipa: restablecen tránsito en la Panamericana Sur tras huaico que bloqueó la carretera",
-        "descripcion": "2 notas agrupadas de 2 medio(s) en Arequipa.",
-        "fuente": "Diario Expreso (+1)",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-30T02:37:49Z",
-        "fecha_peru": "2026-12-29 21:37:49",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObDdZQ2FJTF9TSEp5dnE3Qm1qWHIxbTRhY0RFMzQ4dFBKRGhiQ3R0djI0WWg0ZC1xeWZzdkROVU5MbHVMcHpweG51Yzc4aVJaYkNJdWFSUmIxaU1adVVTRFlra1BEZ0ZCLUdHanpGejFNd2pDUnE5enBMQkhSVW9qcVgzYkVZd2N0NWplUXJTc3RnRlh6cUNoQkFiWTNuR28tWGVEY05namd2LWRleFZkMnBWZnZDNDNaX2RpcV90N3hxazNkaGVYczMzNGN0R28tTU5ZbGFyQ0dMdGhFTDdLM3k0OA?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Arequipa",
-          "total_notas": 2,
-          "total_medios": 2,
-          "medios": [
-            "Diario Expreso",
-            "La República"
-          ],
-          "articulos": [
-            {
-              "titulo": "Arequipa: restablecen tránsito en la Panamericana Sur tras huaico que bloqueó la carretera",
-              "fuente": "Diario Expreso",
-              "fecha_peru": "2026-12-29 21:37",
-              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObDdZQ2FJTF9TSEp5dnE3Qm1qWHIxbTRhY0RFMzQ4dFBKRGhiQ3R0djI0WWg0ZC1xeWZzdkROVU5MbHVMcHpweG51Yzc4aVJaYkNJdWFSUmIxaU1adVVTRFlra1BEZ0ZCLUdHanpGejFNd2pDUnE5enBMQkhSVW9qcVgzYkVZd2N0NWplUXJTc3RnRlh6cUNoQkFiWTNuR28tWGVEY05namd2LWRleFZkMnBWZnZDNDNaX2RpcV90N3hxazNkaGVYczMzNGN0R28tTU5ZbGFyQ0dMdGhFTDdLM3k0OA?oc=5"
-            },
-            {
-              "titulo": "Rescatan en helicóptero a madre boliviana y sus dos hijos tras quedar atrapados por huaico en Arequipa",
-              "fuente": "La República",
-              "fecha_peru": "2026-12-29 09:02",
-              "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQV2huMHlOUTBfNEtMbTBfU1ZpSUJvZENLSTNlbGhVZDU3UWRIYmFCUExhZVBKNWxqd3Zzcmh4UnNHYTN1dmhnNUxHaEJjdHo3VVlaQS1KU2pZVHgxaWxMQ1kxdEZFYVU0NUwyZktDeGpuNWtmRWlHcnFCN0Q1eVJHT3dSdVdZaDJYcm1aczgwQ2xXaXRCSXlsNUFlZkk1YWFUVHdGR2ZxQkFucURiVE8ySWRCZXI3Nmd1cnEzU0dUWE41NjhBMHQ0eDNrNGZRd0dDMjJ2ajdrRXVjU2ptYmJzYS1qTUxqSmU20gHuAUFVX3lxTFBOSkU3WnlTeWZQeTFqV0paMmFnSHpXa2tGUGVxOU5IRDZvSUdET3dteDRmNzFGUlNBdzNaLXMxUUxqZlFvQ0RIN2xvTXpHcndkSlZxY3F0NmhEMWVPWDJabnpZRldueWZJMy14NkFVUGJQNXZDaWptSGtGTDZydjFwU3JBZVBrQTJjV0hDTU5NU0dwY0gxQWQwY2NJSF9ZblpRcW9QWTJSdmNpa1FwNGdPLUtSNXZuY2RLbWZWNDNSYU5yMWRUdmJUc3oxXzdESGpGdmx5MG5XYmJ3elcwSnVwX1VDZF8yd1JQaVo5WGc?oc=5"
             }
           ]
         }
@@ -206,74 +483,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -78.5726,
-          -7.6357
-        ]
-      },
-      "properties": {
-        "id": "gdacs_FL_1104259",
-        "capa": "oficial",
-        "categoria": "inundacion",
-        "titulo": "Flood in Peru",
-        "descripcion": "Flood in Peru",
-        "fuente": "GDACS",
-        "confiabilidad": "alta",
-        "severidad": "baja",
-        "fecha_utc": "2026-12-29T23:29:01Z",
-        "fecha_peru": "2026-12-29 18:29:01",
-        "url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
-        "ubicacion_aproximada": false,
-        "metadata": {
-          "alertlevel": "Green",
-          "eventtype": "FL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -77.118,
-          -12.056
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_4295820a433d",
-        "capa": "noticias",
-        "categoria": "inundacion",
-        "titulo": "Fenómeno El Niño: ¿Qué zonas de Lima y Callao se verían más afectadas ante un desborde histórico del río Rímac y sus quebradas?",
-        "descripcion": "Reporte de El Comercio Perú. Ubicacion aproximada: Callao.",
-        "fuente": "El Comercio Perú",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-29T23:00:00Z",
-        "fecha_peru": "2026-12-29 18:00:00",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPS1habGdocllZWVJYX2ZwT190MHZ0Wm9XaUMza0pHMGpEMkRzS3I1WWhoN3V2QTNzXzBQc3d4Z1NsX1M5eVlMUmNDT1g1Rzh0VU1fUXA4b3lUSzZqN1lLNXppdUt5OGtpVkhrU1hUdDZXaWdmMGVJU0ZJMHlSOWRyUndmN2FzWkQ4aXdQLTBuaDZXaU5OMjNtMXR2WmtBOFQ0Q3JkR09KT1g1Ukx5OHVOckstZnBLelhlR2xKN2pPN0VLN2U0aXlXb0ZpbjNXaXMwZ0c2OGRUclJoMEFWd2pXb1J5RGt4UHlndlpjaTM1RE1XYlQ5?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Callao",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "El Comercio Perú"
-          ],
-          "articulos": [
-            {
-              "titulo": "Fenómeno El Niño: ¿Qué zonas de Lima y Callao se verían más afectadas ante un desborde histórico del río Rímac y sus quebradas?",
-              "fuente": "El Comercio Perú",
-              "fecha_peru": "2026-12-29 18:00",
-              "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPS1habGdocllZWVJYX2ZwT190MHZ0Wm9XaUMza0pHMGpEMkRzS3I1WWhoN3V2QTNzXzBQc3d4Z1NsX1M5eVlMUmNDT1g1Rzh0VU1fUXA4b3lUSzZqN1lLNXppdUt5OGtpVkhrU1hUdDZXaWdmMGVJU0ZJMHlSOWRyUndmN2FzWkQ4aXdQLTBuaDZXaU5OMjNtMXR2WmtBOFQ0Q3JkR09KT1g1Ukx5OHVOckstZnBLelhlR2xKN2pPN0VLN2U0aXlXb0ZpbjNXaXMwZ0c2OGRUclJoMEFWd2pXb1J5RGt4UHlndlpjaTM1RE1XYlQ5?oc=5"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -80.822,
           -5.557
         ]
@@ -354,6 +563,46 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -77.118,
+          -12.056
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_4295820a433d",
+        "capa": "noticias",
+        "categoria": "inundacion",
+        "titulo": "Fenómeno El Niño: ¿Qué zonas de Lima y Callao se verían más afectadas ante un desborde histórico del río Rímac y sus quebradas?",
+        "descripcion": "Reporte de El Comercio Perú. Ubicacion aproximada: Callao.",
+        "fuente": "El Comercio Perú",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-29T20:11:00Z",
+        "fecha_peru": "2026-12-29 15:11:00",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPS1habGdocllZWVJYX2ZwT190MHZ0Wm9XaUMza0pHMGpEMkRzS3I1WWhoN3V2QTNzXzBQc3d4Z1NsX1M5eVlMUmNDT1g1Rzh0VU1fUXA4b3lUSzZqN1lLNXppdUt5OGtpVkhrU1hUdDZXaWdmMGVJU0ZJMHlSOWRyUndmN2FzWkQ4aXdQLTBuaDZXaU5OMjNtMXR2WmtBOFQ0Q3JkR09KT1g1Ukx5OHVOckstZnBLelhlR2xKN2pPN0VLN2U0aXlXb0ZpbjNXaXMwZ0c2OGRUclJoMEFWd2pXb1J5RGt4UHlndlpjaTM1RE1XYlQ5?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Callao",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "El Comercio Perú"
+          ],
+          "articulos": [
+            {
+              "titulo": "Fenómeno El Niño: ¿Qué zonas de Lima y Callao se verían más afectadas ante un desborde histórico del río Rímac y sus quebradas?",
+              "fuente": "El Comercio Perú",
+              "fecha_peru": "2026-12-29 15:11",
+              "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPS1habGdocllZWVJYX2ZwT190MHZ0Wm9XaUMza0pHMGpEMkRzS3I1WWhoN3V2QTNzXzBQc3d4Z1NsX1M5eVlMUmNDT1g1Rzh0VU1fUXA4b3lUSzZqN1lLNXppdUt5OGtpVkhrU1hUdDZXaWdmMGVJU0ZJMHlSOWRyUndmN2FzWkQ4aXdQLTBuaDZXaU5OMjNtMXR2WmtBOFQ0Q3JkR09KT1g1Ukx5OHVOckstZnBLelhlR2xKN2pPN0VLN2U0aXlXb0ZpbjNXaXMwZ0c2OGRUclJoMEFWd2pXb1J5RGt4UHlndlpjaTM1RE1XYlQ5?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -81.06,
           -4.02
         ]
@@ -376,46 +625,6 @@
           "magnitud": 4.0,
           "profundidad_km": 32,
           "intensidad": "II-III Máncora"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -76.7,
-          -11.943
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_e7fffd8203e6",
-        "capa": "noticias",
-        "categoria": "inundacion",
-        "titulo": "Lurigancho-Chosica: ollita común 'Ten fe' pide apoyo debido a afectaciones de su local tras inicio de lluvias",
-        "descripcion": "Reporte de RPP Noticias. Ubicacion aproximada: Chosica.",
-        "fuente": "RPP Noticias",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-29T19:14:37Z",
-        "fecha_peru": "2026-12-29 14:14:37",
-        "url": "https://rpp.pe/videos/la-rotativa-del-aire/lurigancho-chosica-ollita-comun-ten-fe-pide-apoyo-debido-a-afectaciones-de-su-local-tras-inicio-de-lluvias-noticia-1724872",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Chosica",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "RPP Noticias"
-          ],
-          "articulos": [
-            {
-              "titulo": "Lurigancho-Chosica: ollita común 'Ten fe' pide apoyo debido a afectaciones de su local tras inicio de lluvias",
-              "fuente": "RPP Noticias",
-              "fecha_peru": "2026-12-29 14:14",
-              "url": "https://rpp.pe/videos/la-rotativa-del-aire/lurigancho-chosica-ollita-comun-ten-fe-pide-apoyo-debido-a-afectaciones-de-su-local-tras-inicio-de-lluvias-noticia-1724872"
-            }
-          ]
         }
       }
     },
@@ -548,86 +757,6 @@
               "fuente": "Facebook",
               "fecha_peru": "2026-12-29 08:33",
               "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZTNKZjVtZGlsVDB1WDZyNldxRDJma3o5RlNpcWI2OUZvRElOTFlLUDZQa2JRMDRMcEh5M2QzTXBZN00wWlRkQkJ3TzBCdkhfalNCZDdfSG5aMS11WmozLTZUWFgyMnFPMmh3VU5SbENwQTUyTzdRanE4TmFlUGdFa0pwWUxnaTNKYWxuSFlHanVrd2l0cnJ3dkNUTWJ0RlFHb3RBRjNCdkZfcW0tcWV0M2I5NWZsSDBDZ0l5Sm1GMVcwbE1lcHV5RDNLbElOaHhXYWxJNXRKWUdkazZuZ21Vc3dVVFdDMUFVVmZzOEVWdHhUdEE5TGQ0U1lB?oc=5"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -76.7,
-          -11.943
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_b4b3e233419a",
-        "capa": "noticias",
-        "categoria": "huaico_deslizamiento",
-        "titulo": "'Si viene un huaico más fuerte, desaparecemos': Pánico en Chosica por lluvias",
-        "descripcion": "Reporte de www.apnoticias.pe. Ubicacion aproximada: Chosica.",
-        "fuente": "www.apnoticias.pe",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-29T06:33:54Z",
-        "fecha_peru": "2026-12-29 01:33:54",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOenBVdVMwamtLaEg2dmdwNm5TUE5zOHNqMTBYVTYwWEdMWnZNN1c4Q0EteFZKVlA5UzZ4WDluaVlxMGo5eUlzUDB4ZTJvUHhXUzZ2eWtDRy15TU05UVp0WC1xVERYZXhoSEFaUUhQeHhWbUpOSDN3dWhmYzhVMDdOcm13Z0lOQ29rTW5SeHl2ZFlrZzJ6UkdTMFRqNjZ2czlXamVsZkhDU2tWZWpJMjFGRTRn?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Chosica",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "www.apnoticias.pe"
-          ],
-          "articulos": [
-            {
-              "titulo": "'Si viene un huaico más fuerte, desaparecemos': Pánico en Chosica por lluvias",
-              "fuente": "www.apnoticias.pe",
-              "fecha_peru": "2026-12-29 01:33",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOenBVdVMwamtLaEg2dmdwNm5TUE5zOHNqMTBYVTYwWEdMWnZNN1c4Q0EteFZKVlA5UzZ4WDluaVlxMGo5eUlzUDB4ZTJvUHhXUzZ2eWtDRy15TU05UVp0WC1xVERYZXhoSEFaUUhQeHhWbUpOSDN3dWhmYzhVMDdOcm13Z0lOQ29rTW5SeHl2ZFlrZzJ6UkdTMFRqNjZ2czlXamVsZkhDU2tWZWpJMjFGRTRn?oc=5"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -77.043,
-          -12.046
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_3e3d30126ff7",
-        "capa": "noticias",
-        "categoria": "incendio",
-        "titulo": "Centro de Lima: Bomberos combaten incendio en almacén en el jr. Paruro",
-        "descripcion": "Reporte de Agencia Andina. Ubicacion aproximada: Lima.",
-        "fuente": "Agencia Andina",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-29T05:52:45Z",
-        "fecha_peru": "2026-12-29 00:52:45",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOW13X1hObGEwZUp1cFVsMkdOTWVNelZOWlluay1rME1NNG15cVktSnBGVC1IbzdnSktFamNFQ0FtdXViTDVCM0IwUFlPOW16S3c3amJ5ZXl0ZjNialVKRHd1TkJRWVpFMWdBb1M2Wnc3aV9OTVpjTkplUmUzLXp6MzlZcFp1TG5GcFd6UTF4RmtFTjVDdy0zaHZFeXF4MkY3UGhNRjdpRjFCQQ?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Lima",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "Agencia Andina"
-          ],
-          "articulos": [
-            {
-              "titulo": "Centro de Lima: Bomberos combaten incendio en almacén en el jr. Paruro",
-              "fuente": "Agencia Andina",
-              "fecha_peru": "2026-12-29 00:52",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOW13X1hObGEwZUp1cFVsMkdOTWVNelZOWlluay1rME1NNG15cVktSnBGVC1IbzdnSktFamNFQ0FtdXViTDVCM0IwUFlPOW16S3c3amJ5ZXl0ZjNialVKRHd1TkJRWVpFMWdBb1M2Wnc3aV9OTVpjTkplUmUzLXp6MzlZcFp1TG5GcFd6UTF4RmtFTjVDdy0zaHZFeXF4MkY3UGhNRjdpRjFCQQ?oc=5"
             }
           ]
         }
