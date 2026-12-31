@@ -1,12 +1,317 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "actualizado_utc": "2026-12-31T15:58:48Z",
-    "actualizado_peru": "2026-12-31 10:58:48",
+    "actualizado_utc": "2026-12-31T21:47:51Z",
+    "actualizado_peru": "2026-12-31 16:47:51",
     "ventana_horas": 24,
-    "total": 15
+    "total": 17
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.632,
+          -5.194
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_06ed9c459fe8",
+        "capa": "noticias",
+        "categoria": "huaico_deslizamiento",
+        "titulo": "Huaico afecta viviendas y deja caminos bloqueados en el caserío Sicacate, en Piura",
+        "descripcion": "2 notas agrupadas de 2 medio(s) en Piura.",
+        "fuente": "Perú 21 (+1)",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-31T20:56:17Z",
+        "fecha_peru": "2026-12-31 15:56:17",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNm5XamdTTzZqNHFDclJtTnpHaDBWQkR0T0RnUjU1Tkd1d2FKTjR5RWVuOHB4ZHo5dy1za3NnVjJKQlBPQTR4ZVBIMmR5ZEQzT0dON3MxdmlSWXpNUDlkbGIxMVlOVWxiWGJuYjFQMDYycUtfRFZaaVlIelV6RjFzQmdlU0ZjcmJhRnB4Q3Y0eHhzR0lhSDRpUVRZQ01DZjVBOVJsU1FnTkI?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Piura",
+          "total_notas": 2,
+          "total_medios": 2,
+          "medios": [
+            "Perú 21",
+            "La República"
+          ],
+          "articulos": [
+            {
+              "titulo": "Huaico afecta viviendas y deja caminos bloqueados en el caserío Sicacate, en Piura",
+              "fuente": "Perú 21",
+              "fecha_peru": "2026-12-31 15:56",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNm5XamdTTzZqNHFDclJtTnpHaDBWQkR0T0RnUjU1Tkd1d2FKTjR5RWVuOHB4ZHo5dy1za3NnVjJKQlBPQTR4ZVBIMmR5ZEQzT0dON3MxdmlSWXpNUDlkbGIxMVlOVWxiWGJuYjFQMDYycUtfRFZaaVlIelV6RjFzQmdlU0ZjcmJhRnB4Q3Y0eHhzR0lhSDRpUVRZQ01DZjVBOVJsU1FnTkI?oc=5"
+            },
+            {
+              "titulo": "Miniván es arrastrada por huaico en quebrada Río Seco y deja al menos 6 desaparecidos en Piura",
+              "fuente": "La República",
+              "fecha_peru": "2026-12-31 07:56",
+              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTy1XbnpUYzVfY0pMYlNDdXlEMjZ5STRvOWwxTDNnSHR0ZUNBZVpYYWpZZmdzejlMVW9HXzFlQ1ZvZEZCRUJjRnphb3ktSnVnMGFtT0JORVRtQlI5dzVaNWJ4UVN2SzFhOTBQdjEtRTZlakhBcUNWdVVvLTg4S3BFM0pOVGdiMElLUWZISXBLcUN3ZjYyMGNiQnViT1ZVbDA0dkdaajZHU1ZHS3VGTmVhUFRaY3RHNFVuZG1SekQtNHFrY3Y0MXl0ZTNjRFNmLTFlZktzYndCRUFtQdIB3wFBVV95cUxOeENHVF9fcmlITHlZUm50a1ZGWEh1WDNva3JUTkZpZmZCdkJkejVMOUIzMDFOR1IyMjhHZ3hLUEl2WUM3YlNxVkRIdmRGdWFEVlJGS2VrbC0tMUREdjdja1htTzc2NHN0VTJJSkdOZlN3dUhkM0t4YjhHUl93VFlpdF94VUpJQW1nQ2tZVzJYNUdKcnFyNEJFNjJwQTN0V2NEd0IyYjd6Y2l4dXExOVJLLXI2VWVnaVhLWjFmWFhWZWZSc0JJU2ZFVjJjZWdPdlpQRmFqWlZaUEYydFRGZVBJ?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.601,
+          -15.638
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_a2bffc399291",
+        "capa": "noticias",
+        "categoria": "sismo",
+        "titulo": "Chivay, Arequipa, registra un sismo de magnitud 4.3",
+        "descripcion": "2 notas agrupadas de 2 medio(s) en Chivay.",
+        "fuente": "Infobae (+1)",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-31T18:31:00Z",
+        "fecha_peru": "2026-12-31 13:31:00",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbGoybERZNFhvbVI2T2VpamgtSzVDeS02Umt5QVZEYmIwWGR3elp5eGxfc2NKZjdjamo4cTQ3enA0RXNWUjduWkhZT2o1NkI3NlBNQ01PeUxzaG05ZUd4dkFzWmZZSk4wOGV0M0dBSkdEQnlwTkNmUTQ0M1Vqb0ppaTR0NVlFamRUMnVlNmRGMkU4OFHSAa4BQVVfeXFMTzRrQXpoZTBTdW1YNEJ6TWczZDd0ZjB5ZEVCNkVLcWM5YzBCczdYbmNFVThoYXk1a29Lc2thQnVVSl9wU2ZyVHUyNXVETF8yNzI1UkVvZUFxQUxZdnlvMzAyOXBFdnhOXzRyWlo0VjV0NDlscDNMM29QWDN4TEJySnJxdlpmakliMXk3TkJtTGFSQmJCOXl1d1hzNEQ2WS1iZjZiNlVLc0tsSG44QzV3?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Chivay",
+          "total_notas": 2,
+          "total_medios": 2,
+          "medios": [
+            "Infobae",
+            "RPP Noticias"
+          ],
+          "articulos": [
+            {
+              "titulo": "Chivay, Arequipa, registra un sismo de magnitud 4.3",
+              "fuente": "Infobae",
+              "fecha_peru": "2026-12-31 13:31",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbGoybERZNFhvbVI2T2VpamgtSzVDeS02Umt5QVZEYmIwWGR3elp5eGxfc2NKZjdjamo4cTQ3enA0RXNWUjduWkhZT2o1NkI3NlBNQ01PeUxzaG05ZUd4dkFzWmZZSk4wOGV0M0dBSkdEQnlwTkNmUTQ0M1Vqb0ppaTR0NVlFamRUMnVlNmRGMkU4OFHSAa4BQVVfeXFMTzRrQXpoZTBTdW1YNEJ6TWczZDd0ZjB5ZEVCNkVLcWM5YzBCczdYbmNFVThoYXk1a29Lc2thQnVVSl9wU2ZyVHUyNXVETF8yNzI1UkVvZUFxQUxZdnlvMzAyOXBFdnhOXzRyWlo0VjV0NDlscDNMM29QWDN4TEJySnJxdlpmakliMXk3TkJtTGFSQmJCOXl1d1hzNEQ2WS1iZjZiNlVLc0tsSG44QzV3?oc=5"
+            },
+            {
+              "titulo": "Un sismo de magnitud 4.3 remeció la región Arequipa esta tarde",
+              "fuente": "RPP Noticias",
+              "fecha_peru": "2026-12-31 13:13",
+              "url": "https://rpp.pe/peru/arequipa/arequipa-sismo-de-magnitud-43-remecio-la-region-esta-tarde-noticia-1725175"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.711,
+          -16.623
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_b09c43611348",
+        "capa": "noticias",
+        "categoria": "huaico_deslizamiento",
+        "titulo": "Se atribuye falsamente a Atacames, Ecuador, el video de un huaico grabado en Camaná, Perú",
+        "descripcion": "Reporte de La República. Ubicacion aproximada: Camana.",
+        "fuente": "La República",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-31T18:27:33Z",
+        "fecha_peru": "2026-12-31 13:27:33",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRTlSSzBTZkJMUXhHU0VPT2xpaDM1UDdwM0hLUV9QcGJ6V3N4SlRSU0Zzbkk4eUJhUkh1aEhDejdIUnRjWjJVd2hNT3c1Sm5IQ2Rob1NpQ09GWnZhTzhsNVlPZ2pOZ2RJS3Qzak9rOWJKNXRvamRIVTh5b09iVElpSXJ3d0x4bnZaazVyRXY0OUdodnBkVGpHSmtQa1FjdS1NRlR2VWR0YjNfV1V1VjlKa2poWWY2U3pTVTBGZVM0cnU3QnY2UGd1MXphZFRIcTVhR2Z6b0g5Y9IB3AFBVV95cUxQWmVidEtta1hDXzhuMEotNGV3cUtZcVJVc1M3Z0RXTXJyNWJ6SmM3NTN3NkVDbzdDX3d4MHFOUEgzMGlPMy1SWjF3SUd1Nkc4Smg0OXpaeEY4SU5IYVM0WnlvbGRtYnN6RlpRbU00SXYyclRXWF9pRUNnQm1uemEyYVVKb3lweXdIYWRvRnBSUWlKNTVMMFIzWWh0TXdzUzdZNDRrckIxVkNreHIyaTdFc0U1aDBoajN0WURXeW9IRlpIM3dlOEVScmJtNXY2b3A3bWVtMDhPdmJvQmw5?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Camana",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "La República"
+          ],
+          "articulos": [
+            {
+              "titulo": "Se atribuye falsamente a Atacames, Ecuador, el video de un huaico grabado en Camaná, Perú",
+              "fuente": "La República",
+              "fecha_peru": "2026-12-31 13:27",
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRTlSSzBTZkJMUXhHU0VPT2xpaDM1UDdwM0hLUV9QcGJ6V3N4SlRSU0Zzbkk4eUJhUkh1aEhDejdIUnRjWjJVd2hNT3c1Sm5IQ2Rob1NpQ09GWnZhTzhsNVlPZ2pOZ2RJS3Qzak9rOWJKNXRvamRIVTh5b09iVElpSXJ3d0x4bnZaazVyRXY0OUdodnBkVGpHSmtQa1FjdS1NRlR2VWR0YjNfV1V1VjlKa2poWWY2U3pTVTBGZVM0cnU3QnY2UGd1MXphZFRIcTVhR2Z6b0g5Y9IB3AFBVV95cUxQWmVidEtta1hDXzhuMEotNGV3cUtZcVJVc1M3Z0RXTXJyNWJ6SmM3NTN3NkVDbzdDX3d4MHFOUEgzMGlPMy1SWjF3SUd1Nkc4Smg0OXpaeEY4SU5IYVM0WnlvbGRtYnN6RlpRbU00SXYyclRXWF9pRUNnQm1uemEyYVVKb3lweXdIYWRvRnBSUWlKNTVMMFIzWWh0TXdzUzdZNDRrckIxVkNreHIyaTdFc0U1aDBoajN0WURXeW9IRlpIM3dlOEVScmJtNXY2b3A3bWVtMDhPdmJvQmw5?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.632,
+          -5.194
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_fe79249e451f",
+        "capa": "noticias",
+        "categoria": "inundacion",
+        "titulo": "Inundaciones en Piura: casas y calles inundadas desde hace varios días tras intensas lluvias [VIDEO]",
+        "descripcion": "3 notas agrupadas de 3 medio(s) en Piura.",
+        "fuente": "RPP Noticias (+2)",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-31T18:23:20Z",
+        "fecha_peru": "2026-12-31 13:23:20",
+        "url": "https://rpp.pe/rotafono/emergencias/inundaciones-en-piura-casas-y-calles-inundadas-desde-hace-varios-dias-tras-intensas-lluvias-fenomeno-el-nino-video-noticia-1725167",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Piura",
+          "total_notas": 3,
+          "total_medios": 3,
+          "medios": [
+            "RPP Noticias",
+            "Perú 21",
+            "www.apnoticias.pe"
+          ],
+          "articulos": [
+            {
+              "titulo": "Inundaciones en Piura: casas y calles inundadas desde hace varios días tras intensas lluvias [VIDEO]",
+              "fuente": "RPP Noticias",
+              "fecha_peru": "2026-12-31 13:23",
+              "url": "https://rpp.pe/rotafono/emergencias/inundaciones-en-piura-casas-y-calles-inundadas-desde-hace-varios-dias-tras-intensas-lluvias-fenomeno-el-nino-video-noticia-1725167"
+            },
+            {
+              "titulo": "ALERTA ROJA por crecida del río Piura: exhortan a evacuar zonas en riesgo de inundación en 12 distritos",
+              "fuente": "Perú 21",
+              "fecha_peru": "2026-12-31 10:45",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNkIzR0YzcXU5VFhINkJJQWFsVjA2a0lNWkFGX1FzRW1tT2E1X2dqRTE3clBGZ01vTVJ2RWplUUkxamdTbUR0ZWIxRU5zalBFNFJCZVpQb3VBaGE1VUQwWVlySlVWVGFzcFN3VjhBQlI4aHB0SmZiYXBjQ2drNUJvdUpIS1FyNW0tNmpYRFNXTUFydnRqd0tJaGZYYnVfNl9KbF9CcFhmLU5NaFZWOTdmUFdDeTVrOUg0d1B4TWJvalkyZw?oc=5"
+            },
+            {
+              "titulo": "Desborde del río Piura amenaza a la ciudad: Autoridades electas en silencio",
+              "fuente": "www.apnoticias.pe",
+              "fecha_peru": "2026-12-31 01:16",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN21DX3VuQndHNHpwNUotSFR4Q2dWamJUYXk3Z1hfT3VKZS1ZaFI2OGJQZFU2MDlOOEx6c01CNE1mVC1uVWpTelpqNk9UTXZvU1FoYVZ5R05udGtwSzFPbVlYVmZYblM2bmdqTXRaZlJWMmZBSTNOZ3pmcUhjc0JqNmF2SG1YTlExWVdOUlBYUjVGNEl4UmxkUzVvMDFJbVhoUDZEbjl3VmN4WnFHa1ktZV9YZw?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.48,
+          -15.88
+        ]
+      },
+      "properties": {
+        "id": "igp_2026-0900",
+        "capa": "oficial",
+        "categoria": "sismo",
+        "titulo": "Sismo M4.3 - 30 km al SE de Chivay, Caylloma - Arequipa",
+        "descripcion": "Magnitud 4.3 | Profundidad 145 km | 30 km al SE de Chivay, Caylloma - Arequipa",
+        "fuente": "IGP (CENSIS)",
+        "confiabilidad": "alta",
+        "severidad": "baja",
+        "fecha_utc": "2026-12-31T18:05:56Z",
+        "fecha_peru": "2026-12-31 13:05:56",
+        "url": "https://www.igp.gob.pe/servicios/api-acelerometrica/ran/file/20260900_20261231_180556.pdf",
+        "ubicacion_aproximada": false,
+        "metadata": {
+          "codigo": "2026-0900",
+          "magnitud": 4.3,
+          "profundidad_km": 145,
+          "intensidad": ""
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.537,
+          -16.409
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_c1243a5b76ff",
+        "capa": "noticias",
+        "categoria": "sismo",
+        "titulo": "Terremoto moderado mag. 4.7 - 58 km al norte de Arequipa, Departamento de Arequipa, Perú, Thursday 31 Dec 2026 a las 13:05 (Hora Lima)",
+        "descripcion": "Reporte de Volcano Discovery. Ubicacion aproximada: Arequipa.",
+        "fuente": "Volcano Discovery",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-31T18:05:41Z",
+        "fecha_peru": "2026-12-31 13:05:41",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOODV6OEpDY21TM3BlWkVCSmUzVlFFLWR5V0VTUUUwek95aXFQb2VnWlludjdZSTRVRF9KRHJyaHNJMnpfVGpwYkxFNlNUSkFJYzVGcVpQcjIwNkx6ZlZrLWtRT1ZZSURjU2ZKdU9sZWxOajNmTURjTDFqQ0FYMUxsXzFOOEp3ODRBZXJqYWFabFczYnBaNDhvazNva0o4LURoUVMxd0E3RXFiQQ?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Arequipa",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "Volcano Discovery"
+          ],
+          "articulos": [
+            {
+              "titulo": "Terremoto moderado mag. 4.7 - 58 km al norte de Arequipa, Departamento de Arequipa, Perú, Thursday 31 Dec 2026 a las 13:05 (Hora Lima)",
+              "fuente": "Volcano Discovery",
+              "fecha_peru": "2026-12-31 13:05",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOODV6OEpDY21TM3BlWkVCSmUzVlFFLWR5V0VTUUUwek95aXFQb2VnWlludjdZSTRVRF9KRHJyaHNJMnpfVGpwYkxFNlNUSkFJYzVGcVpQcjIwNkx6ZlZrLWtRT1ZZSURjU2ZKdU9sZWxOajNmTURjTDFqQ0FYMUxsXzFOOEp3ODRBZXJqYWFabFczYnBaNDhvazNva0o4LURoUVMxd0E3RXFiQQ?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.118,
+          -12.056
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_4295820a433d",
+        "capa": "noticias",
+        "categoria": "inundacion",
+        "titulo": "Fenómeno El Niño: ¿Qué zonas de Lima y Callao se verían más afectadas ante un desborde histórico del río Rímac y sus quebradas?",
+        "descripcion": "2 notas agrupadas de 2 medio(s) en Callao.",
+        "fuente": "El Comercio Perú (+1)",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2026-12-31T17:00:00Z",
+        "fecha_peru": "2026-12-31 12:00:00",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPS1habGdocllZWVJYX2ZwT190MHZ0Wm9XaUMza0pHMGpEMkRzS3I1WWhoN3V2QTNzXzBQc3d4Z1NsX1M5eVlMUmNDT1g1Rzh0VU1fUXA4b3lUSzZqN1lLNXppdUt5OGtpVkhrU1hUdDZXaWdmMGVJU0ZJMHlSOWRyUndmN2FzWkQ4aXdQLTBuaDZXaU5OMjNtMXR2WmtBOFQ0Q3JkR09KT1g1Ukx5OHVOckstZnBLelhlR2xKN2pPN0VLN2U0aXlXb0ZpbjNXaXMwZ0c2OGRUclJoMEFWd2pXb1J5RGt4UHlndlpjaTM1RE1XYlQ5?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Callao",
+          "total_notas": 2,
+          "total_medios": 2,
+          "medios": [
+            "El Comercio Perú",
+            "RPP Noticias"
+          ],
+          "articulos": [
+            {
+              "titulo": "Fenómeno El Niño: ¿Qué zonas de Lima y Callao se verían más afectadas ante un desborde histórico del río Rímac y sus quebradas?",
+              "fuente": "El Comercio Perú",
+              "fecha_peru": "2026-12-31 12:00",
+              "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPS1habGdocllZWVJYX2ZwT190MHZ0Wm9XaUMza0pHMGpEMkRzS3I1WWhoN3V2QTNzXzBQc3d4Z1NsX1M5eVlMUmNDT1g1Rzh0VU1fUXA4b3lUSzZqN1lLNXppdUt5OGtpVkhrU1hUdDZXaWdmMGVJU0ZJMHlSOWRyUndmN2FzWkQ4aXdQLTBuaDZXaU5OMjNtMXR2WmtBOFQ0Q3JkR09KT1g1Ukx5OHVOckstZnBLelhlR2xKN2pPN0VLN2U0aXlXb0ZpbjNXaXMwZ0c2OGRUclJoMEFWd2pXb1J5RGt4UHlndlpjaTM1RE1XYlQ5?oc=5"
+            },
+            {
+              "titulo": "Gobierno oficializa nuevo horario laboral y programar vacaciones en el sector público: rige en 14 regiones incluido Lima y Callao",
+              "fuente": "RPP Noticias",
+              "fecha_peru": "2026-12-31 09:15",
+              "url": "https://rpp.pe/economia/economia/gobierno-oficializa-nuevo-horario-laboral-de-7-am-a-3-pm-y-programar-vacaciones-en-el-sector-publico-entre-enero-y-marzo-rige-en-14-regiones-incluido-lima-y-callao-noticia-1725128"
+            }
+          ]
+        }
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -49,93 +354,6 @@
               "fuente": "Facebook",
               "fecha_peru": "2026-12-31 09:10",
               "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeDkyVUR1ejd0NmpvazFybVNDbnhtSVRseG5fTUlXQmZHdDJQMU5nOGQxT2VaWmRYX2tqMUx3bG1WMjJ1UEJSMmotaU50ekJOZU9wMG5zV3FoRS1mWTZOTVRTbXBER24xUEh6UkxtNENNVjZiSTNaNE1QVzBvQVNuWGVDbGxTOC1rRUJyeTdZNjA5UzlBcVNHbjkzcEo1YVQzekVxcWc3OV8weVRSZDZhdTFIQlRCa2dDQjRXSFdOVXlmMzdZRnZUeFU4aldicEJEMVVpNEl4Mk5MZWVYNnFOWlZqU3lNNHZVcEZoVHZQU0NNcHlicmxtNA?oc=5"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -77.118,
-          -12.056
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_4295820a433d",
-        "capa": "noticias",
-        "categoria": "inundacion",
-        "titulo": "Gobierno oficializa nuevo horario laboral y programar vacaciones en el sector público: rige en 14 regiones incluido Lima y Callao",
-        "descripcion": "2 notas agrupadas de 2 medio(s) en Callao.",
-        "fuente": "RPP Noticias (+1)",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-31T14:15:02Z",
-        "fecha_peru": "2026-12-31 09:15:02",
-        "url": "https://rpp.pe/economia/economia/gobierno-oficializa-nuevo-horario-laboral-de-7-am-a-3-pm-y-programar-vacaciones-en-el-sector-publico-entre-enero-y-marzo-rige-en-14-regiones-incluido-lima-y-callao-noticia-1725128",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Callao",
-          "total_notas": 2,
-          "total_medios": 2,
-          "medios": [
-            "RPP Noticias",
-            "El Comercio Perú"
-          ],
-          "articulos": [
-            {
-              "titulo": "Gobierno oficializa nuevo horario laboral y programar vacaciones en el sector público: rige en 14 regiones incluido Lima y Callao",
-              "fuente": "RPP Noticias",
-              "fecha_peru": "2026-12-31 09:15",
-              "url": "https://rpp.pe/economia/economia/gobierno-oficializa-nuevo-horario-laboral-de-7-am-a-3-pm-y-programar-vacaciones-en-el-sector-publico-entre-enero-y-marzo-rige-en-14-regiones-incluido-lima-y-callao-noticia-1725128"
-            },
-            {
-              "titulo": "Fenómeno El Niño: ¿Qué zonas de Lima y Callao se verían más afectadas ante un desborde histórico del río Rímac y sus quebradas?",
-              "fuente": "El Comercio Perú",
-              "fecha_peru": "2026-12-31 06:00",
-              "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPS1habGdocllZWVJYX2ZwT190MHZ0Wm9XaUMza0pHMGpEMkRzS3I1WWhoN3V2QTNzXzBQc3d4Z1NsX1M5eVlMUmNDT1g1Rzh0VU1fUXA4b3lUSzZqN1lLNXppdUt5OGtpVkhrU1hUdDZXaWdmMGVJU0ZJMHlSOWRyUndmN2FzWkQ4aXdQLTBuaDZXaU5OMjNtMXR2WmtBOFQ0Q3JkR09KT1g1Ukx5OHVOckstZnBLelhlR2xKN2pPN0VLN2U0aXlXb0ZpbjNXaXMwZ0c2OGRUclJoMEFWd2pXb1J5RGt4UHlndlpjaTM1RE1XYlQ5?oc=5"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -80.632,
-          -5.194
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_06ed9c459fe8",
-        "capa": "noticias",
-        "categoria": "huaico_deslizamiento",
-        "titulo": "Miniván es arrastrada por huaico en quebrada Río Seco y deja al menos 6 desaparecidos en Piura",
-        "descripcion": "Reporte de La República. Ubicacion aproximada: Piura.",
-        "fuente": "La República",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-31T12:56:15Z",
-        "fecha_peru": "2026-12-31 07:56:15",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTy1XbnpUYzVfY0pMYlNDdXlEMjZ5STRvOWwxTDNnSHR0ZUNBZVpYYWpZZmdzejlMVW9HXzFlQ1ZvZEZCRUJjRnphb3ktSnVnMGFtT0JORVRtQlI5dzVaNWJ4UVN2SzFhOTBQdjEtRTZlakhBcUNWdVVvLTg4S3BFM0pOVGdiMElLUWZISXBLcUN3ZjYyMGNiQnViT1ZVbDA0dkdaajZHU1ZHS3VGTmVhUFRaY3RHNFVuZG1SekQtNHFrY3Y0MXl0ZTNjRFNmLTFlZktzYndCRUFtQdIB3wFBVV95cUxOeENHVF9fcmlITHlZUm50a1ZGWEh1WDNva3JUTkZpZmZCdkJkejVMOUIzMDFOR1IyMjhHZ3hLUEl2WUM3YlNxVkRIdmRGdWFEVlJGS2VrbC0tMUREdjdja1htTzc2NHN0VTJJSkdOZlN3dUhkM0t4YjhHUl93VFlpdF94VUpJQW1nQ2tZVzJYNUdKcnFyNEJFNjJwQTN0V2NEd0IyYjd6Y2l4dXExOVJLLXI2VWVnaVhLWjFmWFhWZWZSc0JJU2ZFVjJjZWdPdlpQRmFqWlZaUEYydFRGZVBJ?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Piura",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "La República"
-          ],
-          "articulos": [
-            {
-              "titulo": "Miniván es arrastrada por huaico en quebrada Río Seco y deja al menos 6 desaparecidos en Piura",
-              "fuente": "La República",
-              "fecha_peru": "2026-12-31 07:56",
-              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTy1XbnpUYzVfY0pMYlNDdXlEMjZ5STRvOWwxTDNnSHR0ZUNBZVpYYWpZZmdzejlMVW9HXzFlQ1ZvZEZCRUJjRnphb3ktSnVnMGFtT0JORVRtQlI5dzVaNWJ4UVN2SzFhOTBQdjEtRTZlakhBcUNWdVVvLTg4S3BFM0pOVGdiMElLUWZISXBLcUN3ZjYyMGNiQnViT1ZVbDA0dkdaajZHU1ZHS3VGTmVhUFRaY3RHNFVuZG1SekQtNHFrY3Y0MXl0ZTNjRFNmLTFlZktzYndCRUFtQdIB3wFBVV95cUxOeENHVF9fcmlITHlZUm50a1ZGWEh1WDNva3JUTkZpZmZCdkJkejVMOUIzMDFOR1IyMjhHZ3hLUEl2WUM3YlNxVkRIdmRGdWFEVlJGS2VrbC0tMUREdjdja1htTzc2NHN0VTJJSkdOZlN3dUhkM0t4YjhHUl93VFlpdF94VUpJQW1nQ2tZVzJYNUdKcnFyNEJFNjJwQTN0V2NEd0IyYjd6Y2l4dXExOVJLLXI2VWVnaVhLWjFmWFhWZWZSc0JJU2ZFVjJjZWdPdlpQRmFqWlZaUEYydFRGZVBJ?oc=5"
             }
           ]
         }
@@ -223,8 +441,8 @@
         "capa": "noticias",
         "categoria": "inundacion",
         "titulo": "Huánuco: desborde de río Pachitea afecta a cientos de familias en Yuyapichis y Tournavista",
-        "descripcion": "2 notas agrupadas de 2 medio(s) en Huanuco.",
-        "fuente": "Agencia Andina (+1)",
+        "descripcion": "Reporte de Agencia Andina. Ubicacion aproximada: Huanuco.",
+        "fuente": "Agencia Andina",
         "confiabilidad": "por_verificar",
         "severidad": "media",
         "fecha_utc": "2026-12-31T08:35:44Z",
@@ -233,11 +451,10 @@
         "ubicacion_aproximada": true,
         "metadata": {
           "lugar_detectado": "Huanuco",
-          "total_notas": 2,
-          "total_medios": 2,
+          "total_notas": 1,
+          "total_medios": 1,
           "medios": [
-            "Agencia Andina",
-            "Diario Expreso"
+            "Agencia Andina"
           ],
           "articulos": [
             {
@@ -245,12 +462,6 @@
               "fuente": "Agencia Andina",
               "fecha_peru": "2026-12-31 03:35",
               "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdkNKaElmNWpDcE5QOTF2bmd1MDZucUtwbVVKbERnbEtOR3dzSXFkVzNueWhYUk8zZ0F6OEdqMGdUTVZNOXptaFhWNE1kNDJ4ajJOR0dxNVp0Nzk1UENIYUFJRzV0WUxlaWFBbGl1a1o4ajJRSlFjcnJNc2tEQmlxdVY0QkNOZ2xzdl9iZjBWREJvaU9Da1JDLUpCbWc4NEZXU0dwVDV4MUVqQWEtQ1BuMDhmdmI3UDFsdkxCSjdsem1GaUZ4U0E?oc=5"
-            },
-            {
-              "titulo": "¡Emergencia en Huánuco! Desborde del río Pachitea inunda Yuyapichis y Tournavista y deja 280 familias afectadas",
-              "fuente": "Diario Expreso",
-              "fecha_peru": "2026-12-30 15:45",
-              "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcUdtdWlVSUdGb0FGSWp1VUg2eTVmYmtqNXduQXh0bmpRa3hfSmcxanRkTURCR05Jc29TNWZ5eXNuQUQ5djhmb0FrdDZKRVlIaVA3TUZrS3lBVkd4YnVCUl9DYnI4Y1M3NS1uS2lIdl9UOUhJRnYzVHVKUTdLTDFwWm1ON0QwNzdQdW1lbW9UQ0xTTkRpb0p1MDZsSGUtNHQzMHQ1ckUyUFZzM2xVek9iWEMxTmV5MVhZMjVodVpwSGZhT05za3hUYmtRbFBvalhkZHE0eWdQOFRoWGkyTzQ5Tm1XLUk3YjhzSFpJcGJNWngwX2g3UWtz?oc=5"
             }
           ]
         }
@@ -298,8 +509,8 @@
         "capa": "noticias",
         "categoria": "huaico_deslizamiento",
         "titulo": "🔴🔵 Arequipa: MTC realiza trabajos para liberar vía afectada por derrumbe en Ocoña",
-        "descripcion": "4 notas agrupadas de 2 medio(s) en Arequipa.",
-        "fuente": "www.apnoticias.pe (+3)",
+        "descripcion": "3 notas agrupadas de 1 medio(s) en Arequipa.",
+        "fuente": "www.apnoticias.pe (+2)",
         "confiabilidad": "por_verificar",
         "severidad": "media",
         "fecha_utc": "2026-12-31T07:52:55Z",
@@ -308,11 +519,10 @@
         "ubicacion_aproximada": true,
         "metadata": {
           "lugar_detectado": "Arequipa",
-          "total_notas": 4,
-          "total_medios": 2,
+          "total_notas": 3,
+          "total_medios": 1,
           "medios": [
-            "www.apnoticias.pe",
-            "RPP Noticias"
+            "www.apnoticias.pe"
           ],
           "articulos": [
             {
@@ -332,59 +542,6 @@
               "fuente": "www.apnoticias.pe",
               "fecha_peru": "2026-12-31 01:16",
               "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWEZrTXVZUlpLUjh4Ymp4MGdDWGI0QkVXZTVUNnotZC1fMm1FYjQwaXdCNWtsaEJxODNYbkNPbnh3YTF1N0xMai01S1REZW5wbVctdHVndFV3U3VoV0ZfU3ZVX3V3VDBSM1RLVjlIRkt3Uy1Yd0VpSXNQcUhGWkYzc28tRk5rOVp2NmNEbEd3OERjVmNqWjdYVVg0Yi1zQlJFODEyMXNnTHZTZnBaTV8w?oc=5"
-            },
-            {
-              "titulo": "Periodista de RPP quedó atrapado tras huaico que bloqueó la Panamericana Sur en Arequipa: este es su testimonio",
-              "fuente": "RPP Noticias",
-              "fecha_peru": "2026-12-30 14:45",
-              "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdk9OMDF4VVdpYzNueGxWaHFjenpaa0FlSWMxVjlBZmR3aEtub292Z0lxU1hvVTFQZFdUVkRzVWFWaWhXdVFWVWw2R2dRZHhCQXdfQ0tmcU1mdHB4eG9pcXhzVXhPa3RJcGZadnZlREI3LWlOZXUycHhCdXlDcnpFc0gwNkFSWWxLUlBrSm9Sbk1wcFZaRmtjcE1tNXE0WGJ1ZllkQnhGTU93YlI2bVFONV81R3RSOF8zSDBJTXlFaXlYMzBUeTlnaVAxdUlnOTVHNFJGaW9uNWVMMXJsNm5WWUVUbmh4cjZCZDA0WUYyS2lzVjlCWnIxRWRaUU5vQQ?oc=5"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -80.632,
-          -5.194
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_fe79249e451f",
-        "capa": "noticias",
-        "categoria": "inundacion",
-        "titulo": "Desborde del río Piura amenaza a la ciudad: Autoridades electas en silencio",
-        "descripcion": "2 notas agrupadas de 2 medio(s) en Piura.",
-        "fuente": "www.apnoticias.pe (+1)",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-31T06:16:51Z",
-        "fecha_peru": "2026-12-31 01:16:51",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN21DX3VuQndHNHpwNUotSFR4Q2dWamJUYXk3Z1hfT3VKZS1ZaFI2OGJQZFU2MDlOOEx6c01CNE1mVC1uVWpTelpqNk9UTXZvU1FoYVZ5R05udGtwSzFPbVlYVmZYblM2bmdqTXRaZlJWMmZBSTNOZ3pmcUhjc0JqNmF2SG1YTlExWVdOUlBYUjVGNEl4UmxkUzVvMDFJbVhoUDZEbjl3VmN4WnFHa1ktZV9YZw?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Piura",
-          "total_notas": 2,
-          "total_medios": 2,
-          "medios": [
-            "www.apnoticias.pe",
-            "RPP Noticias"
-          ],
-          "articulos": [
-            {
-              "titulo": "Desborde del río Piura amenaza a la ciudad: Autoridades electas en silencio",
-              "fuente": "www.apnoticias.pe",
-              "fecha_peru": "2026-12-31 01:16",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN21DX3VuQndHNHpwNUotSFR4Q2dWamJUYXk3Z1hfT3VKZS1ZaFI2OGJQZFU2MDlOOEx6c01CNE1mVC1uVWpTelpqNk9UTXZvU1FoYVZ5R05udGtwSzFPbVlYVmZYblM2bmdqTXRaZlJWMmZBSTNOZ3pmcUhjc0JqNmF2SG1YTlExWVdOUlBYUjVGNEl4UmxkUzVvMDFJbVhoUDZEbjl3VmN4WnFHa1ktZV9YZw?oc=5"
-            },
-            {
-              "titulo": "Piura: al menos 100 familias del asentamiento humano 4 de Octubre piden cisternas tras inundación por lluvias",
-              "fuente": "RPP Noticias",
-              "fecha_peru": "2026-12-31 00:54",
-              "url": "https://rpp.pe/peru/piura/piura-al-menos-100-familias-del-asentamiento-humano-4-de-octubre-piden-cisternas-tras-inundacion-por-lluvias-noticia-1725093"
             }
           ]
         }
@@ -435,46 +592,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -77.529,
-          -9.528
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_e29e163472cd",
-        "capa": "noticias",
-        "categoria": "huaico_deslizamiento",
-        "titulo": "Un bus fue arrastrado tras activación de quebrada y un pasajero desapareció tras lanzarse por la ventana en Áncash",
-        "descripcion": "Reporte de RPP Noticias. Ubicacion aproximada: Ancash.",
-        "fuente": "RPP Noticias",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-31T05:53:52Z",
-        "fecha_peru": "2026-12-31 00:53:52",
-        "url": "https://rpp.pe/peru/ancash/ancash-huaico-arrastra-bus-al-rio-santa-y-deja-un-desaparecido-noticia-1725092",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Ancash",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "RPP Noticias"
-          ],
-          "articulos": [
-            {
-              "titulo": "Un bus fue arrastrado tras activación de quebrada y un pasajero desapareció tras lanzarse por la ventana en Áncash",
-              "fuente": "RPP Noticias",
-              "fecha_peru": "2026-12-31 00:53",
-              "url": "https://rpp.pe/peru/ancash/ancash-huaico-arrastra-bus-al-rio-santa-y-deja-un-desaparecido-noticia-1725092"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -77.043,
           -12.046
         ]
@@ -490,7 +607,7 @@
         "severidad": "media",
         "fecha_utc": "2026-12-31T05:43:45Z",
         "fecha_peru": "2026-12-31 00:43:45",
-        "url": "https://rpp.pe/lima/actualidad/lima-un-huaico-arraso-puente-cahua-en-cajatambo-noticia-1725091",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVzNFVGtaZWV5dmVjUF9XV3RRc1RQd2pjTE1zNlNJbklhNVF1am9US1NORmk4WmUwZ3BhWm9yeTZxYk5mcEJFRGZhNUs1RU9sTDhpeW84M2NRSG9DU2JxV2Y3cDR3Znk0SmkxSWZVY2Vib252d1MyLV81YUF3cWVVcC1iSnMyNDVKSTJZMTFwVi02Z3ljR00zZlVn?oc=5",
         "ubicacion_aproximada": true,
         "metadata": {
           "lugar_detectado": "Lima",
@@ -504,47 +621,7 @@
               "titulo": "Lima: un huaico arrasó puente Cahua en Cajatambo",
               "fuente": "RPP Noticias",
               "fecha_peru": "2026-12-31 00:43",
-              "url": "https://rpp.pe/lima/actualidad/lima-un-huaico-arraso-puente-cahua-en-cajatambo-noticia-1725091"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.223,
-          -13.158
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_d22350ddf0f4",
-        "capa": "noticias",
-        "categoria": "sismo",
-        "titulo": "Ayacucho: se registró sismo de magnitud 4 en Sancos",
-        "descripcion": "Reporte de Infobae. Ubicacion aproximada: Ayacucho.",
-        "fuente": "Infobae",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-31T05:17:00Z",
-        "fecha_peru": "2026-12-31 00:17:00",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVXhDSjZVa1J4QjJBMHlMTy0yVzhBVGxKdEFPd3N3S3dxWnJGUlZVT0dTbEhDQi1ZLW4yeG1vanJmdEVIR0VDRlBhb1NselpDa1hJZnZLTzNtVzcxQWx2Q3hUVVpvM09zeTZCajdzVnlfaGNJRmI4c1RhdnFVbEhYX1NuekxzbFNBWm1kWmVNYVJGQXVDNlHSAbABQVVfeXFMTTU4MzJ1UDBBYnJPenlzX3VlSjlPeXIxNFBJTEVISnRtTHVvMWtoMGhqTTI3bjZTYXlQaWZrcmVVNDZBM1h4NW1jTlVPdE4yVVdNNmlCN29rX3VtU1FsMHktT205LXFkVXRGZk03V2hfLWhwdDVqWEc0Z2FGU1M1WGZocEVyZjZHN0xMNjI0Rjk0X09JVXBUMzMzbjVPREdxQ3Y2UC1DM0hYd01pdjN4RnY?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Ayacucho",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "Infobae"
-          ],
-          "articulos": [
-            {
-              "titulo": "Ayacucho: se registró sismo de magnitud 4 en Sancos",
-              "fuente": "Infobae",
-              "fecha_peru": "2026-12-31 00:17",
-              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVXhDSjZVa1J4QjJBMHlMTy0yVzhBVGxKdEFPd3N3S3dxWnJGUlZVT0dTbEhDQi1ZLW4yeG1vanJmdEVIR0VDRlBhb1NselpDa1hJZnZLTzNtVzcxQWx2Q3hUVVpvM09zeTZCajdzVnlfaGNJRmI4c1RhdnFVbEhYX1NuekxzbFNBWm1kWmVNYVJGQXVDNlHSAbABQVVfeXFMTTU4MzJ1UDBBYnJPenlzX3VlSjlPeXIxNFBJTEVISnRtTHVvMWtoMGhqTTI3bjZTYXlQaWZrcmVVNDZBM1h4NW1jTlVPdE4yVVdNNmlCN29rX3VtU1FsMHktT205LXFkVXRGZk03V2hfLWhwdDVqWEc0Z2FGU1M1WGZocEVyZjZHN0xMNjI0Rjk0X09JVXBUMzMzbjVPREdxQ3Y2UC1DM0hYd01pdjN4RnY?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVzNFVGtaZWV5dmVjUF9XV3RRc1RQd2pjTE1zNlNJbklhNVF1am9US1NORmk4WmUwZ3BhWm9yeTZxYk5mcEJFRGZhNUs1RU9sTDhpeW84M2NRSG9DU2JxV2Y3cDR3Znk0SmkxSWZVY2Vib252d1MyLV81YUF3cWVVcC1iSnMyNDVKSTJZMTFwVi02Z3ljR00zZlVn?oc=5"
             }
           ]
         }
@@ -604,8 +681,8 @@
         "capa": "noticias",
         "categoria": "huaico_deslizamiento",
         "titulo": "Huancavelica: familias se quedan sin casas tras fuerte huaico que dejó un muerto",
-        "descripcion": "3 notas agrupadas de 3 medio(s) en Huancavelica.",
-        "fuente": "ATV.pe (+2)",
+        "descripcion": "2 notas agrupadas de 2 medio(s) en Huancavelica.",
+        "fuente": "ATV.pe (+1)",
         "confiabilidad": "por_verificar",
         "severidad": "media",
         "fecha_utc": "2026-12-31T02:21:11Z",
@@ -614,12 +691,11 @@
         "ubicacion_aproximada": true,
         "metadata": {
           "lugar_detectado": "Huancavelica",
-          "total_notas": 3,
-          "total_medios": 3,
+          "total_notas": 2,
+          "total_medios": 2,
           "medios": [
             "ATV.pe",
-            "Perú Informa",
-            "La República"
+            "Perú Informa"
           ],
           "articulos": [
             {
@@ -633,12 +709,6 @@
               "fuente": "Perú Informa",
               "fecha_peru": "2026-12-30 21:04",
               "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaTlWWnJfNk8yYUpmX1RjNHlodUJ5OVhQUUV0NlNLczBoOVltYkVwd0pYSzRrZzR3VlI4S0hFdkdzU1ZFZmJLRkV6TkxBNGV3UDFXTXQ5MHpKQ3NhYjlpUnJsWDJaOElybnR6dkM2aTZkN19mWUdzUGtVRzNhZTFkZ1RMMjl3bVBjb3lITDJSY28xUXNlRWlIS0k3eFRlRlEyX1JRRFQ2SGtQazg4SFVCeUd0NnljVTg?oc=5"
-            },
-            {
-              "titulo": "Nuevo huaico en Huancavelica deja una mujer de 83 años fallecida y varias familias damnificadas",
-              "fuente": "La República",
-              "fecha_peru": "2026-12-30 15:17",
-              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcVFtbFpGdVRRMVBacjhKM3duZXk2STFvQV9ZN08zRzI1SkdsektLa0s2Wjc5bHNHUVg3YkI1cXB4SXAtTE5nazlzMTF0TzJiT1dDRUVaMTF2elV2cm00NWRBYkMxc2JCaXZJUW4tMTkxdGd1VWk5OVJBU2M4MUZHTEJ2ZVhiM09Hd1pqVHp1c0VTOWpKektySTA5YWY5YXRzUUFZNXl6eHJtSFNURVJmYXVWbXRyWk11UkpRS3FxaHJpX0N3X3RKSEdRMWJkQ011TGV2YW9uVWFtVGdOVWfSAeMBQVVfeXFMUGJMNVJEVW0wSlBoUmxFcE1vamdTZUlxSk10VjFvVHVRdlRTOGVfVHlGdzA5QURMTkxMX3RnRy00akl0aWxOTjl4TjZHTXJWc0xpSHNXa2JRdFJYUk9qZHY0VVkwTEdLMXM3MEZYRXJNWDlrMEw1Qk5IR0N4UzRna0Z2MXJBLTdDMFJMUEZ2T0xGaGd0SXg2UHhBUVo0VFF4Z0FaT3VmUUNHWlZzQTlDNjZqS0RxRmp3T0ZsTmljOWlwT2o4aFdOeVFtQWVKcmFhZGZyYVRubGN2b1VhTjZ2blAyR1E?oc=5"
             }
           ]
         }
