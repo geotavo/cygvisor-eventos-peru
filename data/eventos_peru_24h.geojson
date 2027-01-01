@@ -1,10 +1,10 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "actualizado_utc": "2027-01-01T18:24:45Z",
-    "actualizado_peru": "2027-01-01 13:24:45",
+    "actualizado_utc": "2027-01-01T23:57:21Z",
+    "actualizado_peru": "2027-01-01 18:57:21",
     "ventana_horas": 24,
-    "total": 9
+    "total": 13
   },
   "features": [
     {
@@ -25,8 +25,8 @@
         "fuente": "GDACS",
         "confiabilidad": "alta",
         "severidad": "baja",
-        "fecha_utc": "2027-01-01T18:16:28Z",
-        "fecha_peru": "2027-01-01 13:16:28",
+        "fecha_utc": "2027-01-01T23:26:27Z",
+        "fecha_peru": "2027-01-01 18:26:27",
         "url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
         "ubicacion_aproximada": false,
         "metadata": {
@@ -48,24 +48,38 @@
         "id": "newsgrp_e29e163472cd",
         "capa": "noticias",
         "categoria": "huaico_deslizamiento",
-        "titulo": "Huaico en Áncash: 66 familias afectadas en Pariacoto tras intensas lluvias",
-        "descripcion": "2 notas agrupadas de 2 medio(s) en Ancash.",
-        "fuente": "Gestión (+1)",
+        "titulo": "Áncash: 66 familias reciben el Año Nuevo entre lodo y escombros tras huaico por intensas lluvias",
+        "descripcion": "4 notas agrupadas de 4 medio(s) en Ancash.",
+        "fuente": "La República (+3)",
         "confiabilidad": "por_verificar",
         "severidad": "media",
-        "fecha_utc": "2027-01-01T17:52:42Z",
-        "fecha_peru": "2027-01-01 12:52:42",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVXhySy03MFZpLWNpWXE0R0pIUVdqeGpkdmI5OUI0anBzbWM1SGwyV0lCQTZRYk1RWWpNVU5icGF4bkM4VWhQSzQwa2hZLXR5UEY5X3lDOHVUZ21iRzkzeWVWNXdiY3dkV2N3aGZYTzY0U3hIdjRPclBUelhIbUw4cmNRWnVIT2NXdnE0OHZGeml2VjdrcDdVVWsxaUhsT29idmZtMVlB?oc=5",
+        "fecha_utc": "2027-01-01T23:05:23Z",
+        "fecha_peru": "2027-01-01 18:05:23",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPM2V5NTItVGNWeVBJeGI1azlURUxYX3JoMlo0RjJwWXpMc1hjVGctZHNBQzNYVVJ2QXc1ODMtVFRCOVk3OXRVZXZhWng2NjBrbDc1Y3ZQWDdXTGRDQ1dVZDgxSHFSUHlTTjdoa09jSE1zSVZwZ1RZUzhZMXhpR3BfblkyaEdsUklUdEpza2s2NmkxTnFkVWtfakZwbTZoREJ6dmtQNkJta2J3MFJXQ2RDQlBqcTZReTY0Nlg5ZV84LVVqWVNoMGxiQ2E1OUxqeTlnQ3d5UlR3TmlxMWF30gHiAUFVX3lxTFBzMmFKU2dNbl90cE1SOEIwR0UyTmZaWUxZcDdrWXJ2blBvSHZiX1RnNk1PODMxX2kwTXQtTkxDN3dTdzJyYXU5bHpxZXN2YThmMWF1TllvQkVTdWR0eEhuLWF2Rkt1X1RHLXdzZDhfT252NmRuWUxnU2otc3E2NXdXdndETWJEZnQwTVNoT3UwZi1sSWR5NkRBVjFidE1DSGhOVEs2ck81UXVrVGQyY01rdUNLNVpNVHRNLVR4YThCUzdRQk5SZkpYczZBcks5YXdxaHdkd1dIaDlGZXdLWW5UX3c?oc=5",
         "ubicacion_aproximada": true,
         "metadata": {
           "lugar_detectado": "Ancash",
-          "total_notas": 2,
-          "total_medios": 2,
+          "total_notas": 4,
+          "total_medios": 4,
           "medios": [
+            "La República",
+            "Diario Correo",
             "Gestión",
             "Canal N"
           ],
           "articulos": [
+            {
+              "titulo": "Áncash: 66 familias reciben el Año Nuevo entre lodo y escombros tras huaico por intensas lluvias",
+              "fuente": "La República",
+              "fecha_peru": "2027-01-01 18:05",
+              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPM2V5NTItVGNWeVBJeGI1azlURUxYX3JoMlo0RjJwWXpMc1hjVGctZHNBQzNYVVJ2QXc1ODMtVFRCOVk3OXRVZXZhWng2NjBrbDc1Y3ZQWDdXTGRDQ1dVZDgxSHFSUHlTTjdoa09jSE1zSVZwZ1RZUzhZMXhpR3BfblkyaEdsUklUdEpza2s2NmkxTnFkVWtfakZwbTZoREJ6dmtQNkJta2J3MFJXQ2RDQlBqcTZReTY0Nlg5ZV84LVVqWVNoMGxiQ2E1OUxqeTlnQ3d5UlR3TmlxMWF30gHiAUFVX3lxTFBzMmFKU2dNbl90cE1SOEIwR0UyTmZaWUxZcDdrWXJ2blBvSHZiX1RnNk1PODMxX2kwTXQtTkxDN3dTdzJyYXU5bHpxZXN2YThmMWF1TllvQkVTdWR0eEhuLWF2Rkt1X1RHLXdzZDhfT252NmRuWUxnU2otc3E2NXdXdndETWJEZnQwTVNoT3UwZi1sSWR5NkRBVjFidE1DSGhOVEs2ck81UXVrVGQyY01rdUNLNVpNVHRNLVR4YThCUzdRQk5SZkpYczZBcks5YXdxaHdkd1dIaDlGZXdLWW5UX3c?oc=5"
+            },
+            {
+              "titulo": "Áncash: Huaico en Pariacoto deja 66 familias afectadas y daña viviendas y cultivos",
+              "fuente": "Diario Correo",
+              "fecha_peru": "2027-01-01 13:53",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZFlJQkRkQUMwdDNGLW1hQ2JyR25TdzV6UEI3NGlNMjNJeEFUY041OHMtUHp1UWxjaFVGWG0xa3Y0NGV0ZVZueE9qNmVpYzM0ZHZ2WXJiZnJBb3RmLVpDWF9iLWRhSDg5SGtuZ2c5azBXamRsbzhST0dBblBnUXh1S09uS1FWTzNKWlhsY2Q1X21idEk2X2oyUnhXTXlXb2tWWmJWVDJLa29rM1QyejQyZ1hyTUI3VV9KdGNEb1NocTlBbGlZQ0lvNTVEMEpvQk9hQWfSAeYBQVVfeXFMTVZEeEt5c0FqalVIV2F2cWo0Q0luSWc5VmdxQ2pZeTJ4N3RWVWVnY3R4Yml0aC1DdEZ5Tm1UNllnRnlXWnJHdFZGSE9acEdGWmhIdG9HX3JzLTdyRFlxVWE3SkpzRG9NaTZLeGt2R3BpVFp3NnBNcU5sY05sNXdETGlfQ0QwSWtFeDBXRHJrTlpxbGNyR09nN2FvZ2xud2dUMXpMMFdORVF5bTBFUWhiVDdmLUVWRG84STFZU0hVcTg2enBSY3Bibkc0QUd5MFo5dnNHSmszVTZFeGZtSjlLZzBWM3g1RUE?oc=5"
+            },
             {
               "titulo": "Huaico en Áncash: 66 familias afectadas en Pariacoto tras intensas lluvias",
               "fuente": "Gestión",
@@ -77,6 +91,286 @@
               "fuente": "Canal N",
               "fecha_peru": "2027-01-01 12:32",
               "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcUJERDJJVkdtVEoxMnBGTG9lemY3ZlJPVXF2eldFejZMZTVhYWl3anZTN2FQQ3k4a2g3d0U4QjZVNWZWaEZiSnZ6NzNUNzdoMHMzeGk1ZEc1VUtwcmdIbnZYU0d2OExuNXlNa1h1RERKUVVXVXQ0SlotckRJal9hQTMwbVl3UTFTNEVfb0MzMTR2OTBPTmpn?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.47,
+          -16.07
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_e952c6906dda",
+        "capa": "noticias",
+        "categoria": "inundacion",
+        "titulo": "Piura: vecinos piden ayuda para drenar el agua tras el incremento de la inundación en la urbanización Santa Rosa",
+        "descripcion": "Reporte de RPP Noticias. Ubicacion aproximada: Castilla.",
+        "fuente": "RPP Noticias",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2027-01-01T23:01:49Z",
+        "fecha_peru": "2027-01-01 18:01:49",
+        "url": "https://rpp.pe/rotafono/eventos-naturales/piura-vecinos-piden-ayuda-para-drenar-el-agua-tras-el-incremento-de-la-inundacion-en-la-urbanizacion-santa-rosa-noticia-1725322",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Castilla",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "RPP Noticias"
+          ],
+          "articulos": [
+            {
+              "titulo": "Piura: vecinos piden ayuda para drenar el agua tras el incremento de la inundación en la urbanización Santa Rosa",
+              "fuente": "RPP Noticias",
+              "fecha_peru": "2027-01-01 18:01",
+              "url": "https://rpp.pe/rotafono/eventos-naturales/piura-vecinos-piden-ayuda-para-drenar-el-agua-tras-el-incremento-de-la-inundacion-en-la-urbanizacion-santa-rosa-noticia-1725322"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.152,
+          -10.068
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_6209de101f9f",
+        "capa": "noticias",
+        "categoria": "huaico_deslizamiento",
+        "titulo": "Huaico en Huarmey: tránsito restringido en la Panamericana Norte tras activación de quebrada",
+        "descripcion": "Reporte de Buena Pepa. Ubicacion aproximada: Huarmey.",
+        "fuente": "Buena Pepa",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2027-01-01T21:25:58Z",
+        "fecha_peru": "2027-01-01 16:25:58",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rWmEtdVM2MG4wdlV3cW9KMzhYbHYybkdPU3pwckpvTFlrNU41VThhMV9zbUFQWDRKMUFOSG45US1jdXg0QlFnbUttRXhVaEl0Vy16QldZaDVlbUZUcFROTXN6T0pNZUFIVzJ2NGdYN0EwZw?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Huarmey",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "Buena Pepa"
+          ],
+          "articulos": [
+            {
+              "titulo": "Huaico en Huarmey: tránsito restringido en la Panamericana Norte tras activación de quebrada",
+              "fuente": "Buena Pepa",
+              "fecha_peru": "2027-01-01 16:25",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rWmEtdVM2MG4wdlV3cW9KMzhYbHYybkdPU3pwckpvTFlrNU41VThhMV9zbUFQWDRKMUFOSG45US1jdXg0QlFnbUttRXhVaEl0Vy16QldZaDVlbUZUcFROTXN6T0pNZUFIVzJ2NGdYN0EwZw?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.33,
+          -11.055
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_1d4cbce25738",
+        "capa": "noticias",
+        "categoria": "huaico_deslizamiento",
+        "titulo": "Carretera Central afectada por huaico en Chanchamayo: camiones y vehículos quedaron varados tras intensas lluvias en Junín",
+        "descripcion": "Reporte de Infobae. Ubicacion aproximada: Chanchamayo.",
+        "fuente": "Infobae",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2027-01-01T21:04:00Z",
+        "fecha_peru": "2027-01-01 16:04:00",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMTVuemtZUjJsb19LSTlfY1hzUmpNUmxVYk9FTWowU1R4TmNZMjVYS1BNNC14OW85anp5LUxIeXhVNHVsSHBCalpxR2tHOWFSbUluWHM3YmtRdXR2ejluUkFTc2JyNjNRSFprQTRWYkx3dkcybXptZ2xIWlgtQUF3SWFDRHZaUk1xNk9IeXE4cHFwVjBuMFMyLUE0Qnp5VlJRYmlIeHRwWXV1RW1qMWotYmlMWVd3Vmdqc1k2NGZGUWI3eDRqeWVWSmVSYTNET3A2NmM1M3VQeWdYUjdiY0Q2Ump5T3kxbjZTckgtNDZ0RXc2dUFp0gGPAkFVX3lxTE00eEl2MF96OTFkRzkwWmZEZkhsbXJ4V3l5eEo0SlNiUmE4dnhTQkdLZXdBVHlidUxtSUwxS19kbzFTQ0l2VmtOM0JjLUU4MktjTnkwMW1SRmhZeWZNQ3dEelQzNWtlMmdCaFBUeWxRZnFWSExmTlFLU3BMbldldVlsMTI1NjRkUlMySnBZSlM3amstNjFhRHRLSUxnajVhakF0TXdtdGtUNzYzU3hVLXNXSGJlX012X0hNWEF4Z3pWVzNwQkFvTEVNODNQa2NpNFlFTDdTR1RFUlZDUy0taDIya2xoNWVFTmdSVEJoRDI0NXlwcXRLMjhDRGh4YlRybVNWblVtQnI3Wjlkd082dlk?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Chanchamayo",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "Infobae"
+          ],
+          "articulos": [
+            {
+              "titulo": "Carretera Central afectada por huaico en Chanchamayo: camiones y vehículos quedaron varados tras intensas lluvias en Junín",
+              "fuente": "Infobae",
+              "fecha_peru": "2027-01-01 16:04",
+              "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMTVuemtZUjJsb19LSTlfY1hzUmpNUmxVYk9FTWowU1R4TmNZMjVYS1BNNC14OW85anp5LUxIeXhVNHVsSHBCalpxR2tHOWFSbUluWHM3YmtRdXR2ejluUkFTc2JyNjNRSFprQTRWYkx3dkcybXptZ2xIWlgtQUF3SWFDRHZaUk1xNk9IeXE4cHFwVjBuMFMyLUE0Qnp5VlJRYmlIeHRwWXV1RW1qMWotYmlMWVd3Vmdqc1k2NGZGUWI3eDRqeWVWSmVSYTNET3A2NmM1M3VQeWdYUjdiY0Q2Ump5T3kxbjZTckgtNDZ0RXc2dUFp0gGPAkFVX3lxTE00eEl2MF96OTFkRzkwWmZEZkhsbXJ4V3l5eEo0SlNiUmE4dnhTQkdLZXdBVHlidUxtSUwxS19kbzFTQ0l2VmtOM0JjLUU4MktjTnkwMW1SRmhZeWZNQ3dEelQzNWtlMmdCaFBUeWxRZnFWSExmTlFLU3BMbldldVlsMTI1NjRkUlMySnBZSlM3amstNjFhRHRLSUxnajVhakF0TXdtdGtUNzYzU3hVLXNXSGJlX012X0hNWEF4Z3pWVzNwQkFvTEVNODNQa2NpNFlFTDdTR1RFUlZDUy0taDIya2xoNWVFTmdSVEJoRDI0NXlwcXRLMjhDRGh4YlRybVNWblVtQnI3Wjlkd082dlk?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.233,
+          -12.138
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_4bf36ee3cb19",
+        "capa": "noticias",
+        "categoria": "inundacion",
+        "titulo": "Crecida del río destruye 70 metros de la Carretera Central y obliga a restringir el tránsito en Huarochirí",
+        "descripcion": "Reporte de La República. Ubicacion aproximada: Huarochiri.",
+        "fuente": "La República",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2027-01-01T19:57:26Z",
+        "fecha_peru": "2027-01-01 14:57:26",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVUs0QUdmR29fdU8tRUJlbjJ6c2M2OHdmLWNlbzlyeHJzN3k2R0UzUVBXN2hKYkozMjJXZU9GZGs5NEVJdU5fckxiaTFBaDQwdnVIdXUtcVdZNFNjYmF0Q2N2dVJGSmp6YWpCNmhEd0VnY00zaVJyMEs5WWJuX2VEWjl4d3ZweEFUM2VVTkpnbHJkRzI3bGVYRUllMG8xNWt0TUhCUDVjcmtDTExKTmY5LTVkZ1d5c3hyem9GdkNleVdfOGdwT0swRHh2YWtPeHhib0h2WTRhUHBWZjl3TXNlRFBGTWt5MVE4S1hV0gHwAUFVX3lxTE51MGcwRzhGQk5HY3pXVldZRy1TV0hrZGZ5RzluRHRpcEtUYzdSX2lvOHY3MWp3WThVa1g4cWc5US1zS1dJbVd2TmJNbWFvbFpDTXgyVHFXMHlUSmpGeDByNGt5dHNNMlMzWkpObjVSS0phMjQ4RjM0dlNEcVlFMDR5eVl6Zm80NkstZWlhTWthVFIzZENCNzJheVFpYVJLRjYzMGxyWlplajhqYWs4NE1XU3FNVl9VaW9raWhUZ3RjYlRfMHoxTDc5RFVLX0VWZWhKODhFdktzOU84MDVuZ0g2Tms3czJzTHdKMFE0Y2lLSA?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Huarochiri",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "La República"
+          ],
+          "articulos": [
+            {
+              "titulo": "Crecida del río destruye 70 metros de la Carretera Central y obliga a restringir el tránsito en Huarochirí",
+              "fuente": "La República",
+              "fecha_peru": "2027-01-01 14:57",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVUs0QUdmR29fdU8tRUJlbjJ6c2M2OHdmLWNlbzlyeHJzN3k2R0UzUVBXN2hKYkozMjJXZU9GZGs5NEVJdU5fckxiaTFBaDQwdnVIdXUtcVdZNFNjYmF0Q2N2dVJGSmp6YWpCNmhEd0VnY00zaVJyMEs5WWJuX2VEWjl4d3ZweEFUM2VVTkpnbHJkRzI3bGVYRUllMG8xNWt0TUhCUDVjcmtDTExKTmY5LTVkZ1d5c3hyem9GdkNleVdfOGdwT0swRHh2YWtPeHhib0h2WTRhUHBWZjl3TXNlRFBGTWt5MVE4S1hV0gHwAUFVX3lxTE51MGcwRzhGQk5HY3pXVldZRy1TV0hrZGZ5RzluRHRpcEtUYzdSX2lvOHY3MWp3WThVa1g4cWc5US1zS1dJbVd2TmJNbWFvbFpDTXgyVHFXMHlUSmpGeDByNGt5dHNNMlMzWkpObjVSS0phMjQ4RjM0dlNEcVlFMDR5eVl6Zm80NkstZWlhTWthVFIzZENCNzJheVFpYVJLRjYzMGxyWlplajhqYWs4NE1XU3FNVl9VaW9raWhUZ3RjYlRfMHoxTDc5RFVLX0VWZWhKODhFdktzOU84MDVuZ0g2Tms3czJzTHdKMFE0Y2lLSA?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.118,
+          -12.056
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_4295820a433d",
+        "capa": "noticias",
+        "categoria": "inundacion",
+        "titulo": "Fenómeno El Niño: ¿Qué zonas de Lima y Callao se verían más afectadas ante un desborde histórico del río Rímac y sus quebradas?",
+        "descripcion": "Reporte de El Comercio Perú. Ubicacion aproximada: Callao.",
+        "fuente": "El Comercio Perú",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2027-01-01T19:33:48Z",
+        "fecha_peru": "2027-01-01 14:33:48",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPS1habGdocllZWVJYX2ZwT190MHZ0Wm9XaUMza0pHMGpEMkRzS3I1WWhoN3V2QTNzXzBQc3d4Z1NsX1M5eVlMUmNDT1g1Rzh0VU1fUXA4b3lUSzZqN1lLNXppdUt5OGtpVkhrU1hUdDZXaWdmMGVJU0ZJMHlSOWRyUndmN2FzWkQ4aXdQLTBuaDZXaU5OMjNtMXR2WmtBOFQ0Q3JkR09KT1g1Ukx5OHVOckstZnBLelhlR2xKN2pPN0VLN2U0aXlXb0ZpbjNXaXMwZ0c2OGRUclJoMEFWd2pXb1J5RGt4UHlndlpjaTM1RE1XYlQ5?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Callao",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "El Comercio Perú"
+          ],
+          "articulos": [
+            {
+              "titulo": "Fenómeno El Niño: ¿Qué zonas de Lima y Callao se verían más afectadas ante un desborde histórico del río Rímac y sus quebradas?",
+              "fuente": "El Comercio Perú",
+              "fecha_peru": "2027-01-01 14:33",
+              "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPS1habGdocllZWVJYX2ZwT190MHZ0Wm9XaUMza0pHMGpEMkRzS3I1WWhoN3V2QTNzXzBQc3d4Z1NsX1M5eVlMUmNDT1g1Rzh0VU1fUXA4b3lUSzZqN1lLNXppdUt5OGtpVkhrU1hUdDZXaWdmMGVJU0ZJMHlSOWRyUndmN2FzWkQ4aXdQLTBuaDZXaU5OMjNtMXR2WmtBOFQ0Q3JkR09KT1g1Ukx5OHVOckstZnBLelhlR2xKN2pPN0VLN2U0aXlXb0ZpbjNXaXMwZ0c2OGRUclJoMEFWd2pXb1J5RGt4UHlndlpjaTM1RE1XYlQ5?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.246,
+          -18.006
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_bd43b2c3039c",
+        "capa": "noticias",
+        "categoria": "sismo",
+        "titulo": "Terremoto leve mag. 3.5 - 46 km al norte de Tacna, Departamento de Tacna, Perú, Friday 1 Jan 2027 a las 04:00 (GMT -5)",
+        "descripcion": "Reporte de Volcano Discovery. Ubicacion aproximada: Tacna.",
+        "fuente": "Volcano Discovery",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2027-01-01T09:25:43Z",
+        "fecha_peru": "2027-01-01 04:25:43",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUzR6dVdmbHZGUnkxRDN0SnhlZHRmYnNZNzdKcWZIY2NTRlhBLVc1dmsyem41akd0MG9QNVp6RTUxQ2o0M1ZyN1V2WWUwX3E0aGM1anhUQTl0SGYtZlNJRjFQY2k4RGJNdnJjd25uOUNVS0o2Y01tMVRyb2xKYVpFNVoxWlZkUzB2dHBBelQ5bllKbVFOdDlQWHRfM1hLOWpYRUpuVERQMHE?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Tacna",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "Volcano Discovery"
+          ],
+          "articulos": [
+            {
+              "titulo": "Terremoto leve mag. 3.5 - 46 km al norte de Tacna, Departamento de Tacna, Perú, Friday 1 Jan 2027 a las 04:00 (GMT -5)",
+              "fuente": "Volcano Discovery",
+              "fecha_peru": "2027-01-01 04:25",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUzR6dVdmbHZGUnkxRDN0SnhlZHRmYnNZNzdKcWZIY2NTRlhBLVc1dmsyem41akd0MG9QNVp6RTUxQ2o0M1ZyN1V2WWUwX3E0aGM1anhUQTl0SGYtZlNJRjFQY2k4RGJNdnJjd25uOUNVS0o2Y01tMVRyb2xKYVpFNVoxWlZkUzB2dHBBelQ5bllKbVFOdDlQWHRfM1hLOWpYRUpuVERQMHE?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.553,
+          -8.379
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_3592335aa0fb",
+        "capa": "noticias",
+        "categoria": "sismo",
+        "titulo": "Pucallpa, Ucayali, registra un sismo de magnitud 4.8",
+        "descripcion": "Reporte de Infobae. Ubicacion aproximada: Pucallpa.",
+        "fuente": "Infobae",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2027-01-01T02:16:00Z",
+        "fecha_peru": "2026-12-31 21:16:00",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaEpUOFpyYUVEckVnbGZ5R0lkbHpCd0o4cHgzTXQtMmphd2NZZTltM2dGcVUwblJXUkZPVF9kYTZJU1FOc2JaUFYwc3htY0xqNEc0dWxyYzQ5RS13UWlZNVdnc3ROYjQtN1pCZXdPYm55OXVQYThCZDBxMmk5bVB3UDBOSklBNVAxNkNnNk9OSUpZZXFW0gGvAUFVX3lxTE4tTFBCODRTQzhtUjN4bkU4NFlZa2gtSDM5LXJaUmpSOFdEWW1HeWtzYnEwSnNGUEhHVkZTWERfTzRNZExwZTJQbUpYTUgyMTBrdG9mcDVPYlhfWGdtR2ljbno1MFRxUlVuVlpROU5md3R0Yi03cW81UkRoaUl6T2c1U1g2MHlaRG1QY2VvcWJRenRnRnAxN3A5cDFQMHJoODY1QkxJZnJQOGctYXVyRjQ?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Pucallpa",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "Infobae"
+          ],
+          "articulos": [
+            {
+              "titulo": "Pucallpa, Ucayali, registra un sismo de magnitud 4.8",
+              "fuente": "Infobae",
+              "fecha_peru": "2026-12-31 21:16",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaEpUOFpyYUVEckVnbGZ5R0lkbHpCd0o4cHgzTXQtMmphd2NZZTltM2dGcVUwblJXUkZPVF9kYTZJU1FOc2JaUFYwc3htY0xqNEc0dWxyYzQ5RS13UWlZNVdnc3ROYjQtN1pCZXdPYm55OXVQYThCZDBxMmk5bVB3UDBOSklBNVAxNkNnNk9OSUpZZXFW0gGvAUFVX3lxTE4tTFBCODRTQzhtUjN4bkU4NFlZa2gtSDM5LXJaUmpSOFdEWW1HeWtzYnEwSnNGUEhHVkZTWERfTzRNZExwZTJQbUpYTUgyMTBrdG9mcDVPYlhfWGdtR2ljbno1MFRxUlVuVlpROU5md3R0Yi03cW81UkRoaUl6T2c1U1g2MHlaRG1QY2VvcWJRenRnRnAxN3A5cDFQMHJoODY1QkxJZnJQOGctYXVyRjQ?oc=5"
             }
           ]
         }
@@ -227,126 +521,6 @@
               "fuente": "Facebook",
               "fecha_peru": "2026-12-31 19:12",
               "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTjJaS2pmb2FLUG9hTXFQRl9kMWpHeTlmbVBaNDhFeE1ocDZFQTd0UmlCdmp0LW9ncEhsbE9RWDF3b0trSmU5VE9Bdm1adjZaNmRvUkxPY1lqMnZCOFkyNnBxLXJNVWF4R3VLR1N4Tk5SYW9zWUNrUlB0UFI1MEh6ampNWEFrMnZBWUlZUUdOSExTTzVQMG5Kejg0aU5aYzZINm9OYWtBTWUxeExQa05qTEUySXpOeWdQamdPNFQ3QWc1aUtCNWlObHFyTXFNVndWTjNvOWFzcXRFV2h6QTJBZmVmdjZmZw?oc=5"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -77.761,
-          -10.751
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_f7037c128c41",
-        "capa": "noticias",
-        "categoria": "huaico_deslizamiento",
-        "titulo": "Captan momento en que huaico arrasa con puente Cahua que une Barranca con Cajatambo | El Comercio",
-        "descripcion": "Reporte de www.apnoticias.pe. Ubicacion aproximada: Barranca.",
-        "fuente": "www.apnoticias.pe",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-31T22:24:27Z",
-        "fecha_peru": "2026-12-31 17:24:27",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQjVOczZkaVZkLUJCT0VfTnBEOUtFeDVPMldlYTBrcG9RRkpTT0h3M2hKTXJhQkh3VU5oOTFmdi1aX0pXOFJSX2tTNV9lOWN3cGFBSDd1MFU1RTJzVFcxZkJ0ZXlaOUNuWXJWZWRIOGJhZUw3UnJyVzJ1SHB6Z2VQVHNnd1VmYTJUMmNtb2xhSVAwck1IMjVMeFBid3RmODZVa1lneWV1aTVzbFU5RGlnajY0c05lLVp3amkzTUlZTVNkeEhJazlYc1V3NHBiVEU?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Barranca",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "www.apnoticias.pe"
-          ],
-          "articulos": [
-            {
-              "titulo": "Captan momento en que huaico arrasa con puente Cahua que une Barranca con Cajatambo | El Comercio",
-              "fuente": "www.apnoticias.pe",
-              "fecha_peru": "2026-12-31 17:24",
-              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQjVOczZkaVZkLUJCT0VfTnBEOUtFeDVPMldlYTBrcG9RRkpTT0h3M2hKTXJhQkh3VU5oOTFmdi1aX0pXOFJSX2tTNV9lOWN3cGFBSDd1MFU1RTJzVFcxZkJ0ZXlaOUNuWXJWZWRIOGJhZUw3UnJyVzJ1SHB6Z2VQVHNnd1VmYTJUMmNtb2xhSVAwck1IMjVMeFBid3RmODZVa1lneWV1aTVzbFU5RGlnajY0c05lLVp3amkzTUlZTVNkeEhJazlYc1V3NHBiVEU?oc=5"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -80.632,
-          -5.194
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_06ed9c459fe8",
-        "capa": "noticias",
-        "categoria": "huaico_deslizamiento",
-        "titulo": "Huaico afecta viviendas y deja caminos bloqueados en el caserío Sicacate, en Piura",
-        "descripcion": "Reporte de Perú 21. Ubicacion aproximada: Piura.",
-        "fuente": "Perú 21",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-31T20:56:17Z",
-        "fecha_peru": "2026-12-31 15:56:17",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNm5XamdTTzZqNHFDclJtTnpHaDBWQkR0T0RnUjU1Tkd1d2FKTjR5RWVuOHB4ZHo5dy1za3NnVjJKQlBPQTR4ZVBIMmR5ZEQzT0dON3MxdmlSWXpNUDlkbGIxMVlOVWxiWGJuYjFQMDYycUtfRFZaaVlIelV6RjFzQmdlU0ZjcmJhRnB4Q3Y0eHhzR0lhSDRpUVRZQ01DZjVBOVJsU1FnTkI?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Piura",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "Perú 21"
-          ],
-          "articulos": [
-            {
-              "titulo": "Huaico afecta viviendas y deja caminos bloqueados en el caserío Sicacate, en Piura",
-              "fuente": "Perú 21",
-              "fecha_peru": "2026-12-31 15:56",
-              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNm5XamdTTzZqNHFDclJtTnpHaDBWQkR0T0RnUjU1Tkd1d2FKTjR5RWVuOHB4ZHo5dy1za3NnVjJKQlBPQTR4ZVBIMmR5ZEQzT0dON3MxdmlSWXpNUDlkbGIxMVlOVWxiWGJuYjFQMDYycUtfRFZaaVlIelV6RjFzQmdlU0ZjcmJhRnB4Q3Y0eHhzR0lhSDRpUVRZQ01DZjVBOVJsU1FnTkI?oc=5"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -71.601,
-          -15.638
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_a2bffc399291",
-        "capa": "noticias",
-        "categoria": "sismo",
-        "titulo": "Chivay, Arequipa, registra un sismo de magnitud 4.3",
-        "descripcion": "Reporte de Infobae. Ubicacion aproximada: Chivay.",
-        "fuente": "Infobae",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2026-12-31T18:31:00Z",
-        "fecha_peru": "2026-12-31 13:31:00",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbGoybERZNFhvbVI2T2VpamgtSzVDeS02Umt5QVZEYmIwWGR3elp5eGxfc2NKZjdjamo4cTQ3enA0RXNWUjduWkhZT2o1NkI3NlBNQ01PeUxzaG05ZUd4dkFzWmZZSk4wOGV0M0dBSkdEQnlwTkNmUTQ0M1Vqb0ppaTR0NVlFamRUMnVlNmRGMkU4OFHSAa4BQVVfeXFMTzRrQXpoZTBTdW1YNEJ6TWczZDd0ZjB5ZEVCNkVLcWM5YzBCczdYbmNFVThoYXk1a29Lc2thQnVVSl9wU2ZyVHUyNXVETF8yNzI1UkVvZUFxQUxZdnlvMzAyOXBFdnhOXzRyWlo0VjV0NDlscDNMM29QWDN4TEJySnJxdlpmakliMXk3TkJtTGFSQmJCOXl1d1hzNEQ2WS1iZjZiNlVLc0tsSG44QzV3?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Chivay",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "Infobae"
-          ],
-          "articulos": [
-            {
-              "titulo": "Chivay, Arequipa, registra un sismo de magnitud 4.3",
-              "fuente": "Infobae",
-              "fecha_peru": "2026-12-31 13:31",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbGoybERZNFhvbVI2T2VpamgtSzVDeS02Umt5QVZEYmIwWGR3elp5eGxfc2NKZjdjamo4cTQ3enA0RXNWUjduWkhZT2o1NkI3NlBNQ01PeUxzaG05ZUd4dkFzWmZZSk4wOGV0M0dBSkdEQnlwTkNmUTQ0M1Vqb0ppaTR0NVlFamRUMnVlNmRGMkU4OFHSAa4BQVVfeXFMTzRrQXpoZTBTdW1YNEJ6TWczZDd0ZjB5ZEVCNkVLcWM5YzBCczdYbmNFVThoYXk1a29Lc2thQnVVSl9wU2ZyVHUyNXVETF8yNzI1UkVvZUFxQUxZdnlvMzAyOXBFdnhOXzRyWlo0VjV0NDlscDNMM29QWDN4TEJySnJxdlpmakliMXk3TkJtTGFSQmJCOXl1d1hzNEQ2WS1iZjZiNlVLc0tsSG44QzV3?oc=5"
             }
           ]
         }
