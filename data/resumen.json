@@ -1,21 +1,21 @@
 {
-  "actualizado_utc": "2027-01-01T02:27:41Z",
-  "actualizado_peru": "2026-12-31 21:27:41",
+  "actualizado_utc": "2027-01-01T10:05:16Z",
+  "actualizado_peru": "2027-01-01 05:05:16",
   "ventana_horas": 24,
-  "total": 19,
+  "total": 18,
   "por_capa": {
-    "noticias": 17,
-    "oficial": 2
+    "noticias": 15,
+    "oficial": 3
   },
   "por_categoria": {
-    "huaico_deslizamiento": 12,
-    "inundacion": 5,
-    "sismo": 2
+    "sismo": 5,
+    "inundacion": 3,
+    "huaico_deslizamiento": 10
   },
   "fuentes": {
     "IGP": {
-      "estado": "error",
-      "detalle": "404 Client Error: Not Found for url: https://ultimosismo.igp.gob.pe/api/ultimo-sismo/ajaxb/2027"
+      "estado": "ok",
+      "eventos": 2
     },
     "USGS": {
       "estado": "ok",
@@ -23,7 +23,7 @@
     },
     "GDACS": {
       "estado": "ok",
-      "eventos": 2
+      "eventos": 1
     },
     "NASA_EONET": {
       "estado": "ok",
@@ -35,7 +35,7 @@
     },
     "RSS_NOTICIAS": {
       "estado": "ok",
-      "eventos": 17
+      "eventos": 15
     }
   }
 }
