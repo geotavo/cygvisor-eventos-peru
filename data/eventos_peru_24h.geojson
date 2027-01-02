@@ -1,12 +1,225 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "actualizado_utc": "2027-01-02T05:29:50Z",
-    "actualizado_peru": "2027-01-02 00:29:50",
+    "actualizado_utc": "2027-01-02T12:35:15Z",
+    "actualizado_peru": "2027-01-02 07:35:15",
     "ventana_horas": 24,
-    "total": 10
+    "total": 14
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.5726,
+          -7.6357
+        ]
+      },
+      "properties": {
+        "id": "gdacs_FL_1104259",
+        "capa": "oficial",
+        "categoria": "inundacion",
+        "titulo": "Flood in Peru",
+        "descripcion": "Flood in Peru",
+        "fuente": "GDACS",
+        "confiabilidad": "alta",
+        "severidad": "baja",
+        "fecha_utc": "2027-01-02T12:29:16Z",
+        "fecha_peru": "2027-01-02 07:29:16",
+        "url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
+        "ubicacion_aproximada": false,
+        "metadata": {
+          "alertlevel": "Green",
+          "eventtype": "FL"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.881,
+          -13.634
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_fa5f54b8ad9e",
+        "capa": "noticias",
+        "categoria": "sismo",
+        "titulo": "Un sismo de magnitud 4.7 remeció la región Apurímac esta madrugada",
+        "descripcion": "2 notas agrupadas de 2 medio(s) en Apurimac.",
+        "fuente": "RPP Noticias (+1)",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2027-01-02T11:15:03Z",
+        "fecha_peru": "2027-01-02 06:15:03",
+        "url": "https://rpp.pe/peru/apurimac/apurimac-sismo-de-magnitud-47-remecio-la-region-esta-madrugada-noticia-1725365",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Apurimac",
+          "total_notas": 2,
+          "total_medios": 2,
+          "medios": [
+            "RPP Noticias",
+            "Infobae"
+          ],
+          "articulos": [
+            {
+              "titulo": "Un sismo de magnitud 4.7 remeció la región Apurímac esta madrugada",
+              "fuente": "RPP Noticias",
+              "fecha_peru": "2027-01-02 06:15",
+              "url": "https://rpp.pe/peru/apurimac/apurimac-sismo-de-magnitud-47-remecio-la-region-esta-madrugada-noticia-1725365"
+            },
+            {
+              "titulo": "Apurímac: se registró sismo de magnitud 4.7 en Chuquibambilla",
+              "fuente": "Infobae",
+              "fecha_peru": "2027-01-02 04:31",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWTVfYUxWU3E5LV9HUVdyX212ZERNbmpBdVlLcXljcXJiZEZfVFBPTG9nZ000VzBLaUNxX1luVWNIS293VFNSRnhRd1VScXpwNko2WU9VTDBlS2RSd3JqQWc3ZlNpVlRqR2JWTzBXVHE0cGFhal9HaEZsUXpNd05xbVN4LXJ5TDJrUm1JV2QzRlBPOXk1MEZ0dWM3bTJ0VUFwT3fSAbwBQVVfeXFMTzVIb1k0SlVaZkFKd1dwWlR4WGVNZVVjUHZBUzRJYzRzNXhDcWdXNWpNSnFrX2Exakhqc01BYUEwNkNlU2xNdW5ZSU53MkFRMjA5bkctMkxJQlJZQXlvR2NIQnV2dnplUU5mVUItYlFJZWdjM1pRcTZQWHBMM2IzRHFtRGM2S2JsTUEwcVJrQl8tQjRGcmI4VGNnTEdIVi1CbWZJUVJmRm1kZERvVExzNnkweTJSM1hXTm5QQ2g?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.7933,
+          -14.1954
+        ]
+      },
+      "properties": {
+        "id": "gdacs_EQ_1585632",
+        "capa": "oficial",
+        "categoria": "sismo",
+        "titulo": "Earthquake in Peru",
+        "descripcion": "Earthquake in Peru",
+        "fuente": "GDACS",
+        "confiabilidad": "alta",
+        "severidad": "baja",
+        "fecha_utc": "2027-01-02T09:39:42Z",
+        "fecha_peru": "2027-01-02 04:39:42",
+        "url": "https://www.gdacs.org/report.aspx?eventid=1585632&episodeid=1755841&eventtype=EQ",
+        "ubicacion_aproximada": false,
+        "metadata": {
+          "alertlevel": "Green",
+          "eventtype": "EQ"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.72,
+          -14.16
+        ]
+      },
+      "properties": {
+        "id": "igp_2027-0001",
+        "capa": "oficial",
+        "categoria": "sismo",
+        "titulo": "Sismo M4.7 - 6 km al S de Chuquibambilla, Grau - Apurímac",
+        "descripcion": "Magnitud 4.7 | Profundidad 82 km | 6 km al S de Chuquibambilla, Grau - Apurímac | Intensidad: III Chuquibambilla",
+        "fuente": "IGP (CENSIS)",
+        "confiabilidad": "alta",
+        "severidad": "media",
+        "fecha_utc": "2027-01-02T08:59:41Z",
+        "fecha_peru": "2027-01-02 03:59:41",
+        "url": "https://www.igp.gob.pe/servicios/api-acelerometrica/ran/file/20270001_20270102_085941.pdf",
+        "ubicacion_aproximada": false,
+        "metadata": {
+          "codigo": "2027-0001",
+          "magnitud": 4.7,
+          "profundidad_km": 82,
+          "intensidad": "III Chuquibambilla"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.881,
+          -13.634
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_565c04834658",
+        "capa": "noticias",
+        "categoria": "sismo",
+        "titulo": "Terremoto moderado mag. 4.7 (inconfirmado) - 61 km al sur de Abancay, Apurímac, Perú, Saturday 2 Jan 2027 a las 03:59 (Hora Lima)",
+        "descripcion": "Reporte de Volcano Discovery. Ubicacion aproximada: Abancay.",
+        "fuente": "Volcano Discovery",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2027-01-02T08:59:34Z",
+        "fecha_peru": "2027-01-02 03:59:34",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUWhPaTRhdmxLcHJSYVpMSXRiQVpwYjNmdGJqLWg3d2dZd05QaGtINXA2LVBxTU95UlZJYTlWdHVBWWE0U1YxSkF5QU1lM3QwUDRpU1NXUXRrdU9taWg0Y0ZJenVOMDBfYzFqUDZrZ0l4ZFJkYzFHSzZXenJTQ2lvVXJCQ2VGSXF0WkdtMjdlQlB0MWVpMVVXbU10YW9HOE52QjRHN0J1NA?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Abancay",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "Volcano Discovery"
+          ],
+          "articulos": [
+            {
+              "titulo": "Terremoto moderado mag. 4.7 (inconfirmado) - 61 km al sur de Abancay, Apurímac, Perú, Saturday 2 Jan 2027 a las 03:59 (Hora Lima)",
+              "fuente": "Volcano Discovery",
+              "fecha_peru": "2027-01-02 03:59",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUWhPaTRhdmxLcHJSYVpMSXRiQVpwYjNmdGJqLWg3d2dZd05QaGtINXA2LVBxTU95UlZJYTlWdHVBWWE0U1YxSkF5QU1lM3QwUDRpU1NXUXRrdU9taWg0Y0ZJenVOMDBfYzFqUDZrZ0l4ZFJkYzFHSzZXenJTQ2lvVXJCQ2VGSXF0WkdtMjdlQlB0MWVpMVVXbU10YW9HOE52QjRHN0J1NA?oc=5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.967,
+          -13.532
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_cacdc0e29e95",
+        "capa": "noticias",
+        "categoria": "inundacion",
+        "titulo": "Cusco: desborde del río Aguas Calientes provoca daños en infraestructura y obliga a evacuar a visitantes en Machupicchu",
+        "descripcion": "Reporte de RPP Noticias. Ubicacion aproximada: Cusco.",
+        "fuente": "RPP Noticias",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2027-01-02T05:25:27Z",
+        "fecha_peru": "2027-01-02 00:25:27",
+        "url": "https://rpp.pe/peru/cusco/cusco-desborde-del-rio-aguas-calientes-provoca-danos-en-infraestructura-y-obliga-a-evacuar-a-visitantes-en-machupicchu-noticia-1725350",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Cusco",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "RPP Noticias"
+          ],
+          "articulos": [
+            {
+              "titulo": "Cusco: desborde del río Aguas Calientes provoca daños en infraestructura y obliga a evacuar a visitantes en Machupicchu",
+              "fuente": "RPP Noticias",
+              "fecha_peru": "2027-01-02 00:25",
+              "url": "https://rpp.pe/peru/cusco/cusco-desborde-del-rio-aguas-calientes-provoca-danos-en-infraestructura-y-obliga-a-evacuar-a-visitantes-en-machupicchu-noticia-1725350"
+            }
+          ]
+        }
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -84,34 +297,6 @@
               "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbmctdW01UHBTa2dOalhmTFNIc1AtRFo2YkRMeGJUNWwxNzlMT2FPbWhkaVU1YWJjQy1KVWNMU3ZZVkVJdklWTXVvZ0tjM3g3RGdmYi1UTzFJMzNVcnY4TGxKM3NDdjlzclFoa3JoOEhTQzFSd2ZIN3ZZbHhfOTB6SEJjdkVvbU5lcEhMUG5BS18?oc=5"
             }
           ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -78.5726,
-          -7.6357
-        ]
-      },
-      "properties": {
-        "id": "gdacs_FL_1104259",
-        "capa": "oficial",
-        "categoria": "inundacion",
-        "titulo": "Flood in Peru",
-        "descripcion": "Flood in Peru",
-        "fuente": "GDACS",
-        "confiabilidad": "alta",
-        "severidad": "baja",
-        "fecha_utc": "2027-01-01T23:26:27Z",
-        "fecha_peru": "2027-01-01 18:26:27",
-        "url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
-        "ubicacion_aproximada": false,
-        "metadata": {
-          "alertlevel": "Green",
-          "eventtype": "FL"
         }
       }
     },
@@ -378,46 +563,6 @@
               "fuente": "El Comercio Perú",
               "fecha_peru": "2027-01-01 14:33",
               "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPS1habGdocllZWVJYX2ZwT190MHZ0Wm9XaUMza0pHMGpEMkRzS3I1WWhoN3V2QTNzXzBQc3d4Z1NsX1M5eVlMUmNDT1g1Rzh0VU1fUXA4b3lUSzZqN1lLNXppdUt5OGtpVkhrU1hUdDZXaWdmMGVJU0ZJMHlSOWRyUndmN2FzWkQ4aXdQLTBuaDZXaU5OMjNtMXR2WmtBOFQ0Q3JkR09KT1g1Ukx5OHVOckstZnBLelhlR2xKN2pPN0VLN2U0aXlXb0ZpbjNXaXMwZ0c2OGRUclJoMEFWd2pXb1J5RGt4UHlndlpjaTM1RE1XYlQ5?oc=5"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -70.246,
-          -18.006
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_bd43b2c3039c",
-        "capa": "noticias",
-        "categoria": "sismo",
-        "titulo": "Terremoto leve mag. 3.5 - 46 km al norte de Tacna, Departamento de Tacna, Perú, Friday 1 Jan 2027 a las 04:00 (GMT -5)",
-        "descripcion": "Reporte de Volcano Discovery. Ubicacion aproximada: Tacna.",
-        "fuente": "Volcano Discovery",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2027-01-01T09:25:43Z",
-        "fecha_peru": "2027-01-01 04:25:43",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUzR6dVdmbHZGUnkxRDN0SnhlZHRmYnNZNzdKcWZIY2NTRlhBLVc1dmsyem41akd0MG9QNVp6RTUxQ2o0M1ZyN1V2WWUwX3E0aGM1anhUQTl0SGYtZlNJRjFQY2k4RGJNdnJjd25uOUNVS0o2Y01tMVRyb2xKYVpFNVoxWlZkUzB2dHBBelQ5bllKbVFOdDlQWHRfM1hLOWpYRUpuVERQMHE?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Tacna",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "Volcano Discovery"
-          ],
-          "articulos": [
-            {
-              "titulo": "Terremoto leve mag. 3.5 - 46 km al norte de Tacna, Departamento de Tacna, Perú, Friday 1 Jan 2027 a las 04:00 (GMT -5)",
-              "fuente": "Volcano Discovery",
-              "fecha_peru": "2027-01-01 04:25",
-              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUzR6dVdmbHZGUnkxRDN0SnhlZHRmYnNZNzdKcWZIY2NTRlhBLVc1dmsyem41akd0MG9QNVp6RTUxQ2o0M1ZyN1V2WWUwX3E0aGM1anhUQTl0SGYtZlNJRjFQY2k4RGJNdnJjd25uOUNVS0o2Y01tMVRyb2xKYVpFNVoxWlZkUzB2dHBBelQ5bllKbVFOdDlQWHRfM1hLOWpYRUpuVERQMHE?oc=5"
             }
           ]
         }
