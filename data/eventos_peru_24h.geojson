@@ -1,12 +1,92 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "actualizado_utc": "2027-01-01T23:57:21Z",
-    "actualizado_peru": "2027-01-01 18:57:21",
+    "actualizado_utc": "2027-01-02T05:29:50Z",
+    "actualizado_peru": "2027-01-02 00:29:50",
     "ventana_horas": 24,
-    "total": 13
+    "total": 10
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.84,
+          -6.771
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_2823067625ed",
+        "capa": "noticias",
+        "categoria": "inundacion",
+        "titulo": "Lambayeque: Dos jóvenes fallecieron en Olmos por ahogamiento en quebradas San Juan de Garbanzal y Boca Chica",
+        "descripcion": "Reporte de RPP Noticias. Ubicacion aproximada: Lambayeque.",
+        "fuente": "RPP Noticias",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2027-01-02T04:29:44Z",
+        "fecha_peru": "2027-01-01 23:29:44",
+        "url": "https://rpp.pe/peru/lambayeque/lambayeque-dos-jovenes-fallecieron-en-olmos-por-ahogamiento-en-quebradas-san-juan-de-garbanzal-y-boca-chica-noticia-1725345",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Lambayeque",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "RPP Noticias"
+          ],
+          "articulos": [
+            {
+              "titulo": "Lambayeque: Dos jóvenes fallecieron en Olmos por ahogamiento en quebradas San Juan de Garbanzal y Boca Chica",
+              "fuente": "RPP Noticias",
+              "fecha_peru": "2027-01-01 23:29",
+              "url": "https://rpp.pe/peru/lambayeque/lambayeque-dos-jovenes-fallecieron-en-olmos-por-ahogamiento-en-quebradas-san-juan-de-garbanzal-y-boca-chica-noticia-1725345"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.693,
+          -12.866
+        ]
+      },
+      "properties": {
+        "id": "newsgrp_f735ec364b14",
+        "capa": "noticias",
+        "categoria": "huaico_deslizamiento",
+        "titulo": "Huaico afecta vía Cusco-Quillabamba: tránsito fue restablecido tras trabajos de limpieza",
+        "descripcion": "Reporte de Perú 21. Ubicacion aproximada: Quillabamba.",
+        "fuente": "Perú 21",
+        "confiabilidad": "por_verificar",
+        "severidad": "media",
+        "fecha_utc": "2027-01-02T02:59:45Z",
+        "fecha_peru": "2027-01-01 21:59:45",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbmctdW01UHBTa2dOalhmTFNIc1AtRFo2YkRMeGJUNWwxNzlMT2FPbWhkaVU1YWJjQy1KVWNMU3ZZVkVJdklWTXVvZ0tjM3g3RGdmYi1UTzFJMzNVcnY4TGxKM3NDdjlzclFoa3JoOEhTQzFSd2ZIN3ZZbHhfOTB6SEJjdkVvbU5lcEhMUG5BS18?oc=5",
+        "ubicacion_aproximada": true,
+        "metadata": {
+          "lugar_detectado": "Quillabamba",
+          "total_notas": 1,
+          "total_medios": 1,
+          "medios": [
+            "Perú 21"
+          ],
+          "articulos": [
+            {
+              "titulo": "Huaico afecta vía Cusco-Quillabamba: tránsito fue restablecido tras trabajos de limpieza",
+              "fuente": "Perú 21",
+              "fecha_peru": "2027-01-01 21:59",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbmctdW01UHBTa2dOalhmTFNIc1AtRFo2YkRMeGJUNWwxNzlMT2FPbWhkaVU1YWJjQy1KVWNMU3ZZVkVJdklWTXVvZ0tjM3g3RGdmYi1UTzFJMzNVcnY4TGxKM3NDdjlzclFoa3JoOEhTQzFSd2ZIN3ZZbHhfOTB6SEJjdkVvbU5lcEhMUG5BS18?oc=5"
+            }
+          ]
+        }
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -49,8 +129,8 @@
         "capa": "noticias",
         "categoria": "huaico_deslizamiento",
         "titulo": "Áncash: 66 familias reciben el Año Nuevo entre lodo y escombros tras huaico por intensas lluvias",
-        "descripcion": "4 notas agrupadas de 4 medio(s) en Ancash.",
-        "fuente": "La República (+3)",
+        "descripcion": "5 notas agrupadas de 5 medio(s) en Ancash.",
+        "fuente": "La República (+4)",
         "confiabilidad": "por_verificar",
         "severidad": "media",
         "fecha_utc": "2027-01-01T23:05:23Z",
@@ -59,13 +139,14 @@
         "ubicacion_aproximada": true,
         "metadata": {
           "lugar_detectado": "Ancash",
-          "total_notas": 4,
-          "total_medios": 4,
+          "total_notas": 5,
+          "total_medios": 5,
           "medios": [
             "La República",
             "Diario Correo",
             "Gestión",
-            "Canal N"
+            "Canal N",
+            "América TV"
           ],
           "articulos": [
             {
@@ -91,6 +172,12 @@
               "fuente": "Canal N",
               "fecha_peru": "2027-01-01 12:32",
               "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcUJERDJJVkdtVEoxMnBGTG9lemY3ZlJPVXF2eldFejZMZTVhYWl3anZTN2FQQ3k4a2g3d0U4QjZVNWZWaEZiSnZ6NzNUNzdoMHMzeGk1ZEc1VUtwcmdIbnZYU0d2OExuNXlNa1h1RERKUVVXVXQ0SlotckRJal9hQTMwbVl3UTFTNEVfb0MzMTR2OTBPTmpn?oc=5"
+            },
+            {
+              "titulo": "Huaico en Pariacoto golpeó a unas 66 familias en Áncash",
+              "fuente": "América TV",
+              "fecha_peru": "2027-01-01 11:54",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRkVTSDRBdmxjREdocjJSWFR2ejFESHdqRzNMUnhnczZIYU9XR0d6bDkxLXh5RmlBM2xXNWNKdlhhRTc4Rkd3ZjI2bGhwcnFjekh3dUtxc0Rmb3hxODloUHhJM19ERWp4MVJvcWZORk1ZVWVhOTdoQTAzMUp1YVNzTlNWTk5MWlBWNm5pZGNycjhlZ0t3anZIWHlkaTVoa3lSeGY3c2EzcVAyekpUNzFXNEJNNVN1c2_SAbwBQVVfeXFMTVpRZm9TcnBQMnFObUxGUDFxVnFCZkswUDJyNUxyMy1yUzRra0hKNjhlV01IWXlyZUtSNW8yb2EyT3FOYVk0aGZwOUZNRVIwLW1mNDFCaFNhZmUtaktMdE9SVXpkdWM2YnlBdS0tdkxTNXRpQ19BNEF1bGdPWTZ4U2ZPVmpGT3VyQXZQRVg4eERNUGVEalhNRVhzNW5udVIxRWlRQkNmRDJqWXhHWm1NRW52Q3N4ajVQYWt1aEs?oc=5"
             }
           ]
         }
@@ -331,196 +418,6 @@
               "fuente": "Volcano Discovery",
               "fecha_peru": "2027-01-01 04:25",
               "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUzR6dVdmbHZGUnkxRDN0SnhlZHRmYnNZNzdKcWZIY2NTRlhBLVc1dmsyem41akd0MG9QNVp6RTUxQ2o0M1ZyN1V2WWUwX3E0aGM1anhUQTl0SGYtZlNJRjFQY2k4RGJNdnJjd25uOUNVS0o2Y01tMVRyb2xKYVpFNVoxWlZkUzB2dHBBelQ5bllKbVFOdDlQWHRfM1hLOWpYRUpuVERQMHE?oc=5"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.553,
-          -8.379
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_3592335aa0fb",
-        "capa": "noticias",
-        "categoria": "sismo",
-        "titulo": "Pucallpa, Ucayali, registra un sismo de magnitud 4.8",
-        "descripcion": "Reporte de Infobae. Ubicacion aproximada: Pucallpa.",
-        "fuente": "Infobae",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2027-01-01T02:16:00Z",
-        "fecha_peru": "2026-12-31 21:16:00",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaEpUOFpyYUVEckVnbGZ5R0lkbHpCd0o4cHgzTXQtMmphd2NZZTltM2dGcVUwblJXUkZPVF9kYTZJU1FOc2JaUFYwc3htY0xqNEc0dWxyYzQ5RS13UWlZNVdnc3ROYjQtN1pCZXdPYm55OXVQYThCZDBxMmk5bVB3UDBOSklBNVAxNkNnNk9OSUpZZXFW0gGvAUFVX3lxTE4tTFBCODRTQzhtUjN4bkU4NFlZa2gtSDM5LXJaUmpSOFdEWW1HeWtzYnEwSnNGUEhHVkZTWERfTzRNZExwZTJQbUpYTUgyMTBrdG9mcDVPYlhfWGdtR2ljbno1MFRxUlVuVlpROU5md3R0Yi03cW81UkRoaUl6T2c1U1g2MHlaRG1QY2VvcWJRenRnRnAxN3A5cDFQMHJoODY1QkxJZnJQOGctYXVyRjQ?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Pucallpa",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "Infobae"
-          ],
-          "articulos": [
-            {
-              "titulo": "Pucallpa, Ucayali, registra un sismo de magnitud 4.8",
-              "fuente": "Infobae",
-              "fecha_peru": "2026-12-31 21:16",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaEpUOFpyYUVEckVnbGZ5R0lkbHpCd0o4cHgzTXQtMmphd2NZZTltM2dGcVUwblJXUkZPVF9kYTZJU1FOc2JaUFYwc3htY0xqNEc0dWxyYzQ5RS13UWlZNVdnc3ROYjQtN1pCZXdPYm55OXVQYThCZDBxMmk5bVB3UDBOSklBNVAxNkNnNk9OSUpZZXFW0gGvAUFVX3lxTE4tTFBCODRTQzhtUjN4bkU4NFlZa2gtSDM5LXJaUmpSOFdEWW1HeWtzYnEwSnNGUEhHVkZTWERfTzRNZExwZTJQbUpYTUgyMTBrdG9mcDVPYlhfWGdtR2ljbno1MFRxUlVuVlpROU5md3R0Yi03cW81UkRoaUl6T2c1U1g2MHlaRG1QY2VvcWJRenRnRnAxN3A5cDFQMHJoODY1QkxJZnJQOGctYXVyRjQ?oc=5"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -77.529,
-          -9.528
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_d4f2fdf70d1a",
-        "capa": "noticias",
-        "categoria": "huaico_deslizamiento",
-        "titulo": "Áncash: huaico por intensas lluvias en Pariacoto afecta casas, losa deportiva y carretera Casma-Huaraz",
-        "descripcion": "Reporte de RPP Noticias. Ubicacion aproximada: Huaraz.",
-        "fuente": "RPP Noticias",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2027-01-01T02:03:20Z",
-        "fecha_peru": "2026-12-31 21:03:20",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTURsS2RiVHBkUUVtZlRIUlFnaDR2QkdOWjJ4YUFvV2liQ2IyU1Y3LTFraWRkUjZiVHVxb0xoNUJzM0RxdjJ0anVwVDFPUzlCalNyTE5XeWJ3TGIxVVJYdkpFUzFPc0QxYVBDeG9Nc2lfWTdVc3pKVUNwMFd1QmRxMjRBV2EwYjA0Uk15MDhJdno1TmVXLWEtelEyWVFsTDZjMlF5ZVJ2andTV1JoN1I5aUhSLU9jNEhVMFdRRENlcWxQOFE2LWJ0MkRvYjU4US1LV2tLUFFRVjJ0cDA?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Huaraz",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "RPP Noticias"
-          ],
-          "articulos": [
-            {
-              "titulo": "Áncash: huaico por intensas lluvias en Pariacoto afecta casas, losa deportiva y carretera Casma-Huaraz",
-              "fuente": "RPP Noticias",
-              "fecha_peru": "2026-12-31 21:03",
-              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTURsS2RiVHBkUUVtZlRIUlFnaDR2QkdOWjJ4YUFvV2liQ2IyU1Y3LTFraWRkUjZiVHVxb0xoNUJzM0RxdjJ0anVwVDFPUzlCalNyTE5XeWJ3TGIxVVJYdkpFUzFPc0QxYVBDeG9Nc2lfWTdVc3pKVUNwMFd1QmRxMjRBV2EwYjA0Uk15MDhJdno1TmVXLWEtelEyWVFsTDZjMlF5ZVJ2andTV1JoN1I5aUhSLU9jNEhVMFdRRENlcWxQOFE2LWJ0MkRvYjU4US1LV2tLUFFRVjJ0cDA?oc=5"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -72.99,
-          -8.79
-        ]
-      },
-      "properties": {
-        "id": "igp_2026-0901",
-        "capa": "oficial",
-        "categoria": "sismo",
-        "titulo": "Sismo M4.8 - 175 km al E de Pucallpa, Coronel Portillo - Ucayali",
-        "descripcion": "Magnitud 4.8 | Profundidad 153 km | 175 km al E de Pucallpa, Coronel Portillo - Ucayali",
-        "fuente": "IGP (CENSIS)",
-        "confiabilidad": "alta",
-        "severidad": "media",
-        "fecha_utc": "2027-01-01T01:52:21Z",
-        "fecha_peru": "2026-12-31 20:52:21",
-        "url": "https://www.igp.gob.pe/servicios/api-acelerometrica/ran/file/20260901_20270101_015221.pdf",
-        "ubicacion_aproximada": false,
-        "metadata": {
-          "codigo": "2026-0901",
-          "magnitud": 4.8,
-          "profundidad_km": 153,
-          "intensidad": ""
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -75.205,
-          -12.065
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_6ed352994b38",
-        "capa": "noticias",
-        "categoria": "huaico_deslizamiento",
-        "titulo": "🔴🔵 #ElInformativoDeExitosa📺📺 | Huaico en la carretera Huancayo, Huancavelica, no hay pase ambas regiones y Ayacucho.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe",
-        "descripcion": "Reporte de Facebook. Ubicacion aproximada: Huancayo.",
-        "fuente": "Facebook",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2027-01-01T01:20:00Z",
-        "fecha_peru": "2026-12-31 20:20:00",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYjhBRGVXUUVrLTVTdDJ6ck05X0F3Wl9TZ1NrbXA5T204N1hweGZVZ09Ra0xta3NmSy11TjVSV1RWVUlLNC1yaWFGMGFoTzNBRDhTbm5sT2ZEcmpFY2FpYUVOMGV2RDFGSkFsc2RDWVp3VTJHQjJEN1FsZjNNVVVYNWs0S19Bd2F1SVJLNHItVFE1dDNhWmZ5RjFxTUN2dG5LSEZHWlVZcDk1cDZubGpHRXA1dG80aGpuLW5Jd3hhamRnQ05YMjNQVmZWZ3VNNGRXN053NDVlXzR6QzFpQUE?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Huancayo",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "Facebook"
-          ],
-          "articulos": [
-            {
-              "titulo": "🔴🔵 #ElInformativoDeExitosa📺📺 | Huaico en la carretera Huancayo, Huancavelica, no hay pase ambas regiones y Ayacucho.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe",
-              "fuente": "Facebook",
-              "fecha_peru": "2026-12-31 20:20",
-              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYjhBRGVXUUVrLTVTdDJ6ck05X0F3Wl9TZ1NrbXA5T204N1hweGZVZ09Ra0xta3NmSy11TjVSV1RWVUlLNC1yaWFGMGFoTzNBRDhTbm5sT2ZEcmpFY2FpYUVOMGV2RDFGSkFsc2RDWVp3VTJHQjJEN1FsZjNNVVVYNWs0S19Bd2F1SVJLNHItVFE1dDNhWmZ5RjFxTUN2dG5LSEZHWlVZcDk1cDZubGpHRXA1dG80aGpuLW5Jd3hhamRnQ05YMjNQVmZWZ3VNNGRXN053NDVlXzR6QzFpQUE?oc=5"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -79.969,
-          -5.182
-        ]
-      },
-      "properties": {
-        "id": "newsgrp_fd66f66eab6d",
-        "capa": "noticias",
-        "categoria": "huaico_deslizamiento",
-        "titulo": "🔴🔵🚨 #AHORA | Una nueva emergencia se ha registrado en el sector El Faical, en Morropón, donde un deslizamiento de tierras ha provocado el bloqueo de la vía Caracucho-Faical interrumpiendo el tránsito en el corredor andino central. Las fuertes lluvias que azotan a la sierra piurana habrían provocado el desprendimiento de tierra y material de cerro. La preocupación es mayor debido a las personas que podrían quedar varadas y las localidades que tendrían restringido sus accesos.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe",
-        "descripcion": "Reporte de Facebook. Ubicacion aproximada: Morropon.",
-        "fuente": "Facebook",
-        "confiabilidad": "por_verificar",
-        "severidad": "media",
-        "fecha_utc": "2027-01-01T00:12:33Z",
-        "fecha_peru": "2026-12-31 19:12:33",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTjJaS2pmb2FLUG9hTXFQRl9kMWpHeTlmbVBaNDhFeE1ocDZFQTd0UmlCdmp0LW9ncEhsbE9RWDF3b0trSmU5VE9Bdm1adjZaNmRvUkxPY1lqMnZCOFkyNnBxLXJNVWF4R3VLR1N4Tk5SYW9zWUNrUlB0UFI1MEh6ampNWEFrMnZBWUlZUUdOSExTTzVQMG5Kejg0aU5aYzZINm9OYWtBTWUxeExQa05qTEUySXpOeWdQamdPNFQ3QWc1aUtCNWlObHFyTXFNVndWTjNvOWFzcXRFV2h6QTJBZmVmdjZmZw?oc=5",
-        "ubicacion_aproximada": true,
-        "metadata": {
-          "lugar_detectado": "Morropon",
-          "total_notas": 1,
-          "total_medios": 1,
-          "medios": [
-            "Facebook"
-          ],
-          "articulos": [
-            {
-              "titulo": "🔴🔵🚨 #AHORA | Una nueva emergencia se ha registrado en el sector El Faical, en Morropón, donde un deslizamiento de tierras ha provocado el bloqueo de la vía Caracucho-Faical interrumpiendo el tránsito en el corredor andino central. Las fuertes lluvias que azotan a la sierra piurana habrían provocado el desprendimiento de tierra y material de cerro. La preocupación es mayor debido a las personas que podrían quedar varadas y las localidades que tendrían restringido sus accesos.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe",
-              "fuente": "Facebook",
-              "fecha_peru": "2026-12-31 19:12",
-              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTjJaS2pmb2FLUG9hTXFQRl9kMWpHeTlmbVBaNDhFeE1ocDZFQTd0UmlCdmp0LW9ncEhsbE9RWDF3b0trSmU5VE9Bdm1adjZaNmRvUkxPY1lqMnZCOFkyNnBxLXJNVWF4R3VLR1N4Tk5SYW9zWUNrUlB0UFI1MEh6ampNWEFrMnZBWUlZUUdOSExTTzVQMG5Kejg0aU5aYzZINm9OYWtBTWUxeExQa05qTEUySXpOeWdQamdPNFQ3QWc1aUtCNWlObHFyTXFNVndWTjNvOWFzcXRFV2h6QTJBZmVmdjZmZw?oc=5"
             }
           ]
         }
